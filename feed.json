@@ -9507,6 +9507,56 @@
      "url": "https://g1.globo.com/politica/noticia/2026/11/28/ministro-da-educacao-diz-que-pe-de-meia-universitario-comeca-em-marco.ghtml"
     }
    ]
+  },
+  {
+   "id": "d20261128-neg-4",
+   "cat": "Negócios",
+   "q": "Musk diz que o Google quer alugar mais computação da SpaceX, além dos US$ 920 milhões por mês: a ampliação será oficializada até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2026-12-04T18:00:00-03:00",
+   "crit": "Sim, se de 29/11/2026 a 31/1/2027 a SpaceX ou o Google informarem, em comunicado oficial, relatório a investidores ou documento na SEC, a contratação de capacidade adicional ao acordo divulgado em junho. Não, se não houver; postagens em redes sociais não contam.",
+   "src": "SEC (EDGAR), SpaceX e Google (comunicados)",
+   "desc": "Em 28/11, Elon Musk escreveu que o Google demonstrou interesse em alugar mais capacidade da SpaceX. O contrato divulgado em junho vai de outubro de 2026 a junho de 2029. Não há anúncio oficial de ampliação.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/musk-diz-que-google-quer-alugar-mais-capacidade-computacional-da-spacex/"
+    }
+   ]
+  },
+  {
+   "id": "d20261128-pol-5",
+   "cat": "Política",
+   "q": "Depois de Netanyahu oferecer um rodízio no cargo, o rival Eisenkot vai fechar o novo governo de Israel até 6/12, sem pedir mais prazo?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2026-11-30T18:00:00-03:00",
+   "crit": "Sim, se Gadi Eisenkot informar oficialmente à Presidência ou ao Parlamento de Israel, até 6/12/2026, que formou o governo, sem usar a prorrogação. Não, se até essa data não informar, pedir mais prazo ou devolver o mandato.",
+   "src": "Presidência de Israel e Knesset (comunicados)",
+   "desc": "Eisenkot recebeu o mandato para formar o governo, e a maioria exige 61 das 120 cadeiras. Em 28/11, Netanyahu propôs um governo de unidade com rodízio, em que o rival comandaria primeiro.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/mundo/opositor-de-netanyahu-convida-partido-do-premie-para-negociar-coalizao"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/mundo/presidente-de-israel-escolhe-rival-de-netanyahu-para-formar-novo-governo"
+    }
+   ]
   }
  ],
  "resolutions": {
