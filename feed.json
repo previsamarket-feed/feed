@@ -9411,6 +9411,52 @@
      "url": "https://www.metropoles.com/colunas/milena-teixeira/lula-sonda-rui-costa-para-seguranca-publica-mas-ex-ministro-resiste"
     }
    ]
+  },
+  {
+   "id": "d20261128-neg-3",
+   "cat": "Negócios",
+   "q": "Com empresas de energia e telefonia pedindo sanção sem cortes, a lei que limita o aluguel de postes vai sair com algum veto?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2026-12-02T18:00:00-03:00",
+   "crit": "Sim, se o PL 3220/2019 for sancionado com ao menos um veto (parcial ou total), conforme publicação no Diário Oficial da União, no prazo que vai até 10/12/2026. Não, se virar lei sem nenhum veto, inclusive por sanção tácita.",
+   "src": "Diário Oficial da União e Senado Federal",
+   "desc": "Aprovado pelo Congresso em 18/11, o projeto prevê teto para o aluguel de postes usados por empresas de telecomunicações. O prazo de sanção ou veto termina em 10/12.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/brasil/senado-aprova-regras-para-compartilhamento-de-postes-entre-energia-e-telecomunicacoes/"
+    }
+   ]
+  },
+  {
+   "id": "d20261128-fin-3",
+   "cat": "Finanças",
+   "q": "A stablecoin em reais que a B3 prepara com seis grandes instituições, a Open BRL, vai estrear até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-31T18:00:00-03:00",
+   "crit": "Sim, se a B3 informar em comunicado oficial que a stablecoin Open BRL foi lançada e está em operação até 31/03/2027. Não, se o lançamento não for informado até essa data.",
+   "src": "B3 (comunicados oficiais)",
+   "desc": "O acordo reúne B3, Bradesco, BTG Pactual, Itaú Unibanco, Safra, Santander e XP. A previsão anunciada é de lançamento no primeiro trimestre de 2027.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/onde-investir/b3-fecha-acordo-com-instituicoes-financeiras-para-criar-stablecoin-em-reais/"
+    }
+   ]
   }
  ],
  "resolutions": {
