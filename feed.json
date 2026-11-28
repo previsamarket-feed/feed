@@ -9557,6 +9557,77 @@
      "url": "https://www.metropoles.com/mundo/presidente-de-israel-escolhe-rival-de-netanyahu-para-formar-novo-governo"
     }
    ]
+  },
+  {
+   "id": "d20261128-esp-5",
+   "cat": "Esporte",
+   "q": "Quem leva Atlético-MG x Vasco, neste domingo (29/11), na Arena MRV, com o Galo na briga por vaga na Libertadores?",
+   "outs": [
+    "Vitória do Atlético-MG",
+    "Empate",
+    "Vitória do Vasco"
+   ],
+   "p": [
+    0.4,
+    0.3,
+    0.3
+   ],
+   "close": "2026-11-29T15:00:00-03:00",
+   "crit": "Vence a opção correspondente ao resultado após 90 minutos mais acréscimos, conforme a súmula oficial da CBF. Se o jogo não for disputado em 29/11/2026, a pergunta será retirada.",
+   "src": "CBF (súmula e tabela oficial da Série A)",
+   "desc": "Partida da 37ª rodada do Brasileirão, marcada para as 19h30 (Brasília). O resultado do Galo também mexe com quem disputa vaga na Libertadores.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/brasileirao-37a-rodada-pode-definir-rebaixamento-e-vagas-na-libertadores"
+    }
+   ]
+  },
+  {
+   "id": "d20261128-pol-6",
+   "cat": "Política",
+   "q": "Com o governo Milei em minoria, o Congresso da Argentina vai dar a aprovação final ao Orçamento de 2027 até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2026-12-10T18:00:00-03:00",
+   "crit": "Sim, se o Congresso argentino concluir a aprovação do Orçamento de 2027 até 31/12/2026, com ou sem mudanças (se o Senado alterar o texto, é preciso a nova votação na Câmara). Não, se a aprovação final não ocorrer até essa data.",
+   "src": "Senado e Câmara de Deputados da Argentina; Boletín Oficial",
+   "desc": "A Câmara já aprovou o projeto, com mudanças nas verbas das universidades, e agora ele depende do Senado. O orçamento está na pauta das sessões extraordinárias de 1º a 31/12.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mundo/milei-convoca-sessoes-do-congresso-para-tratar-do-orcamento-e-da-reforma-eleitoral/"
+    }
+   ]
+  },
+  {
+   "id": "d20261128-neg-5",
+   "cat": "Negócios",
+   "q": "Com sindicatos convocando greve nos aeroportos de Paris de 17 a 20/12, às vésperas do Natal, a paralisação será mantida?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se ao menos um dos sindicatos CGT e FO mantiver o aviso e a greve começar em 17/12/2026. Não, se os dois retirarem, suspenderem ou adiarem o aviso antes do início, conforme comunicados dos sindicatos ou da Aéroports de Paris.",
+   "src": "Comunicados da CGT, da FO e da Aéroports de Paris",
+   "desc": "O aviso de greve cobre quatro dias e tem reivindicações de salário e ajuda de transporte. O aeroporto Charles de Gaulle é um dos afetados.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mundo/sindicatos-de-aeroportos-de-paris-convocam-greve-antes-do-natal-por-melhores-salarios/"
+    }
+   ]
   }
  ],
  "resolutions": {
