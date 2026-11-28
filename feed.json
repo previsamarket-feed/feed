@@ -9457,6 +9457,56 @@
      "url": "https://www.infomoney.com.br/onde-investir/b3-fecha-acordo-com-instituicoes-financeiras-para-criar-stablecoin-em-reais/"
     }
    ]
+  },
+  {
+   "id": "d20261128-eco-3",
+   "cat": "Economia",
+   "q": "Com custo de até R$ 10,5 bilhões por mês, o subsídio de R$ 2,12 por litro do diesel terá corte anunciado até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se o governo publicar no Diário Oficial, até 31/12/2026, ato que reduza a subvenção total ao diesel para menos de R$ 2,12 por litro ou a encerre, ou se ela vencer sem renovação até essa data. Não, se o valor for mantido ou ampliado.",
+   "src": "Diário Oficial da União e Ministério da Fazenda",
+   "desc": "A subvenção foi prorrogada por mais 30 dias a partir de 28/11. O ministro do Planejamento falou em rever a política aos poucos se o petróleo der alívio.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/brasil/governo-renova-subsidio-do-diesel-por-mais-um-mes-a-custo-de-r-105-bilhoes/"
+    },
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/noticia/2026/11/28/governo-prorroga-subvencao-ao-diesel-por-mais-30-dias.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261128-pol-4",
+   "cat": "Política",
+   "q": "Anunciado para março, o Pé-de-Meia Universitário, com R$ 700 por mês, fará o primeiro pagamento até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2027-02-19T18:00:00-03:00",
+   "crit": "Sim, se o Ministério da Educação informar em comunicado ou calendário oficial que a primeira parcela do Pé-de-Meia Universitário foi paga até 31/03/2027. Não, se nenhum pagamento for informado até essa data.",
+   "src": "Ministério da Educação (MEC) e Diário Oficial",
+   "desc": "Em 28/11, o ministro da Educação disse que o programa, voltado a universitários de baixa renda de instituições públicas, começa em março. As regras ainda serão detalhadas.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/politica/noticia/2026/11/28/ministro-da-educacao-diz-que-pe-de-meia-universitario-comeca-em-marco.ghtml"
+    }
+   ]
   }
  ],
  "resolutions": {
