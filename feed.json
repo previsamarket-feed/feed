@@ -10004,6 +10004,81 @@
      "url": "https://www.infomoney.com.br/politica/apos-troca-na-fazenda-moretti-deve-ser-mantido-no-planejamento-dizem-aliados/"
     }
    ]
+  },
+  {
+   "id": "d20261129-eco-5",
+   "cat": "Economia",
+   "q": "Com o tomate 38,9% mais caro na prévia, o grupo Alimentação e bebidas vai subir mais de 1,51% no IPCA de novembro?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-08T12:00:00-03:00",
+   "crit": "Sim, se o IBGE divulgar, até 15/12/2026, variação do grupo Alimentação e bebidas no IPCA de novembro de 2026 acima de 1,51%. Não, se for de 1,51% ou menos. Vale a primeira divulgação, com duas casas decimais.",
+   "src": "IBGE (IPCA)",
+   "desc": "No IPCA-15 de novembro, o grupo subiu 1,51%. A comida consumida em casa avançou cerca de 2%, o dobro de outubro, com destaque para tomate, cebola e carnes.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/inflacao-da-alimentacao-no-domicilio-dobra-com-alta-de-ate-4371-no-tomate"
+    }
+   ]
+  },
+  {
+   "id": "d20261129-pol-5",
+   "cat": "Política",
+   "q": "Com o PP à frente na apuração deste domingo na Espanha, Feijóo será investido presidente do governo até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2026-12-22T18:00:00-03:00",
+   "crit": "Sim, se até 31/01/2027 o Congresso dos Deputados da Espanha aprovar Alberto Núñez Feijóo como presidente do governo em votação de investidura, conforme o site do Congresso ou o Boletim Oficial do Estado (BOE). Não, se não houver essa aprovação até a data ou se outra pessoa for investida.",
+   "src": "Congresso dos Deputados da Espanha e BOE",
+   "desc": "Parciais de 29/11 mostravam o PP na liderança e, somado ao Vox, acima das 176 cadeiras da maioria absoluta. O novo Parlamento deve tomar posse em 23/12; a investidura ainda não tem data.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/mundo/espanha-vai-as-urnas-sob-pressao-da-direita-e-com-futuro-de-sanchez-em-jogo"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/mundo/eleicoes-na-espanha-tem-recorde-de-participacao-durante-crise-habitacional"
+    }
+   ]
+  },
+  {
+   "id": "d20261129-esp-5",
+   "cat": "Esporte",
+   "q": "Quem leva Bahia x Atlético-MG, em 2/12, na Fonte Nova, com o Bahia já garantido na próxima Libertadores?",
+   "outs": [
+    "Vitória do Bahia",
+    "Empate",
+    "Vitória do Atlético-MG"
+   ],
+   "p": [
+    0.48,
+    0.27,
+    0.25
+   ],
+   "close": "2026-12-02T18:00:00-03:00",
+   "crit": "Vence a opção correspondente ao resultado após 90 minutos mais acréscimos, conforme a súmula oficial da CBF. Se o jogo não for disputado em 2/12/2026, a pergunta será retirada.",
+   "src": "CBF (súmula e tabela oficial da Série A)",
+   "desc": "O jogo está marcado para as 21h30, pela última rodada. Em 28/11, o Bahia venceu o Botafogo por 2 a 1 no Rio, chegou a 57 pontos e assegurou ao menos vaga na fase preliminar do torneio continental.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/brasileirao-bahia-vence-o-botafogo-e-garante-vaga-na-libertadores"
+    }
+   ]
   }
  ],
  "resolutions": {
