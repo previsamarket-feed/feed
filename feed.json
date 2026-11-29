@@ -9981,6 +9981,29 @@
      "url": "https://www.metropoles.com/esportes/selecao-brasileira-feminina-empata-com-o-japao-em-amistoso-internacional"
     }
    ]
+  },
+  {
+   "id": "d20261129-eco-4",
+   "cat": "Economia",
+   "q": "Apontado como favorito para ficar no cargo, Bruno Moretti terá a permanência no Planejamento anunciada oficialmente até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2026-12-01T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 a Presidência da República ou a equipe do próximo governo confirmar oficialmente que Bruno Moretti seguirá como ministro do Planejamento no mandato que começa em 2027. Não, se não houver essa confirmação até a data ou se outro nome for anunciado para a pasta.",
+   "src": "Presidência da República (Planalto) e Diário Oficial",
+   "desc": "Segundo apuração publicada em 27/11, integrantes do governo veem o atual ministro como favorito para continuar na pasta após a escolha de Luiz Trabuco para a Fazenda. Ainda não há anúncio oficial.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/apos-troca-na-fazenda-moretti-deve-ser-mantido-no-planejamento-dizem-aliados/"
+    }
+   ]
   }
  ],
  "resolutions": {
