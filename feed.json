@@ -9929,6 +9929,58 @@
      "url": "https://www.metropoles.com/brasil/projeto-que-pode-mudar-regra-para-comando-de-reguladoras-divide-senado"
     }
    ]
+  },
+  {
+   "id": "d20261129-eco-3",
+   "cat": "Economia",
+   "q": "Lula quer investimento acima de 20% do PIB: o IBGE vai mostrar, em 2/12, uma taxa de 17% ou mais no 3º trimestre?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2026-12-01T18:00:00-03:00",
+   "crit": "Sim, se a primeira divulgação do IBGE para o 3º trimestre de 2026 (Contas Nacionais Trimestrais, prevista para 02/12) mostrar taxa de investimento de 17,0% do PIB ou mais. Não, se ficar em 16,9% ou menos. Vale o número com uma casa decimal; revisões posteriores não mudam o resultado.",
+   "src": "IBGE (Contas Nacionais Trimestrais)",
+   "desc": "Em 29/11, o presidente disse querer a taxa acima de 20% do PIB. Pelo IBGE, ela foi de 17,3% no 3º trimestre de 2025 e de 16,1% no 2º trimestre de 2026.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/lula-diz-que-quer-elevar-taxa-de-investimento-do-pais-a-mais-de-20-do-pib/"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/ibc-br-previa-do-pib-setembro-2026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261129-esp-4",
+   "cat": "Esporte",
+   "q": "Depois do 2 a 2 em Hiroshima, quem leva o segundo amistoso entre Japão e Brasil no futebol feminino, em 5/12?",
+   "outs": [
+    "Vitória do Japão",
+    "Empate",
+    "Vitória do Brasil"
+   ],
+   "p": [
+    0.38,
+    0.27,
+    0.35
+   ],
+   "close": "2026-12-04T23:00:00-03:00",
+   "crit": "Vence a opção correspondente ao resultado após 90 minutos mais acréscimos do amistoso de 05/12/2026 (horário de Brasília), em Okayama, conforme a CBF ou a federação japonesa (JFA). Se o jogo não for disputado nessa data, a pergunta será retirada.",
+   "src": "CBF (resultado oficial) e JFA",
+   "desc": "É o último compromisso da Seleção Feminina em 2026. A partida está marcada para as 3h de sábado, no horário de Brasília. O primeiro jogo, em 29/11, terminou empatado.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/selecao-brasileira-feminina-empata-com-o-japao-em-amistoso-internacional"
+    }
+   ]
   }
  ],
  "resolutions": {
