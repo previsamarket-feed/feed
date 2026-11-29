@@ -9628,6 +9628,56 @@
      "url": "https://www.infomoney.com.br/mundo/sindicatos-de-aeroportos-de-paris-convocam-greve-antes-do-natal-por-melhores-salarios/"
     }
    ]
+  },
+  {
+   "id": "d20261128-esp-6",
+   "cat": "Esporte",
+   "q": "Tetracampeão da Libertadores, o Palmeiras vai vencer dois jogos no Catar e decidir o Intercontinental contra o PSG?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-09T10:00:00-03:00",
+   "crit": "Sim, se o Palmeiras vencer o Toluca em 9/12 e o Mamelodi Sundowns em 12/12 (valem prorrogação e pênaltis) e se classificar para a final contra o PSG, conforme a FIFA. Não, se for eliminado em um desses dois jogos.",
+   "src": "FIFA (Copa Intercontinental 2026)",
+   "desc": "O Palmeiras estreia em 9/12, às 14h (Brasília), contra o mexicano Toluca. A final está marcada para 16/12.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/palmeiras-enfrenta-toluca-no-intercontinental-apos-titulo-da-libertadores"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/palmeiras-conquista-tetra-da-libertadores-e-empata-com-flamengo-em-titulos"
+    }
+   ]
+  },
+  {
+   "id": "d20261128-neg-6",
+   "cat": "Negócios",
+   "q": "O fundo do Mubadala vai elevar os R$ 7,50 por ação que ofereceu para chegar a até 45% da Kepler Weber (KEPL3)?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2026-12-11T18:00:00-03:00",
+   "crit": "Sim, se até o leilão marcado para 17/12/2026, inclusive durante ele, o ofertante oficializar preço acima de R$ 7,50 por ação (ajustes por proventos não contam). Não, se o preço não subir ou se a oferta for retirada.",
+   "src": "Fatos relevantes da Kepler Weber (CVM) e B3",
+   "desc": "A oferta parcial só se concretiza se o fundo alcançar ao menos 20% do capital. O preço representa prêmio de cerca de 5,8% sobre o fechamento de 26/11.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/fundo-do-mubadala-faz-oferta-para-elevar-participacao-na-kepler-weber-a-ate-45/"
+    }
+   ]
   }
  ],
  "resolutions": {
