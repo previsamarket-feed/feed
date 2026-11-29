@@ -1424,23 +1424,6 @@
    ]
   },
   {
-   "id": "d20261105-eco-7",
-   "cat": "Economia",
-   "q": "O Banco Central manterá a Selic em 13,75% até 31/12/2027?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-12-05T00:00:00-03:00",
-   "crit": "Sim, se o Banco Central mantiver a Selic em 13,75% até 31/12/2027; Não, se a taxa mudar antes dessa data.",
-   "src": "CNN Brasil",
-   "desc": "A notícia relata que agentes econômicos e o Banco Central estão avaliando a possibilidade de manter a taxa Selic em 13,75% até o final de 2027, indicando um cenário de estabilidade monetária futura."
-  },
-  {
    "id": "d20261105-esp-7",
    "cat": "Esporte",
    "q": "Pierre Gasly será recontratado pela Alpine para a temporada 2027?",
@@ -1636,57 +1619,6 @@
    "crit": "Sim, se a Corsan publicar comunicado de entrega de nova estação em Iraí até 20/12/2026; Não, se não houver comunicado até essa data.",
    "src": "CNN Brasil",
    "desc": "A Corsan já entregou uma estação de tratamento de esgoto em Iraí como parte de investimentos de mais de R$300 milhões. A pergunta investiga se haverá entrega de outra estação até 20 de dezembro de 2026."
-  },
-  {
-   "id": "d20261105-eco-8",
-   "cat": "Economia",
-   "q": "O Copom manterá a Selic em 13,75% na próxima reunião em 30/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-30T23:59:59-03:00",
-   "crit": "Sim, se o comunicado do Copom em 30/11 indicar Selic 13,75%; Não, se indicar outra taxa.",
-   "src": "Banco Central do Brasil",
-   "desc": "Pergunta se a taxa Selic permanecerá em 13,75% na próxima reunião do Copom, verificável no comunicado oficial do Banco Central."
-  },
-  {
-   "id": "d20261105-eco-9",
-   "cat": "Economia",
-   "q": "O comprador que opta por apartamento na planta terá economia na fase de obras até 2026-12-05?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-12-05T00:00:00-03:00",
-   "crit": "Sim, se a construtora comprovar economia na fase de obras até a entrega do imóvel; Não, se não houver comprovação.",
-   "src": "CNN Brasil",
-   "desc": "Pergunta se a economia na fase de obras será confirmada para compradores de apartamento na planta até a data de entrega do imóvel, verificável por relatório da construtora."
-  },
-  {
-   "id": "d20261105-esp-9",
-   "cat": "Esporte",
-   "q": "O Lakers vencerá o próximo jogo da temporada até 12/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-12-12T23:59:59-03:00",
-   "crit": "Sim, se o Lakers vencer o próximo jogo da temporada até 12/12; Não, se não vencer.",
-   "src": "CNN Brasil",
-   "desc": "Após a vitória de 40 pontos de Luka Doncic, o próximo jogo do Lakers será decisivo para manter a sequência de vitórias na temporada."
   },
   {
    "id": "d20261105-eco-3",
@@ -4454,29 +4386,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/esportes/nations-league-com-alemanha-x-holanda-veja-agenda-desta-segunda-feira"
-    }
-   ]
-  },
-  {
-   "id": "d20261116-tec-1",
-   "cat": "Tecnologia",
-   "q": "A Nvidia vai anunciar um novo CEO permanente até 31/12/2026, depois de Colette Kress assumir de forma interina?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.3,
-    0.7
-   ],
-   "close": "2026-12-15T18:00:00-03:00",
-   "crit": "Sim, se, até 31/12/2026, a Nvidia anunciar oficialmente, em comunicado ou documento enviado à SEC, o nome de um novo presidente e CEO permanente. Não, se continuar com CEO interino ou sem anúncio até essa data.",
-   "src": "Nvidia (comunicados e Relações com Investidores) e SEC (formulário 8-K)",
-   "desc": "Jensen Huang deixou os cargos de presidente e CEO em 12/11 e a diretora financeira, Colette Kress, assumiu interinamente.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/mundo/nvidia-saida-de-huang-provoca-queda-de-ate-13-nas-acoes-da-empresa"
     }
    ]
   },
@@ -8219,29 +8128,6 @@
    ]
   },
   {
-   "id": "d20261126-pol-4",
-   "cat": "Política",
-   "q": "O Senado vai aprovar até 4/12 o projeto que encurta a quarentena de 36 meses para indicados a cargos de direção em estatais?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.7,
-    0.3
-   ],
-   "close": "2026-12-01T10:00:00-03:00",
-   "crit": "Sim, se o plenário do Senado aprovar até 4/12/2026 o PL 2.896/2022, com ou sem mudanças, reduzindo o prazo de 36 meses. Não, se rejeitar, não votar até essa data ou aprovar sem reduzir o prazo.",
-   "src": "Senado Federal (tramitação do PL 2.896/2022)",
-   "desc": "A urgência passou em 25/11 e a votação é esperada para 1º/12. O novo prazo divide os senadores, e o texto também eleva o limite de gastos das estatais com publicidade.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/senado-acelera-votacao-da-reducao-da-quarentena-para-estatais-e-reguladoras"
-    }
-   ]
-  },
-  {
    "id": "d20261126-esp-4",
    "cat": "Esporte",
    "q": "Com 37 pontos de folga sobre Hamilton, Verstappen sairá do GP do Catar com mais de 25 de vantagem na luta pelo vice da F1?",
@@ -9678,6 +9564,321 @@
      "url": "https://www.infomoney.com.br/mercados/fundo-do-mubadala-faz-oferta-para-elevar-participacao-na-kepler-weber-a-ate-45/"
     }
    ]
+  },
+  {
+   "id": "d20261129-eco-1",
+   "cat": "Economia",
+   "q": "Depois de a prévia da inflação vir em 0,22% em novembro, abaixo do esperado, o IPCA-15 de dezembro vai ficar acima de 0,22%?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se o IBGE divulgar IPCA-15 de dezembro de 2026 acima de 0,22%. Não, se for igual ou menor que 0,22%. Se o índice não sair até 31/12/2026, a pergunta será retirada.",
+   "src": "IBGE (IPCA-15 / SIDRA)",
+   "desc": "O IPCA-15 de novembro ficou em 0,22%. A prévia de dezembro costuma sair perto do fim do mês.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/trabuco-fazenda-desemprego-igp-m-agenda-27112026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261129-eco-2",
+   "cat": "Economia",
+   "q": "Com o governo subsidiando combustíveis, a Petrobras vai anunciar mudança no preço da gasolina vendida às distribuidoras até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.18,
+    0.82
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se, entre 29/11 e 31/12/2026, a Petrobras anunciar oficialmente aumento ou redução do preço de venda da gasolina às distribuidoras. Não, se não houver anúncio nesse período. Mudanças só em impostos ou subsídios não contam.",
+   "src": "Petrobras (comunicados oficiais e Agência Petrobras)",
+   "desc": "A Câmara aprovou em novembro uma medida provisória com R$ 6,6 bilhões para subsidiar gasolina e diesel. A pergunta trata apenas do preço cobrado pela estatal.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/camara-aprova-mp-que-libera-r-66-bilhoes-para-subsidiar-gasolina-e-diesel"
+    }
+   ]
+  },
+  {
+   "id": "d20261129-fin-1",
+   "cat": "Finanças",
+   "q": "Depois de dar mais 15 dias ao contrato do BRB com a Justiça da Bahia, o STF vai conceder nova prorrogação até 18/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2026-12-08T12:00:00-03:00",
+   "crit": "Sim, se, entre 29/11 e 18/12/2026, o STF publicar decisão que prorrogue de novo o contrato do BRB com o Tribunal de Justiça da Bahia ou mantenha suspensa a transferência dos depósitos judiciais à Caixa. Não, se não houver essa decisão.",
+   "src": "STF (portal de notícias e andamento processual)",
+   "desc": "Em 26/11, o ministro Fux estendeu por 15 dias o contrato de custódia dos depósitos judiciais, que venceria em 27/11, depois de negar um pedido de 180 dias.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/grande-angular/fux-prorroga-contrato-do-brb-com-tjba-por-15-dias-e-adia-entrada-da-caixa"
+    }
+   ]
+  },
+  {
+   "id": "d20261129-fin-2",
+   "cat": "Finanças",
+   "q": "Para a venda do Banco Digimais ao BTG avançar, o processo competitivo ainda pendente será lançado até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 o edital ou aviso do processo competitivo para a venda do Banco Digimais for publicado ou anunciado oficialmente pelo banco, pelo BTG Pactual, pelo FGC ou pelo Banco Central. Não, se não houver anúncio até essa data.",
+   "src": "BTG Pactual (RI), Banco Digimais, FGC e Banco Central",
+   "desc": "O acordo com o BTG foi assinado em abril, mas depende de o banco vencer uma disputa aberta a interessados e do aval do Banco Central e do Cade. Não há prazo oficial.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/dinheiro-e-negocios/edir-macedo-poe-r-17-bilhao-no-digimais-para-evitar-colapso-do-banco"
+    }
+   ]
+  },
+  {
+   "id": "d20261129-tec-1",
+   "cat": "Tecnologia",
+   "q": "Com GTA 6 já nos consoles e US$ 3,79 bilhões no primeiro dia, a Rockstar vai anunciar até 31/12 a data da versão para PC?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.1,
+    0.9
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 a Rockstar Games ou a Take-Two anunciar oficialmente uma data ou janela de lançamento de GTA 6 para computadores (PC). Não, se não houver esse anúncio até essa data; rumores e vazamentos não contam.",
+   "src": "Rockstar Games (Newswire) e Take-Two (comunicados)",
+   "desc": "O jogo saiu em 19/11. Segundo a Take-Two, as vendas do primeiro dia somaram US$ 3,79 bilhões.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/metropoles-games/gta-6-atinge-marca-historica-de-r-22-bilhoes-em-vendas"
+    }
+   ]
+  },
+  {
+   "id": "d20261129-neg-1",
+   "cat": "Negócios",
+   "q": "A Câmara de São Paulo vai aprovar em 1º turno, até 31/12, a venda do terreno onde fica parte do estádio do Canindé, da Portuguesa?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 o plenário da Câmara Municipal de São Paulo aprovar, ao menos em primeira votação, o projeto de lei que autoriza a venda da área do Canindé. Não, se não houver essa aprovação até essa data.",
+   "src": "Câmara Municipal de São Paulo",
+   "desc": "A prefeitura enviou o projeto em 25/11. Ele prevê leilão de cerca de 28 mil m², com estádio mantido por pelo menos 20 anos. Não há calendário de votação.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/demetrio-vecchioli/prefeitura-envia-projeto-de-lei-para-vender-terreno-do-caninde-a-portuguesa"
+    }
+   ]
+  },
+  {
+   "id": "d20261129-neg-2",
+   "cat": "Negócios",
+   "q": "Com Trabuco a caminho do Ministério da Fazenda, o Bradesco vai anunciar até 31/12 o novo presidente do seu conselho?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.8,
+    0.2
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 o Bradesco informar, em fato relevante ou comunicado oficial, quem substituirá Luiz Carlos Trabuco na presidência do conselho de administração, mesmo com posse posterior. Não, se não houver anúncio do nome até essa data.",
+   "src": "Bradesco (Relações com Investidores) e CVM",
+   "desc": "Anunciado como ministro da Fazenda a partir de 2027, Trabuco preside o conselho do banco. Até 27/11 não havia sucessor anunciado.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-27112026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261129-esp-1",
+   "cat": "Esporte",
+   "q": "Quem leva Grêmio x Mirassol, em 2/12, no confronto da rodada final do Brasileirão com os dois ameaçados de queda?",
+   "outs": [
+    "Vitória do Grêmio",
+    "Empate",
+    "Vitória do Mirassol"
+   ],
+   "p": [
+    0.5,
+    0.28,
+    0.22
+   ],
+   "close": "2026-12-02T18:00:00-03:00",
+   "crit": "Vence a opção correspondente ao resultado após 90 minutos mais acréscimos, conforme a súmula oficial da CBF. Se o jogo não for disputado em 2/12/2026, a pergunta será retirada.",
+   "src": "CBF (súmula e tabela oficial da Série A)",
+   "desc": "O jogo é na Arena do Grêmio. Antes da rodada de 29/11, os dois times somavam 41 pontos cada.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/na-luta-contra-o-rebaixamento-gremio-nao-vence-o-corinthians-ha-15-jogos"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/campeonato-brasileiro-tera-pelo-menos-um-campeao-nacional-rebaixado"
+    }
+   ]
+  },
+  {
+   "id": "d20261129-esp-2",
+   "cat": "Esporte",
+   "q": "Na última etapa da Fórmula 1 em 2026, um piloto da Mercedes vai vencer o GP de Abu Dhabi, em 6/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-05T23:00:00-03:00",
+   "crit": "Sim, se um piloto da equipe Mercedes for declarado vencedor da corrida principal do GP de Abu Dhabi de 2026 no resultado oficial da FIA/Fórmula 1. Não, se vencer piloto de outra equipe. Se a corrida não ocorrer até 13/12, a pergunta será retirada.",
+   "src": "FIA e Fórmula 1 (resultado oficial)",
+   "desc": "Na etapa anterior, no Catar, George Russell fez a pole, com o companheiro Kimi Antonelli em segundo no grid.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/f1-russell-conquista-pole-no-gp-do-catar-bortoleto-e-13o-e-camara-18o"
+    }
+   ]
+  },
+  {
+   "id": "d20261129-esp-3",
+   "cat": "Esporte",
+   "q": "Quem leva Santos x Botafogo, em 2/12, na Vila Belmiro, no fechamento do Brasileirão?",
+   "outs": [
+    "Vitória do Santos",
+    "Empate",
+    "Vitória do Botafogo"
+   ],
+   "p": [
+    0.48,
+    0.28,
+    0.24
+   ],
+   "close": "2026-12-02T18:00:00-03:00",
+   "crit": "Vence a opção correspondente ao resultado após 90 minutos mais acréscimos, conforme a súmula oficial da CBF. Se o jogo não for disputado em 2/12/2026, a pergunta será retirada.",
+   "src": "CBF (súmula e tabela oficial da Série A)",
+   "desc": "O Botafogo perdeu para o Bahia em 28/11 e chega à rodada final ainda olhando para a parte de baixo da tabela.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/brasileirao-bahia-vence-o-botafogo-e-garante-vaga-na-libertadores"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/campeonato-brasileiro-tera-pelo-menos-um-campeao-nacional-rebaixado"
+    }
+   ]
+  },
+  {
+   "id": "d20261129-pol-1",
+   "cat": "Política",
+   "q": "Em meio ao atrito com o governo brasileiro, Javier Milei vai participar pessoalmente da cúpula do Mercosul em Montevidéu, em 3 e 4/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-02T18:00:00-03:00",
+   "crit": "Sim, se o presidente da Argentina comparecer presencialmente a ao menos uma atividade oficial da cúpula do Mercosul em Montevidéu em 3 ou 4/12/2026, conforme o Mercosul, o governo uruguaio ou a Casa Rosada. Não, se não comparecer.",
+   "src": "Mercosul, Presidência do Uruguai e Casa Rosada",
+   "desc": "A cúpula de chefes de Estado está marcada para os dias 3 e 4. O governo brasileiro decidiu não convidar o argentino para a posse de janeiro.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/igor-gadelha/lula-deve-receber-homenagem-da-esquerda-uruguaia-em-montevideu"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/governo-decide-nao-convidar-milei-para-a-posse-de-lula"
+    }
+   ]
+  },
+  {
+   "id": "d20261129-pol-2",
+   "cat": "Política",
+   "q": "Lula e Trump vão ter uma reunião bilateral na cúpula do G20, em Miami, em 14 e 15/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2026-12-12T18:00:00-03:00",
+   "crit": "Sim, se os presidentes do Brasil e dos EUA fizerem uma reunião bilateral em Miami durante a cúpula do G20, em 14 ou 15/12/2026, registrada pela Presidência do Brasil ou pela Casa Branca. Cumprimentos ou conversas de corredor não contam.",
+   "src": "Presidência da República (agenda oficial) e Casa Branca",
+   "desc": "Em 14/11, um ministro brasileiro avaliou como muito provável que os dois se encontrem no G20. Não há reunião confirmada.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/mundo/ministro-diz-que-lula-e-trump-devem-se-encontrar-no-g20-muito-provavel"
+    }
+   ]
+  },
+  {
+   "id": "d20261129-pol-3",
+   "cat": "Política",
+   "q": "Com a vaga no STF em aberto, Lula e Alcolumbre vão se reunir pessoalmente até 11/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2026-12-04T18:00:00-03:00",
+   "crit": "Sim, se, entre 29/11 e 11/12/2026, o presidente da República e o presidente do Senado tiverem uma reunião presencial registrada na agenda oficial ou confirmada pela Presidência ou pelo Senado. Eventos públicos com outras autoridades não contam.",
+   "src": "Presidência da República (agenda oficial) e Senado Federal",
+   "desc": "Uma conversa esperada para 18/11 não aconteceu. O presidente do Senado defende um nome para a vaga, e a indicação cabe ao presidente da República.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/alcolumbre-insiste-em-pacheco-para-vaga-no-stf-e-espera-reuniao-com-lula"
+    }
+   ]
   }
  ],
  "resolutions": {
@@ -10592,6 +10793,50 @@
   "d20261120-fin-3": {
    "outcome": 1,
    "evidence": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+  },
+  "d20261108-esp-1": {
+   "outcome": 0,
+   "evidence": "https://gol.conmebol.com/libertadores/pt-br/news/palmeiras-venceu-o-estudiantes-em-montevideu-e-se-sagrou-campeao-da-conmebol-libertadores-2026"
+  },
+  "d20261117-esp-2": {
+   "outcome": 0,
+   "evidence": "https://gol.conmebol.com/libertadores/pt-br/news/palmeiras-venceu-o-estudiantes-em-montevideu-e-se-sagrou-campeao-da-conmebol-libertadores-2026"
+  },
+  "d20261031-esp-5": {
+   "outcome": 0,
+   "evidence": "https://gol.conmebol.com/libertadores/pt-br/news/palmeiras-venceu-o-estudiantes-em-montevideu-e-se-sagrou-campeao-da-conmebol-libertadores-2026"
+  },
+  "d20261127-esp-3": {
+   "outcome": 1,
+   "evidence": "https://gol.conmebol.com/libertadores/pt-br/news/palmeiras-venceu-o-estudiantes-em-montevideu-e-se-sagrou-campeao-da-conmebol-libertadores-2026"
+  },
+  "d20261125-esp-4": {
+   "outcome": 0,
+   "evidence": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2026"
+  },
+  "d20261111-esp-1": {
+   "outcome": 1,
+   "evidence": "https://www.jfa.jp/nadeshikojapan/20261129/match_page.html"
+  },
+  "d20261126-esp-2": {
+   "outcome": 2,
+   "evidence": "https://www.esporteclubebahia.com.br/triunfo-e-classificacao/"
+  },
+  "d20261119-fin-1": {
+   "outcome": 1,
+   "evidence": "https://ptax.bcb.gov.br/ptax_internet/consultarTodasAsMoedas.do?method=consultaTodasMoedas"
+  },
+  "d20261123-fin-3": {
+   "outcome": 1,
+   "evidence": "https://ptax.bcb.gov.br/ptax_internet/consultarTodasAsMoedas.do?method=consultaTodasMoedas"
+  },
+  "d20261120-tec-2": {
+   "outcome": 0,
+   "evidence": "https://indexes.nasdaq.com/Index/Overview/COMP"
+  },
+  "d20261124-tec-3": {
+   "outcome": 0,
+   "evidence": "https://indexes.nasdaq.com/Index/Overview/COMP"
   }
  },
  "withdrawn": [
@@ -10633,6 +10878,12 @@
   "d20261119-pol-2",
   "d20261124-eco-3",
   "d20261120-fin-1",
-  "d20261125-pol-3"
+  "d20261125-pol-3",
+  "d20261105-eco-7",
+  "d20261105-eco-8",
+  "d20261105-eco-9",
+  "d20261105-esp-9",
+  "d20261116-tec-1",
+  "d20261126-pol-4"
  ]
 }
