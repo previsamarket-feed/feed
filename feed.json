@@ -9879,6 +9879,56 @@
      "url": "https://www.metropoles.com/brasil/alcolumbre-insiste-em-pacheco-para-vaga-no-stf-e-espera-reuniao-com-lula"
     }
    ]
+  },
+  {
+   "id": "d20261129-tec-3",
+   "cat": "Tecnologia",
+   "q": "Trump diz que a SEC vai obrigar o uso de \"superinteligência\" no lugar de IA: a agência vai publicar essa exigência até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.12,
+    0.88
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se até 31/01/2027 a SEC publicar em sec.gov ou no Federal Register uma regra, proposta de regra, orientação ou comunicado da própria agência que exija das empresas o termo \"superintelligence\" no lugar de \"artificial intelligence\". Não, se nada disso sair até essa data ou se o uso for só opcional. Falas e postagens de autoridades não contam.",
+   "src": "SEC (sec.gov) e Federal Register",
+   "desc": "A declaração foi feita em rede social em 28/11, sem prazo. Em setembro, um decreto já havia adotado o novo termo nos órgãos do governo dos EUA. A SEC é o órgão que regula o mercado de capitais americano.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/mundo/trump-assina-decreto-e-renomeia-ia-como-superinteligencia-nos-eua"
+    }
+   ]
+  },
+  {
+   "id": "d20261129-pol-4",
+   "cat": "Política",
+   "q": "O Senado vai aprovar em plenário, até 18/12, o projeto que afrouxa a quarentena de 36 meses para dirigir agências reguladoras?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2026-12-01T12:00:00-03:00",
+   "crit": "Sim, se até 18/12/2026 o plenário do Senado aprovar o PL 2.896/2022 em versão que reduza, elimine ou flexibilize a quarentena de 36 meses para indicados à diretoria de agências reguladoras, mesmo que o texto volte à Câmara. Não, se não houver essa aprovação até a data ou se a regra atual for mantida.",
+   "src": "Senado Federal (tramitação do PL 2.896/2022)",
+   "desc": "A urgência passou em 25/11 e a votação foi anunciada para 1º/12. A regra atual barra por três anos quem comandou partido ou atuou em campanha. O parecer permite deixar essas funções só na posse, e há divergência entre senadores.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/relatora-poupa-estatais-mas-facilita-indicacao-politica-para-reguladoras"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/projeto-que-pode-mudar-regra-para-comando-de-reguladoras-divide-senado"
+    }
+   ]
   }
  ],
  "resolutions": {
