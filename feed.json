@@ -9876,6 +9876,56 @@
      "url": "https://www.infomoney.com.br/mundo/eleicoes-na-espanha-avanco-do-vox-muda-as-contas-da-direita-para-governar/"
     }
    ]
+  },
+  {
+   "id": "d20261130-esp-4",
+   "cat": "Esporte",
+   "q": "Depois de se dizer envergonhado e cobrar a diretoria, Memphis Depay terá a saída do Corinthians anunciada até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.15,
+    0.85
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se até 31/1/2027 o Corinthians anunciar oficialmente a saída de Memphis Depay (rescisão, venda ou empréstimo). Não, se não houver anúncio oficial de saída até essa data (negociações e relatos não contam).",
+   "src": "Sport Club Corinthians Paulista (corinthians.com.br)",
+   "desc": "O atacante cobrou quem comanda o clube depois da vitória sobre o Grêmio e deixou 2027 em aberto. O contrato vai até julho de 2028.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/memphis-admite-vergonha-e-cobra-posicionamento-da-diretoria-do-corinthians"
+    }
+   ]
+  },
+  {
+   "id": "d20261130-pol-4",
+   "cat": "Política",
+   "q": "Com o Centrão cobrando espaço na Esplanada, algum filiado ao PP será anunciado ministro do próximo governo até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.12,
+    0.88
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 o presidente eleito ou o Planalto anunciar oficialmente, para o governo que começa em 2027, ao menos um ministro filiado ao PP na data do anúncio (inclusive permanência no cargo). Não, caso contrário.",
+   "src": "Palácio do Planalto (gov.br/planalto) e Diário Oficial da União",
+   "desc": "MDB, PSD, União Brasil, PP e Republicanos somam 207 deputados na nova Câmara e disputam pastas. O presidente indicou não ter pressa para fechar a equipe.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/centrao-quer-mais-poder-no-governo-lula-e-disputa-ministerios-estrategicos"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/centrao-espera-definicao-de-ministros-chave-para-negociar-cargos-no-lula-4"
+    }
+   ]
   }
  ],
  "resolutions": {
