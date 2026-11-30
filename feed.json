@@ -9995,6 +9995,56 @@
      "url": "https://www.metropoles.com/esportes/presidente-do-flamengo-bap-diz-que-saida-de-leonardo-jardim-e-apenas-rumor"
     }
    ]
+  },
+  {
+   "id": "d20261130-eco-4",
+   "cat": "Economia",
+   "q": "Depois de abrir só 3.271 vagas formais em outubro, o Brasil vai fechar mais postos do que criar em novembro, segundo o Caged?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2026-12-29T18:00:00-03:00",
+   "crit": "Sim, se o Novo Caged de novembro de 2026, na primeira divulgação do Ministério do Trabalho e Emprego, mostrar saldo de empregos formais negativo (abaixo de zero). Não, se o saldo for zero ou positivo.",
+   "src": "Ministério do Trabalho e Emprego (Novo Caged)",
+   "desc": "Outubro teve o menor saldo para o mês desde 2020. Em novembro de 2025 foram abertas cerca de 86 mil vagas. O calendário do ministério prevê o próximo dado para 30/12.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/noticia/2026/11/30/brasil-3-mil-empregos-no-mes-de-outubro.ghtml"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/brasil-cria-33-mil-empregos-formais-e-tem-pior-outubro-desde-2020"
+    }
+   ]
+  },
+  {
+   "id": "d20261130-eco-5",
+   "cat": "Economia",
+   "q": "Com a inflação esperada para 2027 já em 5,19%, o Boletim Focus de 21/12 vai mostrar essa projeção em 5,30% ou mais?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se o Boletim Focus do Banco Central divulgado em 21/12/2026 (ou o primeiro publicado depois de 18/12) trouxer mediana do IPCA de 2027 igual ou superior a 5,30%. Não, se vier abaixo de 5,30%.",
+   "src": "Banco Central do Brasil (Boletim Focus)",
+   "desc": "No relatório de 30/11, a mediana para 2027 passou de 5,12% para 5,19%. A meta de inflação é de 3%, com teto de 4,5%.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/focus-mercado-sobe-projecao-de-inflacao-para-2026-e-2027-e-mantem-da-selic"
+    }
+   ]
   }
  ],
  "resolutions": {
