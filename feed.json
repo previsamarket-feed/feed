@@ -9926,6 +9926,75 @@
      "url": "https://www.metropoles.com/brasil/centrao-espera-definicao-de-ministros-chave-para-negociar-cargos-no-lula-4"
     }
    ]
+  },
+  {
+   "id": "d20261130-eco-3",
+   "cat": "Economia",
+   "q": "Depois de saltar para 83,7% do PIB (R$ 11,3 trilhões) em outubro, a dívida bruta do governo vai chegar a 84,3% ou mais em novembro?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2026-12-23T18:00:00-03:00",
+   "crit": "Sim, se o Banco Central informar, na primeira divulgação das estatísticas fiscais com dados de novembro de 2026, dívida bruta do governo geral igual ou superior a 84,3% do PIB. Não, se o número divulgado for menor que 84,3%.",
+   "src": "Banco Central do Brasil (Estatísticas fiscais)",
+   "desc": "Em um mês, o indicador subiu 0,8 ponto percentual. Juros, câmbio e o crescimento do PIB em valores correntes estão entre os fatores que movem a dívida.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/divida-publica-sobe-a-837-do-pib-em-outubro-diz-bc"
+    }
+   ]
+  },
+  {
+   "id": "d20261130-neg-3",
+   "cat": "Negócios",
+   "q": "Com Guarulhos e Congonhas projetados para lotar até 2040, o governo vai publicar até 31/3/2027 o decreto que libera voos comerciais no Aeroporto Catarina?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.12,
+    0.88
+   ],
+   "close": "2027-01-15T18:00:00-03:00",
+   "crit": "Sim, se até 31/3/2027 sair no Diário Oficial da União um decreto que altere ou substitua o Decreto 7.871/2012 e permita voos comerciais regulares em aeroportos privados autorizados, como o Catarina. Não, se nenhum decreto assim for publicado até essa data.",
+   "src": "Diário Oficial da União e Ministério de Portos e Aeroportos",
+   "desc": "O plano aeroviário em consulta pública até 13/12 propõe abrir o aeroporto de São Roque (SP) à aviação comercial a partir de 2029 e prevê a mudança no decreto para 2027.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/sao-paulo/plano-federal-propoe-liberar-voos-comerciais-em-sao-roque-e-guaruja-veja"
+    }
+   ]
+  },
+  {
+   "id": "d20261130-esp-5",
+   "cat": "Esporte",
+   "q": "Com contrato até o fim de 2027 e o futuro em aberto, Leonardo Jardim terá a saída do Flamengo anunciada até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2026-12-01T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 o Flamengo anunciar oficialmente que Leonardo Jardim deixa o cargo ou não será o técnico em 2027. Não, se não houver anúncio oficial de saída até essa data (relatos e negociações não contam).",
+   "src": "Clube de Regatas do Flamengo (flamengo.com.br)",
+   "desc": "O técnico não confirmou a permanência depois do empate com o Coritiba, em 29/11. Dias antes, o presidente do clube havia tratado a possível saída como rumor.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/presidente-do-flamengo-bap-diz-que-saida-de-leonardo-jardim-e-apenas-rumor"
+    }
+   ]
   }
  ],
  "resolutions": {
