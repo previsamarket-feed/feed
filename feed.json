@@ -10045,6 +10045,79 @@
      "url": "https://www.metropoles.com/brasil/focus-mercado-sobe-projecao-de-inflacao-para-2026-e-2027-e-mantem-da-selic"
     }
    ]
+  },
+  {
+   "id": "d20261130-fin-3",
+   "cat": "Finanças",
+   "q": "Com o Itamaraty falando em estreia \"em breve\", o Brasil vai concluir até 31/3/2027 a primeira emissão de títulos do governo em yuan?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se até 31/3/2027 o Tesouro Nacional anunciar oficialmente o resultado (volume e taxa) de uma emissão de título soberano brasileiro em yuan. Não, se houver só planos, registro ou autorização, sem emissão concluída anunciada.",
+   "src": "Tesouro Nacional e Ministério da Fazenda",
+   "desc": "Em 30/11, o Itamaraty disse que a emissão dos chamados panda bonds deve sair em breve, sem dar data. O plano já era discutido em junho, na viagem do ministro da Fazenda à China.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/governo-planeja-anunciar-emissao-de-titulos-em-yuan-durante-viagem-a-china/"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/durigan-viaja-a-china-para-avancar-em-panda-bonds-e-eco-invest"
+    }
+   ]
+  },
+  {
+   "id": "d20261130-fin-4",
+   "cat": "Finanças",
+   "q": "Depois da forte queda no lucro, o Banco do Brasil terá um novo presidente anunciado oficialmente até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se até 31/1/2027 o governo ou o Banco do Brasil anunciar oficialmente (nota, fato relevante ou Diário Oficial) um nome para substituir Tarciana Medeiros na presidência do banco. Não, se nenhum substituto for anunciado até essa data.",
+   "src": "Banco do Brasil (fato relevante) e Diário Oficial da União",
+   "desc": "Em 30/11, Lula marcou reunião com a presidente do banco e o ministro da Fazenda. Segundo o noticiário, a troca no comando é vista como provável, mas não havia anúncio antes do encontro.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/lula-se-reune-com-presidente-do-bb-em-momento-de-expectativa-sobre-troca-de-comando/"
+    }
+   ]
+  },
+  {
+   "id": "d20261130-neg-4",
+   "cat": "Negócios",
+   "q": "Depois de disparar em novembro, com alta na casa de 130%, a ação do Magazine Luiza (MGLU3) fechará 4/12 acima do fechamento de 30/11?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-01T10:00:00-03:00",
+   "crit": "Sim, se o preço de fechamento de MGLU3 na B3 em 4/12/2026 for maior que o de 30/11/2026, com ajuste por proventos ou grupamentos se houver. Não, se for igual ou menor.",
+   "src": "B3 (cotação de fechamento de MGLU3)",
+   "desc": "No começo da tarde de 30/11, o papel subia mais de 10% e acumulava perto de 130% no mês, embalado pela queda dos juros futuros, segundo o InfoMoney.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/magalu-mglu3-acao-sobe-mais-de-10-no-dia-e-caminha-para-alta-de-130-em-novembro/"
+    }
+   ]
   }
  ],
  "resolutions": {
