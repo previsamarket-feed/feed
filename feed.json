@@ -10079,6 +10079,39 @@
      "url": "https://www.metropoles.com/esportes/brasileirao-bahia-vence-o-botafogo-e-garante-vaga-na-libertadores"
     }
    ]
+  },
+  {
+   "id": "d20261129-esp-6",
+   "cat": "Esporte",
+   "q": "Empatados com 21 gols antes da última rodada, quem termina o Brasileirão como artilheiro: Pedro ou Viveros?",
+   "outs": [
+    "Pedro, sozinho",
+    "Viveros, sozinho",
+    "Empate no topo ou outro jogador"
+   ],
+   "p": [
+    0.48,
+    0.2,
+    0.32
+   ],
+   "close": "2026-12-02T18:00:00-03:00",
+   "crit": "Vale o total de gols na Série A de 2026 ao fim da 38ª rodada, conforme as súmulas oficiais da CBF. Vence Pedro (Flamengo) ou Viveros (Athletico-PR) se um deles tiver sozinho o maior número de gols. Vence a terceira opção se houver empate na liderança ou se outro jogador terminar sozinho na frente.",
+   "src": "CBF (súmulas e tabela oficial da Série A)",
+   "desc": "Pedro marcou de pênalti em 29/11, contra o Coritiba, e alcançou Viveros. Na quarta (2/12), às 21h30, o Flamengo recebe a Chapecoense e o Athletico-PR enfrenta o São Paulo.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/brasileirao-coritiba-e-flamengo-empatam-em-2-x-2-no-couto-pereira"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/apos-titulo-do-flamengo-veja-o-que-esta-em-jogo-no-campeonato-brasileiro"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/mirassol-bate-o-athletico-pr-e-segue-na-briga-por-vaga-na-libertadores"
+    }
+   ]
   }
  ],
  "resolutions": {
