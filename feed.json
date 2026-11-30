@@ -526,29 +526,6 @@
    ]
   },
   {
-   "id": "d20261029-fin-2",
-   "cat": "Finanças",
-   "q": "O petróleo Brent, que fechou acima de US$ 115 em 28/10, fechará 13/11 acima desse patamar?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-12T18:00:00-03:00",
-   "crit": "Sim, se o preço spot do Brent no dia 13/11/2026, na série diária da EIA (Administração de Informação de Energia dos EUA), for maior que US$ 115 por barril. Não, se for igual ou menor.",
-   "src": "EIA (Europe Brent Spot Price FOB, série diária)",
-   "desc": "O Brent subiu 1,26% em 28/10 e fechou acima de US$ 115, em meio a incertezas fiscais e globais que também derrubaram o Ibovespa.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-28102026/"
-    }
-   ]
-  },
-  {
    "id": "d20261029-tec-1",
    "cat": "Tecnologia",
    "q": "A Anatel vai adiar os prazos da biometria facial obrigatória para linhas de celular até 31/12/2026?",
@@ -883,29 +860,6 @@
    ]
   },
   {
-   "id": "d20261030-fin-3",
-   "cat": "Finanças",
-   "q": "O Bitcoin, que caiu a US$ 76 mil nesta sexta, menor nível em seis semanas, fechará 13/11 acima de US$ 76 mil?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.52,
-    0.48
-   ],
-   "close": "2026-11-12T18:00:00-03:00",
-   "crit": "Sim, se a cotação de fechamento diário (23h59 UTC) do Bitcoin em 13/11/2026 for superior a US$ 76.000, conforme o histórico do CoinMarketCap. Não, se for igual ou inferior.",
-   "src": "CoinMarketCap (coinmarketcap.com/currencies/bitcoin/historical-data)",
-   "desc": "O Bitcoin recuou à mínima em seis semanas, perto de US$ 76 mil, em meio a aversão ao risco nos mercados; a pergunta mede se a moeda volta a fechar acima desse patamar em duas semanas.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/onde-investir/bitcoin-hoje-cai-ataque-hacker-binance-30102026/"
-    }
-   ]
-  },
-  {
    "id": "d20261030-fin-4",
    "cat": "Finanças",
    "q": "Depois de Bradesco, Itaú e Santander elevarem os juros do financiamento imobiliário, a Caixa, que lidera o crédito para compra de imóveis, também vai subir suas taxas até 30/11/2026?",
@@ -971,33 +925,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/brasil/contas-publicas-tem-deficit-de-r-55-bilhoes-em-setembro"
-    }
-   ]
-  },
-  {
-   "id": "d20261031-fin-1",
-   "cat": "Finanças",
-   "q": "O dólar (PTAX de venda) de 13/11 ficará acima de R$ 5,50, depois de fechar a R$ 5,44 na maior alta semanal desde 2008?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.4,
-    0.6
-   ],
-   "close": "2026-11-12T18:00:00-03:00",
-   "crit": "Sim, se a taxa PTAX de venda do dólar divulgada pelo Banco Central para 13/11/2026 (fechamento) for maior que R$ 5,5000. Não, se for igual ou menor.",
-   "src": "Banco Central do Brasil (PTAX)",
-   "desc": "O dólar comercial fechou a R$ 5,44 em 30/10, o maior valor do ano, com alta de 9,15% na semana e de 5,27% em outubro.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-30102026/"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/dolar-sobe-9-pos-eleicao-maior-alta-semanal-desde-2008-e-bolsa-cai-18"
     }
    ]
   },
@@ -1644,29 +1571,6 @@
    ]
   },
   {
-   "id": "d20261105-fin-3",
-   "cat": "Finanças",
-   "q": "O petróleo Brent, que despencou 8% em 4/11 com a expectativa de um desfecho no conflito com o Irã e voltou para perto de US$ 100, fechará 13/11 abaixo de US$ 100 o barril?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.6,
-    0.4
-   ],
-   "close": "2026-11-12T18:00:00-03:00",
-   "crit": "Sim, se o preço de fechamento (settlement) do contrato mais negociado do Brent na ICE Futures Europe em 13/11/2026 for inferior a US$ 100,00 por barril. Não, se for igual ou superior a US$ 100,00.",
-   "src": "ICE Futures Europe (Brent) e U.S. EIA",
-   "desc": "O barril caiu mais de 8% em 4/11 com a redução do temor de escalada no conflito com o Irã.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-04112026/"
-    }
-   ]
-  },
-  {
    "id": "d20261105-eco-4",
    "cat": "Economia",
    "q": "Com OAB e CNI pedindo para empurrar a reforma tributária para 2028 e a Fazenda dizendo que o calendário de 2027 está mantido, o Congresso vai aprovar até 22/12 o adiamento do início da CBS?",
@@ -1713,29 +1617,6 @@
    ]
   },
   {
-   "id": "d20261106-fin-1",
-   "cat": "Finanças",
-   "q": "O dólar, que fechou a R$ 5,45 em 4/11 depois de dias de pressão pós-eleição, terá PTAX de 13/11 abaixo de R$ 5,45?",
-   "outs": [
-    "Sim, abaixo",
-    "Não, igual ou acima"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-12T18:00:00-03:00",
-   "crit": "Sim, se a taxa PTAX de venda do dólar de 13/11/2026, divulgada pelo Banco Central, for menor que R$ 5,4500. Não, se for igual ou maior.",
-   "src": "Banco Central do Brasil (PTAX, cotações e boletins)",
-   "desc": "O dólar comercial recuou 0,64% em 4/11, para R$ 5,452, com o exterior mais calmo após as eleições nos EUA.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-04112026/"
-    }
-   ]
-  },
-  {
    "id": "d20261106-esp-1",
    "cat": "Esporte",
    "q": "Quem leva o duelo Cruzeiro x Palmeiras, no Mineirão, em 18/11, na 35ª rodada do Brasileirão?",
@@ -1761,54 +1642,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/esportes/confira-tabelas-de-flamengo-e-palmeiras-ate-o-fim-do-brasileirao"
-    }
-   ]
-  },
-  {
-   "id": "d20261106-esp-2",
-   "cat": "Esporte",
-   "q": "Quem leva Mirassol x Atlético-MG, no Maião, em 14/11, pela 35ª rodada do Brasileirão?",
-   "outs": [
-    "Vitória do Mirassol",
-    "Empate",
-    "Vitória do Atlético-MG"
-   ],
-   "p": [
-    0.36,
-    0.3,
-    0.34
-   ],
-   "close": "2026-11-14T12:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado do jogo Mirassol x Atlético-MG, em 14/11/2026, após os 90 minutos mais acréscimos, conforme súmula e tabela oficial da CBF. Se o jogo for adiado para depois de 31/12/2026, a pergunta será retirada.",
-   "src": "CBF (tabela e súmula do Brasileirão)",
-   "desc": "A CBF marcou a abertura da 35ª rodada para o sábado, às 18h30.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/cbf-detalha-datas-horarios-e-locais-das-rodadas-35-e-36-do-brasileirao"
-    }
-   ]
-  },
-  {
-   "id": "d20261106-pol-2",
-   "cat": "Política",
-   "q": "A Câmara vai aprovar em plenário, até 17/11, a MP 1.379/2026, que libera R$ 22,6 bilhões em crédito a empresas atingidas pelas sobretaxas dos EUA e perde a validade em 18/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-12T18:00:00-03:00",
-   "crit": "Sim, se o plenário da Câmara dos Deputados aprovar a MP 1.379/2026 (ou o projeto de lei de conversão) até 17/11/2026, conforme o site da Câmara. Não, caso contrário.",
-   "src": "Câmara dos Deputados (tramitação da MP 1.379/2026)",
-   "desc": "A MP precisa passar pela Câmara e pelo Senado antes de 18/11, quando perde a validade.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/payroll-balanca-comercial-brasil-agenda-06112026/"
     }
    ]
   },
@@ -1882,29 +1715,6 @@
     {
      "name": "g1",
      "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/04/governo-publica-novas-regras-para-combater-golpes-por-sms-veja-o-que-muda.ghtml"
-    }
-   ]
-  },
-  {
-   "id": "d20261106-fin-3",
-   "cat": "Finanças",
-   "q": "Depois de cair 5,96% na sexta-feira (6/11), arrastado pelo tombo das ações de IA em Wall Street, o Nikkei, da bolsa do Japão, fechará 13/11 acima do fechamento de 6/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-12T18:00:00-03:00",
-   "crit": "Sim, se o fechamento do índice Nikkei 225 em 13/11/2026 (horário de Tóquio) for maior que o fechamento de 6/11/2026. Não, se for igual ou menor. Fonte: Nikkei Indexes / Bolsa de Tóquio (JPX), com fechamento oficial divulgado no pregão de cada dia.",
-   "src": "Nikkei Indexes e Bolsa de Tóquio (JPX)",
-   "desc": "As bolsas da Ásia despencaram com o temor de que os investimentos bilionários em inteligência artificial não deem o retorno esperado; o Nikkei fechou em baixa de 5,96%.",
-   "news": [
-    {
-     "name": "g1",
-     "url": "https://g1.globo.com/economia/noticia/2026/11/05/bolsa-do-japao-cai-mais-de-6percent-apos-tombo-de-acoes-de-ia-nos-eua.ghtml"
     }
    ]
   },
@@ -2009,83 +1819,6 @@
    ]
   },
   {
-   "id": "d20261107-fin-1",
-   "cat": "Finanças",
-   "q": "O Ibovespa, que subiu 1,39% e fechou a sexta (6/11) em 168.498 pontos, terminará a sexta seguinte (13/11) acima desse nível?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-12T18:00:00-03:00",
-   "crit": "Sim, se o fechamento oficial do Ibovespa em 13/11/2026, conforme a B3, for maior que 168.498,45 pontos (fechamento de 06/11/2026). Não, se for igual ou menor.",
-   "src": "B3 (Ibovespa, fechamento de 13/11/2026)",
-   "desc": "A alta de 6/11 foi um repique depois de várias quedas e encerrou três semanas negativas, com o dólar a R$ 5,50, o maior nível de fechamento desde dezembro de 2025.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/bolsa-fecha-em-alta-de-139-e-dolar-encerra-semana-cotado-a-r-550"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/por-que-o-ibovespa-sobe-mais-de-1-mesmo-com-dados-fortes-do-payroll-nos-eua/"
-    }
-   ]
-  },
-  {
-   "id": "d20261107-fin-2",
-   "cat": "Finanças",
-   "q": "A B3, que divulga o balanço do 3º trimestre em 12/11, terá lucro líquido recorrente maior que os cerca de R$ 1,4 bilhão do 2T26?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-11T18:00:00-03:00",
-   "crit": "Sim, se o lucro líquido recorrente do 3T26 no release de resultados da B3 for maior que o do 2T26 (cerca de R$ 1,4 bilhão, conforme o release). Não, se for igual ou menor. Sem divulgação até 20/11/2026, a pergunta será retirada.",
-   "src": "B3 (Relações com Investidores, release 3T26)",
-   "desc": "No 2T26 a B3 teve lucro recorrente de R$ 1,4 bilhão, alta de 8% em um ano, em linha com o consenso. A divulgação do 3T26 está no calendário da bolsa para 12/11.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/b3-b3sa3-resultados-segundo-trimestre-2026/"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/calendario-de-resultados-terceiro-trimestre-2026-da-bolsa-brasileira/"
-    }
-   ]
-  },
-  {
-   "id": "d20261107-tec-2",
-   "cat": "Tecnologia",
-   "q": "Com o temor de regulação da IA pesando nas ações do setor, a Alphabet (Google) fechará 13/11 acima do fechamento de 6/11 na Nasdaq?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-12T18:00:00-03:00",
-   "crit": "Sim, se o fechamento oficial das ações da Alphabet (GOOGL) na Nasdaq em 13/11/2026 for maior que o de 06/11/2026. Não, se for igual ou menor.",
-   "src": "Nasdaq (fechamento diário de GOOGL)",
-   "desc": "Ações de IA e chips caíram em Nova York nos últimos dias, com investidores receosos de regras mais duras para o setor depois da vitória democrata nas eleições americanas.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/dolar-abre-em-alta-a-r-549-com-temor-do-mercado-sobre-setor-de-ia"
-    }
-   ]
-  },
-  {
    "id": "d20261107-esp-2",
    "cat": "Esporte",
    "q": "Quem leva Corinthians x Botafogo, na Neo Química Arena, em 18/11, pela 35ª rodada do Brasileirão?",
@@ -2134,56 +1867,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/brasil/parlamentares-de-saida-podem-indicar-r-116-bilhoes-em-emendas-de-2027"
-    }
-   ]
-  },
-  {
-   "id": "d20261107-fin-3",
-   "cat": "Finanças",
-   "q": "Depois de cair mais de 20% em duas semanas, a Petrobras (PETR4) fechará 13/11 acima do fechamento de 6/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-12T18:00:00-03:00",
-   "crit": "Sim, se o fechamento oficial de PETR4 na B3 em 13/11/2026 for maior que o de 06/11/2026. Não, se for igual ou menor.",
-   "src": "B3 (cotação de fechamento de PETR4)",
-   "desc": "A queda veio depois das eleições no Brasil e nos EUA, com dúvidas sobre a política de preços de combustíveis. O Brent recuou cerca de 17% desde o pico de outubro.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/petrobras-petr3-petr4-cai-mais-de-20-em-2-semanas-apos-eleicoes-no-brasil-e-nos-eua-tese-mudou/"
-    }
-   ]
-  },
-  {
-   "id": "d20261107-neg-3",
-   "cat": "Negócios",
-   "q": "A Cosan, que teve prejuízo de R$ 320 milhões no 2T26 e divulga balanço em 13/11, terá lucro líquido no 3º trimestre?",
-   "outs": [
-    "Sim, lucro",
-    "Não, prejuízo ou zero"
-   ],
-   "p": [
-    0.3,
-    0.7
-   ],
-   "close": "2026-11-12T18:00:00-03:00",
-   "crit": "Sim, se o resultado líquido do 3T26 no release da Cosan for lucro (maior que zero). Não, se for prejuízo ou zero. Sem divulgação até 20/11/2026, a pergunta será retirada.",
-   "src": "Cosan (Relações com Investidores, release 3T26)",
-   "desc": "No 2T26 o prejuízo da holding foi 66% menor que um ano antes, e a dívida líquida caiu 47%. O balanço do 3T26 está no calendário da bolsa para 13/11.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/cosan-csan3-resultados-segundo-trimestre-2026/"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/calendario-de-resultados-terceiro-trimestre-2026-da-bolsa-brasileira/"
     }
    ]
   },
@@ -2426,54 +2109,6 @@
    ]
   },
   {
-   "id": "d20261108-fin-3",
-   "cat": "Finanças",
-   "q": "Depois de subir pelo segundo pregão seguido e fechar a R$ 5,508 na sexta (6/11), com o payroll forte nos EUA, o dólar fechará 13/11 acima desse valor?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-12T18:00:00-03:00",
-   "crit": "Sim, se o dólar comercial fechar o pregão de 13/11/2026 acima de R$ 5,508, segundo a cotação de fechamento do Banco Central/B3. Não, se fechar igual ou abaixo.",
-   "src": "Banco Central do Brasil / B3 (cotação de fechamento do dólar comercial)",
-   "desc": "Comparação com o fechamento semanal; o dólar subiu com dados de emprego americano acima do esperado.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-06112026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261108-esp-4",
-   "cat": "Esporte",
-   "q": "Quem leva Brasil x Japão, em Singapura, em 14/11, no primeiro amistoso da Seleção na última Data FIFA do ano?",
-   "outs": [
-    "Vitória do Brasil",
-    "Empate",
-    "Vitória do Japão"
-   ],
-   "p": [
-    0.52,
-    0.26,
-    0.22
-   ],
-   "close": "2026-11-14T03:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado de Brasil x Japão, em 14/11/2026, após os 90 minutos mais acréscimos, conforme súmula e site oficial da CBF. Se o jogo for adiado ou cancelado, a pergunta será retirada.",
-   "src": "CBF (súmula e resultado oficial do amistoso)",
-   "desc": "O jogo é às 7h15 de Brasília, no Estádio Nacional de Singapura, com convocados de Ancelotti.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/selecao-brasileira-inicia-apresentacao-para-jogos-contra-japao-e-singapura"
-    }
-   ]
-  },
-  {
    "id": "d20261108-esp-5",
    "cat": "Esporte",
    "q": "O Brasil vai marcar 3 gols ou mais contra Singapura, em 17/11, no segundo amistoso na Ásia?",
@@ -2612,52 +2247,6 @@
    ]
   },
   {
-   "id": "d20261111-eco-2",
-   "cat": "Economia",
-   "q": "Com o dólar a R$ 5,60, maior valor em 15 meses, a cotação Ptax de 13/11 ficará acima de R$ 5,60?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.45,
-    0.55
-   ],
-   "close": "2026-11-13T08:00:00-03:00",
-   "crit": "Sim, se a taxa Ptax de venda do dólar em 13/11/2026, divulgada pelo Banco Central, for maior que R$ 5,6000. Não, se for igual ou menor.",
-   "src": "Banco Central do Brasil (cotações e boletins, Ptax)",
-   "desc": "O dólar subiu após o dado de inflação nos EUA e renovou máxima em mais de um ano.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-10112026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261111-fin-1",
-   "cat": "Finanças",
-   "q": "Depois de o Ibovespa ter caído com o dado de inflação dos EUA, ele fechará 13/11 acima do fechamento de 11/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-12T08:00:00-03:00",
-   "crit": "Sim, se o fechamento oficial do Ibovespa em 13/11/2026 for maior que o fechamento de 11/11/2026, conforme a B3. Não, se for igual ou menor.",
-   "src": "B3 (pontuação de fechamento do Ibovespa)",
-   "desc": "O índice vinha de alta de mais de 2% na segunda-feira e recuou na terça com a inflação americana e a ata do Copom.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10112026/"
-    }
-   ]
-  },
-  {
    "id": "d20261111-fin-2",
    "cat": "Finanças",
    "q": "Com a ata do Copom indicando pausa nos cortes sem prazo definido, o Copom manterá a Selic em 13,75% em dezembro?",
@@ -2704,29 +2293,6 @@
    ]
   },
   {
-   "id": "d20261111-tec-2",
-   "cat": "Tecnologia",
-   "q": "Com a Nasdaq tendo perdido US$ 2,5 trilhões no tombo ligado à IA, a Alphabet fechará 13/11 acima do fechamento de 11/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-12T08:00:00-03:00",
-   "crit": "Sim, se o fechamento oficial das ações da Alphabet (GOOGL) na Nasdaq em 13/11/2026 for maior que o de 11/11/2026. Não, se for igual ou menor.",
-   "src": "Nasdaq (fechamento diário de GOOGL)",
-   "desc": "As big techs seguem pressionadas por dúvidas sobre os gastos em IA.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/us-25-tri-evaporam-da-nasdaq-com-tsunami-azul-despertando-temores-em-relacao-a-ia/"
-    }
-   ]
-  },
-  {
    "id": "d20261111-neg-1",
    "cat": "Negócios",
    "q": "A B3, que divulga balanço em 12/11, terá lucro líquido no 3º trimestre maior que o do 2º trimestre de 2026?",
@@ -2742,29 +2308,6 @@
    "crit": "Sim, se o lucro líquido do 3T26 da B3, no release de resultados divulgado até 20/11/2026, for maior que o lucro líquido do 2T26 informado no mesmo documento. Não, se for igual ou menor. Se o balanço não sair até 20/11, a pergunta será retirada.",
    "src": "B3 (Relações com Investidores, release 3T26)",
    "desc": "A B3 divulga o balanço do 3º trimestre em meio à oscilação do dólar e dos juros.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/calendario-de-resultados-terceiro-trimestre-2026-da-bolsa-brasileira/"
-    }
-   ]
-  },
-  {
-   "id": "d20261111-neg-2",
-   "cat": "Negócios",
-   "q": "A Natura, que divulga balanço em 12/11, terá resultado líquido no 3º trimestre maior que o do 2º trimestre de 2026?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-12T12:00:00-03:00",
-   "crit": "Sim, se o resultado líquido do 3T26 da Natura, no release de resultados divulgado até 20/11/2026, for maior que o resultado líquido do 2T26 informado no mesmo documento. Não, se for igual ou menor. Se o balanço não sair até 20/11, a pergunta será retirada.",
-   "src": "Natura (Relações com Investidores, release 3T26)",
-   "desc": "A temporada de balanços do 3º trimestre segue com varejo e consumo no radar do mercado.",
    "news": [
     {
      "name": "InfoMoney",
@@ -3036,56 +2579,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/nvidia-divulga-balanco-que-pode-definir-humor-no-mercado/"
-    }
-   ]
-  },
-  {
-   "id": "d20261112-neg-1",
-   "cat": "Negócios",
-   "q": "A Cyrela, que divulga balanço em 12/11, terá lucro líquido no 3º trimestre maior que o do 2º trimestre de 2026?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-12T12:00:00-03:00",
-   "crit": "Sim, se o lucro líquido do 3T26 no release da Cyrela for maior que o do 2T26 informado no mesmo release. Não, se for igual ou menor. Sem divulgação até 20/11/2026, a pergunta será retirada.",
-   "src": "Cyrela (Relações com Investidores, release 3T26)",
-   "desc": "O setor de construção chega ao balanço com expectativas divididas entre analistas.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/temporada-balanco-3t26-construtoras-cyre3-cury3-mrve3/"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/calendario-de-resultados-terceiro-trimestre-2026-da-bolsa-brasileira/"
-    }
-   ]
-  },
-  {
-   "id": "d20261112-neg-2",
-   "cat": "Negócios",
-   "q": "A Cemig, que divulga balanço em 12/11, terá lucro líquido no 3º trimestre maior que o do 2º trimestre de 2026?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-12T12:00:00-03:00",
-   "crit": "Sim, se o lucro líquido do 3T26 no release da Cemig for maior que o do 2T26 informado no mesmo release. Não, se for igual ou menor. Sem divulgação até 20/11/2026, a pergunta será retirada.",
-   "src": "Cemig (Relações com Investidores, release 3T26)",
-   "desc": "A elétrica mineira está na agenda de balanços de 12/11.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/calendario-de-resultados-terceiro-trimestre-2026-da-bolsa-brasileira/"
     }
    ]
   },
@@ -3384,52 +2877,6 @@
    ]
   },
   {
-   "id": "d20261113-neg-1",
-   "cat": "Negócios",
-   "q": "A Copasa, que divulga balanço do 3º trimestre em 13/11, terá lucro líquido maior que o do 2º trimestre de 2026?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.55,
-    0.45
-   ],
-   "close": "2026-11-13T12:00:00-03:00",
-   "crit": "Sim, se o lucro líquido do 3T26 no release da Copasa, divulgado até 20/11/2026, for maior que o do 2T26 informado no mesmo release. Não, se for igual ou menor. Se o balanço não sair até 20/11, a pergunta será retirada.",
-   "src": "Copasa (Relações com Investidores, release 3T26)",
-   "desc": "A companhia de saneamento de Minas Gerais está no calendário de balanços de sexta-feira (13/11).",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/calendario-de-resultados-terceiro-trimestre-2026-da-bolsa-brasileira/"
-    }
-   ]
-  },
-  {
-   "id": "d20261113-neg-2",
-   "cat": "Negócios",
-   "q": "A Celesc, que divulga balanço do 3º trimestre em 13/11, terá lucro líquido maior que o do 2º trimestre de 2026?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.45,
-    0.55
-   ],
-   "close": "2026-11-13T12:00:00-03:00",
-   "crit": "Sim, se o lucro líquido do 3T26 no release da Celesc, divulgado até 20/11/2026, for maior que o do 2T26 informado no mesmo release. Não, se for igual ou menor. Se o balanço não sair até 20/11, a pergunta será retirada.",
-   "src": "Celesc (Relações com Investidores, release 3T26)",
-   "desc": "A distribuidora de energia de Santa Catarina está no calendário de balanços de sexta-feira (13/11).",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/calendario-de-resultados-terceiro-trimestre-2026-da-bolsa-brasileira/"
-    }
-   ]
-  },
-  {
    "id": "d20261113-esp-1",
    "cat": "Esporte",
    "q": "Quem leva Vasco x Internacional, em 19/11, pela 35ª rodada do Brasileirão?",
@@ -3557,31 +3004,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/mundo/trump-ameaca-dobrar-tarifas-e-cobra-mexico-por-caravanas-de-imigrantes"
-    }
-   ]
-  },
-  {
-   "id": "d20261113-esp-3",
-   "cat": "Esporte",
-   "q": "Na primeira das duas despedidas da Seleção em 2026, o Brasil de Ancelotti vai vencer o Japão, que já o derrotou em 2025, no tempo normal em 14/11?",
-   "outs": [
-    "Vitória do Brasil",
-    "Empate",
-    "Vitória do Japão"
-   ],
-   "p": [
-    0.45,
-    0.27,
-    0.28
-   ],
-   "close": "2026-11-13T22:00:00-03:00",
-   "crit": "Vitória do Brasil, se o Brasil vencer no tempo normal o amistoso contra o Japão de 14/11/2026 (7h15 de Brasília, em Singapura). Empate, se terminar empatado no tempo normal. Vitória do Japão, se o Japão vencer, conforme a súmula e o resultado oficial da CBF. Se o jogo não ocorrer em 14/11, a pergunta será retirada.",
-   "src": "CBF (súmula e resultado oficial)",
-   "desc": "Os amistosos da Data Fifa de novembro são contra o Japão (14/11) e Singapura (17/11), no Estádio Nacional de Singapura.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/confira-a-provavel-escalacao-do-brasil-para-amistoso-contra-o-japao"
     }
    ]
   },
@@ -10112,6 +9534,348 @@
      "url": "https://www.metropoles.com/esportes/mirassol-bate-o-athletico-pr-e-segue-na-briga-por-vaga-na-libertadores"
     }
    ]
+  },
+  {
+   "id": "d20261130-eco-1",
+   "cat": "Economia",
+   "q": "Na cúpula de 3 e 4/12, o Mercosul e a Coreia do Sul vão anunciar oficialmente a retomada das negociações de livre-comércio?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-02T18:00:00-03:00",
+   "crit": "Sim, se até 4/12/2026 o Mercosul, o Itamaraty ou o governo da Coreia do Sul anunciar oficialmente a abertura ou retomada das negociações de um acordo comercial entre o bloco e o país. Não, se não houver esse anúncio até essa data.",
+   "src": "Mercosul (mercosur.int) e Ministério das Relações Exteriores",
+   "desc": "As conversas começaram em 2018 e pararam em 2021. Em fevereiro, Brasil e Coreia do Sul concordaram em destravá-las; a cúpula do bloco é em Montevidéu.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/mundo/lula-finalizar-acordo-mercosul-coreia"
+    }
+   ]
+  },
+  {
+   "id": "d20261130-eco-2",
+   "cat": "Economia",
+   "q": "Em meio a relatos de pressão dos EUA, a Venezuela ou o Iraque vão anunciar a saída da Opep até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.1,
+    0.9
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se até 31/1/2027 o governo da Venezuela ou o do Iraque anunciar oficialmente a decisão de deixar a Opep, ou se a Opep confirmar o aviso de saída de um deles. Não, se nenhum anúncio desse tipo ocorrer (ameaças, estudos e relatos de fontes não contam).",
+   "src": "OPEP (opec.org) e governos da Venezuela e do Iraque",
+   "desc": "Os dois países já discutiram a permanência no grupo de produtores de petróleo; o Iraque pede uma cota maior.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mundo/eua-pressionaram-venezuela-e-iraque-a-considerarem-saida-da-opep-dizem-fontes/"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mundo/venezuela-considera-saida-da-opep-em-meio-a-negociacao-com-eua-por-campos-de-petroleo/"
+    }
+   ]
+  },
+  {
+   "id": "d20261130-fin-1",
+   "cat": "Finanças",
+   "q": "A 1ª prévia da nova carteira do Ibovespa, prevista para 1º/12, vai trazer ao menos uma ação que hoje não está no índice?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2026-11-30T23:00:00-03:00",
+   "crit": "Sim, se a 1ª prévia da carteira do Ibovespa que passa a valer em janeiro de 2027, divulgada pela B3, incluir ao menos um ativo ausente da carteira em vigor em 30/11/2026. Não, se não incluir nenhum. Sem divulgação até 3/12, a pergunta será retirada.",
+   "src": "B3 (prévias da carteira do Ibovespa)",
+   "desc": "A B3 revisa o índice a cada quatro meses e publica três prévias antes de a nova composição entrar em vigor.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/b3-muda-calendario-de-divulgacao-das-previas-do-ibovespa-e-demais-indices-confira/"
+    }
+   ]
+  },
+  {
+   "id": "d20261130-fin-2",
+   "cat": "Finanças",
+   "q": "Com o Bitcoin rondando US$ 59 mil, ele vai terminar 2026 acima de US$ 60 mil?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.42,
+    0.58
+   ],
+   "close": "2026-12-24T18:00:00-03:00",
+   "crit": "Sim, se a cotação de fechamento diário do Bitcoin em 31/12/2026 (23h59 UTC), no histórico do CoinMarketCap, for superior a US$ 60.000. Não, se for igual ou inferior.",
+   "src": "CoinMarketCap (dados históricos do Bitcoin)",
+   "desc": "A moeda é pressionada pela cautela com empresas de inteligência artificial e pela perspectiva de juros mais altos nos EUA.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/criptos-bitcoin-recua-com-cautela-sobre-ia-e-perspectiva-de-juros-mais-altos-nos-eua/"
+    }
+   ]
+  },
+  {
+   "id": "d20261130-tec-1",
+   "cat": "Tecnologia",
+   "q": "Na conferência re:Invent, a Amazon vai anunciar até 4/12 que o chip de IA Trainium4 já está disponível para clientes?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.12,
+    0.88
+   ],
+   "close": "2026-11-30T20:00:00-03:00",
+   "crit": "Sim, se entre 30/11 e 4/12/2026 a AWS anunciar, em comunicado ou blog oficial, a disponibilidade geral de instâncias ou servidores com o chip Trainium4. Não, se não houver anúncio, se for só prévia, cronograma ou promessa para data futura.",
+   "src": "Amazon Web Services (aws.amazon.com, comunicados oficiais)",
+   "desc": "O evento anual da nuvem da Amazon vai de 30/11 a 4/12 em Las Vegas e costuma concentrar os principais lançamentos da empresa.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/business/startups-revolta-dos-robos-caso-na-aws-acende-alerta-sobre-agentes-de-ia/"
+    }
+   ]
+  },
+  {
+   "id": "d20261130-tec-2",
+   "cat": "Tecnologia",
+   "q": "A brasileira LOUD vai vencer o prêmio de melhor equipe de esports no The Game Awards, em 10/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2026-12-10T18:00:00-03:00",
+   "crit": "Sim, se a LOUD for anunciada vencedora da categoria de melhor equipe de esports (Best Esports Team) no The Game Awards de 2026. Não, se outra equipe vencer. Se a premiação não ocorrer até 31/12/2026, a pergunta será retirada.",
+   "src": "The Game Awards (thegameawards.com)",
+   "desc": "A organização foi indicada no ano em que se tornou a primeira bicampeã do Valorant Champions.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/metropoles-games/the-game-awards-2026-veja-os-brasileiros-que-disputam-premio-internacional"
+    }
+   ]
+  },
+  {
+   "id": "d20261130-neg-1",
+   "cat": "Negócios",
+   "q": "Depois de negar acordo com os fundos Advent e Bain, a Hapvida vai anunciar até 31/1/2027 um contrato para vender ativos?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.18,
+    0.82
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se até 31/1/2027 a Hapvida divulgar, em fato relevante ou comunicado à CVM, a assinatura de contrato vinculante para vender operações ou ativos do grupo. Não, se houver apenas estudos, negociações ou proposta não vinculante, ou nenhum anúncio.",
+   "src": "Hapvida (RI) e CVM (fatos relevantes e comunicados)",
+   "desc": "Em 23/11, a operadora informou que não havia decisão concreta nem documento vinculante assinado, mas que está reavaliando o portfólio de ativos.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/hapvida-hapv3-nega-acordo-para-venda-de-ativos-a-advent-e-bain/"
+    }
+   ]
+  },
+  {
+   "id": "d20261130-neg-2",
+   "cat": "Negócios",
+   "q": "Depois de passar a vender passagens aéreas, a Buser vai anunciar uma nova aquisição de empresa até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se entre 1º/12/2026 e 31/3/2027 a Buser anunciar oficialmente a compra, total ou parcial, de outra empresa. Não, se não houver anúncio de aquisição nesse período (parcerias e intenções não contam).",
+   "src": "Buser (comunicados oficiais da empresa)",
+   "desc": "A plataforma prevê faturar perto de R$ 700 milhões em 2026 e diz que pode chegar a R$ 1 bilhão se fizer mais uma compra em 2027.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/business/buser-entra-em-passagens-aereas-e-mira-r-1-bi-com-aquisicao-em-2027/"
+    }
+   ]
+  },
+  {
+   "id": "d20261130-esp-1",
+   "cat": "Esporte",
+   "q": "Quem leva Arsenal x Real Madrid, em 9/12, pela fase de liga da Champions League?",
+   "outs": [
+    "Arsenal",
+    "Empate",
+    "Real Madrid"
+   ],
+   "p": [
+    0.45,
+    0.27,
+    0.28
+   ],
+   "close": "2026-12-09T14:00:00-03:00",
+   "crit": "Vence a opção correspondente ao resultado após os 90 minutos mais acréscimos, conforme o site oficial da UEFA. Se o jogo não for disputado em 9/12/2026, a pergunta será retirada.",
+   "src": "UEFA (uefa.com)",
+   "desc": "Um dos confrontos mais fortes da sexta rodada da fase de liga, com mando do time inglês.",
+   "news": [
+    {
+     "name": "TNT Sports",
+     "url": "https://tntsports.com.br/secao/championsleague/"
+    }
+   ]
+  },
+  {
+   "id": "d20261130-esp-2",
+   "cat": "Esporte",
+   "q": "Quem leva Vasco x Vitória, em 2/12, na rodada final do Brasileirão?",
+   "outs": [
+    "Vitória do Vasco",
+    "Empate",
+    "Vitória do Vitória"
+   ],
+   "p": [
+    0.55,
+    0.25,
+    0.2
+   ],
+   "close": "2026-12-02T18:00:00-03:00",
+   "crit": "Vence a opção correspondente ao resultado após 90 minutos mais acréscimos, conforme a súmula oficial da CBF. Se o jogo não for disputado em 2/12/2026, a pergunta será retirada.",
+   "src": "CBF (súmula e tabela do Brasileirão)",
+   "desc": "O Vasco chega de vitória por 2 a 0 sobre o Atlético-MG e ainda sonha com a Libertadores.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/semana-tem-ultima-rodada-do-brasileirao-com-definicao-dos-rebaixados"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/brasileirao-vasco-vence-atletico-mg-por-2-x-0-na-arena-mrv"
+    }
+   ]
+  },
+  {
+   "id": "d20261130-esp-3",
+   "cat": "Esporte",
+   "q": "Depois de perder para o Corinthians e entrar no Z4, o Grêmio será rebaixado para a Série B na rodada final?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.42,
+    0.58
+   ],
+   "close": "2026-12-02T18:00:00-03:00",
+   "crit": "Sim, se na tabela final do Brasileirão 2026 divulgada pela CBF o Grêmio terminar entre o 17º e o 20º lugar. Não, se terminar em 16º ou acima. Se a tabela final não for fechada até 20/12/2026, a pergunta será retirada.",
+   "src": "CBF (tabela final do Brasileirão Série A)",
+   "desc": "O time recebe o Mirassol em 2/12; cinco clubes chegam à última rodada ameaçados e dois deles vão cair.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/semana-tem-ultima-rodada-do-brasileirao-com-definicao-dos-rebaixados"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/corinthians-vence-o-gremio-e-afunda-o-tricolor-na-zona-de-rebaixamento"
+    }
+   ]
+  },
+  {
+   "id": "d20261130-pol-1",
+   "cat": "Política",
+   "q": "A comissão mista do Congresso vai aprovar até 22/12 o parecer da medida provisória das alíquotas do \"imposto do pecado\"?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.12,
+    0.88
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se até 22/12/2026 a comissão mista da MP 1.399/2026 aprovar o relatório, conforme a página da matéria no site do Congresso Nacional. Não, se não houver aprovação na comissão até essa data.",
+   "src": "Congresso Nacional (tramitação da MP 1.399/2026)",
+   "desc": "A medida define as alíquotas do Imposto Seletivo de 2027; a instalação da comissão foi prevista para 1º/12.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/congresso-deve-instalar-comissao-da-mp-do-imposto-seletivo-na-terca-feira"
+    }
+   ]
+  },
+  {
+   "id": "d20261130-pol-2",
+   "cat": "Política",
+   "q": "Depois de cancelar o encontro, o presidente do PL, Valdemar Costa Neto, vai se reunir com Lula até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se entre 30/11/2026 e 31/1/2027 houver reunião presencial entre Lula e Valdemar Costa Neto registrada na agenda oficial da Presidência ou confirmada em comunicado do Planalto ou do PL. Não, caso contrário.",
+   "src": "Agenda oficial da Presidência da República (gov.br/planalto) e PL",
+   "desc": "O dirigente desmarcou a reunião depois de uma divergência pública sobre o objetivo do encontro.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/valdemar-cancela-reuniao-com-lula-e-diz-que-pt-distorceu-proposito-de-ato"
+    }
+   ]
+  },
+  {
+   "id": "d20261130-pol-3",
+   "cat": "Política",
+   "q": "Com a direita vencendo na Espanha, o Vox vai ocupar ao menos um ministério no próximo governo até 28/2/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se até 28/2/2027 o Boletim Oficial do Estado (BOE) publicar a nomeação de ao menos um ministro filiado ao Vox ou indicado oficialmente pelo partido em governo formado após a eleição de 29/11/2026. Não, caso contrário, inclusive se não houver novo governo.",
+   "src": "Boletim Oficial do Estado da Espanha (boe.es)",
+   "desc": "O PP ficou em primeiro, sem maioria própria, e o Vox ampliou a bancada; juntos superam as 176 cadeiras na apuração provisória.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/mundo/direita-vence-eleicoes-na-espanha-e-vox-amplia-bancada-no-parlamento"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mundo/eleicoes-na-espanha-avanco-do-vox-muda-as-contas-da-direita-para-governar/"
+    }
+   ]
   }
  ],
  "resolutions": {
@@ -11070,6 +10834,46 @@
   "d20261124-tec-3": {
    "outcome": 0,
    "evidence": "https://indexes.nasdaq.com/Index/Overview/COMP"
+  },
+  "d20261127-esp-6": {
+   "outcome": 0,
+   "evidence": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
+  },
+  "d20261126-esp-4": {
+   "outcome": 0,
+   "evidence": "https://www.formula1.com/en/results/2026/drivers"
+  },
+  "d20261125-esp-3": {
+   "outcome": 0,
+   "evidence": "https://www.corinthians.com.br/noticias/timao-vence-o-gremio-em-casa-e-soma-tres-pontos-importantes-no-brasileirao"
+  },
+  "d20261121-esp-2": {
+   "outcome": 1,
+   "evidence": "https://www.flamengo.com.br/noticias/futebol/ja-campeao-flamengo-empata-com-o-coritiba-no-couto-pereira"
+  },
+  "d20261127-esp-2": {
+   "outcome": 2,
+   "evidence": "https://santosfc.com.br/neymar-jr-marca-dois-santos-fc-bate-vitoria-por-3-a-2-e-segue-na-luta-por-vaga-na-libertadores"
+  },
+  "d20261126-esp-1": {
+   "outcome": 0,
+   "evidence": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/mirassol-x-athletico-paranaense/832255"
+  },
+  "d20261128-esp-5": {
+   "outcome": 2,
+   "evidence": "https://atletico.com.br/galo-sofre-reves-diante-do-vasco/"
+  },
+  "d20261127-esp-1": {
+   "outcome": 0,
+   "evidence": "https://internacional.com.br/noticias/masculino/inter-vence-com-o-apoio-da-torcida"
+  },
+  "d20261124-esp-3": {
+   "outcome": 1,
+   "evidence": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2026"
+  },
+  "d20261128-tec-1": {
+   "outcome": 0,
+   "evidence": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/foguete-sul-coreano-e-lancado-com-sucesso-de-alcantara-no-maranhao"
   }
  },
  "withdrawn": [
