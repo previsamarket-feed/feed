@@ -10191,6 +10191,324 @@
      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/europa-esta-pagando-mais-pelo-farelo-de-soja-argentino-do-que-pelo-brasileiro-com-lei-antidesmatamento-prestes-a-entrar-em-vigor.ghtml"
     }
    ]
+  },
+  {
+   "id": "d20261201-eco-1",
+   "cat": "Economia",
+   "q": "Depois de subir para R$ 5,60, a projeção do Focus para o dólar no fim de 2026 vai cair no boletim de 7/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-04T18:00:00-03:00",
+   "crit": "Sim, se o Boletim Focus divulgado em 07/12/2026 trouxer mediana do câmbio para o fim de 2026 abaixo de R$ 5,60. Não, se for R$ 5,60 ou mais.",
+   "src": "Banco Central do Brasil (Boletim Focus)",
+   "desc": "No boletim de 30/11, a projeção do câmbio para o fim de 2026 passou de R$ 5,55 para R$ 5,60.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-30112026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261201-eco-2",
+   "cat": "Economia",
+   "q": "Depois de cair 0,2% em setembro, o IBC-Br, a \"prévia do PIB\", vai voltar a subir em outubro?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-11T18:00:00-03:00",
+   "crit": "Sim, se o Banco Central divulgar, até 22/12/2026, IBC-Br de outubro com variação acima de zero sobre setembro, com ajuste sazonal (primeira divulgação). Não, se for zero ou negativa. Sem divulgação até 22/12, a pergunta será retirada.",
+   "src": "Banco Central do Brasil (IBC-Br)",
+   "desc": "O indicador do Banco Central antecipa o ritmo da atividade. A leitura de outubro abre o quarto trimestre.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/ibc-br-previa-do-pib-setembro-2026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261201-fin-1",
+   "cat": "Finanças",
+   "q": "Depois de subir 6,21% em novembro, o Ibovespa vai terminar 2026 acima de 180 mil pontos?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-23T18:00:00-03:00",
+   "crit": "Sim, se o fechamento oficial do Ibovespa no último pregão de 2026, divulgado pela B3, for superior a 180.000 pontos. Não, se for igual ou inferior.",
+   "src": "B3 (cotações históricas do Ibovespa)",
+   "desc": "O índice fechou 30/11 em 178.348 pontos, cerca de 1% abaixo da marca.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/a-virada-de-roteiro-que-fez-o-ibovespa-ter-2o-melhor-mes-do-ano-e-os-desafios-agora/"
+    }
+   ]
+  },
+  {
+   "id": "d20261201-fin-2",
+   "cat": "Finanças",
+   "q": "Depois de passar de 15% em novembro, o juro do Tesouro Prefixado 2032 vai estar abaixo de 14% ao ano em 15/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-14T18:00:00-03:00",
+   "crit": "Sim, se a \"Taxa Compra Manhã\" do Tesouro Prefixado com vencimento em 01/01/2032 (sem juros semestrais), em 15/12/2026, for menor que 14,00% ao ano no Tesouro Transparente. Não, se for 14,00% ou mais.",
+   "src": "Tesouro Nacional (Tesouro Transparente, taxas e preços)",
+   "desc": "O título pagava 15,26% em 16/11 e recuou para perto de 14% em 27/11, na virada do mercado.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/trabuco-fazenda-desemprego-igp-m-agenda-27112026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261201-tec-1",
+   "cat": "Tecnologia",
+   "q": "A Meta vai confirmar até 31/3/2027 que já mudou o Facebook ou o Instagram, como prometeu à União Europeia, para facilitar avisos de conteúdo ilegal?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se a Meta ou a Comissão Europeia publicar, até 31/03/2027, comunicado informando que ao menos uma das mudanças prometidas no Facebook ou no Instagram já está disponível aos usuários. Não, se não houver esse comunicado até essa data.",
+   "src": "Comissão Europeia e Meta (comunicados oficiais)",
+   "desc": "Em 30/11, a Comissão Europeia anunciou compromissos obrigatórios da Meta, com até quatro meses para valer. O caminho para sinalizar um conteúdo deve cair para dois cliques."
+  },
+  {
+   "id": "d20261201-tec-2",
+   "cat": "Tecnologia",
+   "q": "A Claro vai realizar até 31/3/2027 o leilão para comprar as ações da operadora de internet Desktop?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2027-01-15T18:00:00-03:00",
+   "crit": "Sim, se a Claro, a Desktop ou a B3 informarem, em comunicado oficial, que o leilão da oferta pública unificada pelas ações da Desktop foi realizado até 31/03/2027. Não, se o leilão não ocorrer até essa data.",
+   "src": "Fatos relevantes da Desktop e da Claro (CVM e B3)",
+   "desc": "A Claro anunciou o preço de R$ 20,66 por ação na oferta unificada pela Desktop."
+  },
+  {
+   "id": "d20261201-neg-1",
+   "cat": "Negócios",
+   "q": "Depois de adiar os balanços do 2º e do 3º trimestre, a Gafisa (GFSA3) vai publicar os dois até 28/1/2027, a nova data marcada?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2026-12-31T18:00:00-03:00",
+   "crit": "Sim, se a Gafisa entregar à CVM os resultados do 2º e do 3º trimestre de 2026 até 28/01/2027. Não, se ao menos um deles não for entregue até essa data.",
+   "src": "CVM e Relações com Investidores da Gafisa",
+   "desc": "A companhia remarcou a divulgação para 28/1, citando análises ainda necessárias para concluir a auditoria independente.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/gafisa-gfsa3-adia-divulgacao-de-resultados-2o-e-3o-tri-para-28-de-janeiro/"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-30112026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261201-neg-2",
+   "cat": "Negócios",
+   "q": "A Comerc vai concluir até 31/3/2027 a venda de R$ 622,4 milhões em fatias de três parques eólicos para a Casa dos Ventos?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2027-01-15T18:00:00-03:00",
+   "crit": "Sim, se a Comerc, sua controladora ou a Casa dos Ventos informarem, em comunicado oficial, a conclusão da transação até 31/03/2027. Não, se não houver anúncio de conclusão até essa data.",
+   "src": "Comunicados oficiais da Comerc, da controladora (CVM) e da Casa dos Ventos",
+   "desc": "A Comerc exerceu opções de venda de participações minoritárias em três complexos eólicos, com pagamento à vista no fechamento.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-30112026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261201-esp-1",
+   "cat": "Esporte",
+   "q": "Quem leva Palmeiras x Coritiba, em 2/12, na última rodada do Brasileirão, às vésperas da final da Copa do Brasil?",
+   "outs": [
+    "Palmeiras",
+    "Empate",
+    "Coritiba"
+   ],
+   "p": [
+    0.52,
+    0.26,
+    0.22
+   ],
+   "close": "2026-12-02T18:00:00-03:00",
+   "crit": "Vale o resultado oficial da CBF para o jogo da 38ª rodada em 02/12/2026: vitória do Palmeiras, empate ou vitória do Coritiba. Se o jogo não for concluído até 04/12/2026, a pergunta será retirada.",
+   "src": "CBF (tabela e súmulas oficiais do Brasileirão Série A)",
+   "desc": "O Palmeiras encerra a Série A dias antes de decidir a Copa do Brasil com o Grêmio.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/quem-cai-confira-os-cenarios-da-briga-contra-o-rebaixamento-no-brasileirao"
+    }
+   ]
+  },
+  {
+   "id": "d20261201-esp-2",
+   "cat": "Esporte",
+   "q": "A última rodada do Brasileirão, em 2/12, vai ter 26 gols ou mais somando os dez jogos?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.47,
+    0.53
+   ],
+   "close": "2026-12-02T18:00:00-03:00",
+   "crit": "Sim, se a soma dos gols dos 10 jogos da 38ª rodada, nas súmulas oficiais da CBF, for 26 ou mais. Não, se for 25 ou menos. Se algum jogo não for concluído até 04/12/2026, a pergunta será retirada.",
+   "src": "CBF (tabela e súmulas oficiais do Brasileirão Série A)",
+   "desc": "Os dez jogos estão marcados para o mesmo horário, 21h30 desta quarta, com vagas continentais e permanência em disputa.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/quem-cai-confira-os-cenarios-da-briga-contra-o-rebaixamento-no-brasileirao"
+    }
+   ]
+  },
+  {
+   "id": "d20261201-esp-3",
+   "cat": "Esporte",
+   "q": "Quem leva Flamengo x Chapecoense, em 2/12, no Maracanã, na despedida do campeão no Brasileirão?",
+   "outs": [
+    "Flamengo",
+    "Empate",
+    "Chapecoense"
+   ],
+   "p": [
+    0.74,
+    0.16,
+    0.1
+   ],
+   "close": "2026-12-02T18:00:00-03:00",
+   "crit": "Vale o resultado oficial da CBF para o jogo da 38ª rodada em 02/12/2026: vitória do Flamengo, empate ou vitória da Chapecoense. Se o jogo não for concluído até 04/12/2026, a pergunta será retirada.",
+   "src": "CBF (tabela e súmulas oficiais do Brasileirão Série A)",
+   "desc": "Já campeão, o Flamengo fecha a temporada do Brasileirão em casa.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/quem-cai-confira-os-cenarios-da-briga-contra-o-rebaixamento-no-brasileirao"
+    }
+   ]
+  },
+  {
+   "id": "d20261201-pol-1",
+   "cat": "Política",
+   "q": "Aprovada no início de novembro e ainda à espera, a PEC da Segurança Pública será promulgada pelo Congresso até 22/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-04T18:00:00-03:00",
+   "crit": "Sim, se o Congresso Nacional promulgar a emenda constitucional resultante da PEC 18/2025 (Segurança Pública) até 22/12/2026, conforme o Congresso Nacional ou o Diário Oficial da União. Não, se não houver promulgação até essa data.",
+   "src": "Congresso Nacional e Diário Oficial da União",
+   "desc": "Segundo a Agência Senado, o texto aguardava promulgação em 30/11, dia em que o governo anunciou Geraldo Alckmin para a futura pasta da área.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/governo-lula-anuncia-alckmin-no-ministerio-da-seguranca-publica"
+    }
+   ]
+  },
+  {
+   "id": "d20261201-pol-2",
+   "cat": "Política",
+   "q": "Em conversas para fortalecer as bancadas, PSDB e MDB vão anunciar até 31/3/2027 a decisão de formar uma federação?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.12,
+    0.88
+   ],
+   "close": "2027-03-15T18:00:00-03:00",
+   "crit": "Sim, se PSDB e MDB anunciarem oficialmente, até 31/03/2027, a decisão de formar uma federação partidária entre si (com ou sem outras siglas), em comunicado dos partidos. Não, se não houver esse anúncio até essa data.",
+   "src": "Comunicados oficiais do PSDB e do MDB e TSE",
+   "desc": "Dirigentes iniciaram conversas, e rivalidades nos estados são apontadas como o principal obstáculo.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/federacao-psdb-mdb-esbarra-em-rivalidades-estaduais"
+    }
+   ]
+  },
+  {
+   "id": "d20261201-pol-3",
+   "cat": "Política",
+   "q": "Citado para a Esplanada, Gilberto Kassab será anunciado oficialmente ministro do próximo governo até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se o presidente da República, o Planalto ou a equipe de transição anunciarem oficialmente, até 31/12/2026, Gilberto Kassab como ministro do governo que começa em 2027. Não, se não houver esse anúncio até essa data.",
+   "src": "Presidência da República (comunicados oficiais) e Diário Oficial da União",
+   "desc": "A possibilidade de uma pasta para Kassab circula na montagem da equipe e já provoca reação entre aliados.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/vinicius-passarelli/aliados-reagem-a-possivel-ministerio-para-kassab-belo-troco-em-tarcisio"
+    }
+   ]
   }
  ],
  "resolutions": {
@@ -11189,6 +11507,94 @@
   "d20261128-tec-1": {
    "outcome": 0,
    "evidence": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/foguete-sul-coreano-e-lancado-com-sucesso-de-alcantara-no-maranhao"
+  },
+  "d20261031-eco-2": {
+   "outcome": 0,
+   "evidence": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/setor-publico-tem-superavit-primario-de-r-491-bilhoes-em-outubro"
+  },
+  "d20261104-eco-3": {
+   "outcome": 1,
+   "evidence": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/brasil-gera-1-26-milhao-de-empregos-formais-de-janeiro-a-outubro-de-2026"
+  },
+  "d20261120-eco-2": {
+   "outcome": 1,
+   "evidence": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/brasil-gera-1-26-milhao-de-empregos-formais-de-janeiro-a-outubro-de-2026"
+  },
+  "d20261112-fin-1": {
+   "outcome": 0,
+   "evidence": "https://ptax.bcb.gov.br/ptax_internet/consultarTodasAsMoedas.do?method=consultaTodasMoedas"
+  },
+  "d20261116-fin-3": {
+   "outcome": 1,
+   "evidence": "https://ptax.bcb.gov.br/ptax_internet/consultarTodasAsMoedas.do?method=consultaTodasMoedas"
+  },
+  "d20261125-fin-2": {
+   "outcome": 0,
+   "evidence": "https://ptax.bcb.gov.br/ptax_internet/consultarTodasAsMoedas.do?method=consultaTodasMoedas"
+  },
+  "d20261105-fin-1": {
+   "outcome": 0,
+   "evidence": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-e-fecha-novembro-com-valorizacao-de-621-dolar-vai-a-r-556/"
+  },
+  "d20261121-fin-2": {
+   "outcome": 1,
+   "evidence": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-e-fecha-novembro-com-valorizacao-de-621-dolar-vai-a-r-556/"
+  },
+  "d20261125-fin-1": {
+   "outcome": 0,
+   "evidence": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-e-fecha-novembro-com-valorizacao-de-621-dolar-vai-a-r-556/"
+  },
+  "d20261124-fin-2": {
+   "outcome": 1,
+   "evidence": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-e-fecha-novembro-com-valorizacao-de-621-dolar-vai-a-r-556/"
+  },
+  "d20261122-eco-1": {
+   "outcome": 0,
+   "evidence": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/mercado-eleva-projecoes-de-inflacao-e-dolar-para-2026"
+  },
+  "d20261122-eco-2": {
+   "outcome": 0,
+   "evidence": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/mercado-eleva-projecoes-de-inflacao-e-dolar-para-2026"
+  },
+  "d20261122-fin-2": {
+   "outcome": 0,
+   "evidence": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/mercado-eleva-projecoes-de-inflacao-e-dolar-para-2026"
+  },
+  "d20261124-eco-2": {
+   "outcome": 0,
+   "evidence": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/mercado-eleva-projecoes-de-inflacao-e-dolar-para-2026"
+  },
+  "d20261117-fin-1": {
+   "outcome": 1,
+   "evidence": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/precotaxatesourodireto.csv"
+  },
+  "d20261127-eco-5": {
+   "outcome": 1,
+   "evidence": "https://www.opec.org/pr-detail/2063628-29-november-2026.html"
+  },
+  "d20261127-esp-4": {
+   "outcome": 0,
+   "evidence": "https://www.fiba.basketball/en/news/window-5-november-30-game-center"
+  },
+  "d20261103-pol-3": {
+   "outcome": 1,
+   "evidence": "https://www12.senado.leg.br/noticias/materias/2026/11/30/davi-celebra-indicacao-de-geraldo-alckmin-para-ministerio-da-seguranca-publica"
+  },
+  "d20261117-pol-2": {
+   "outcome": 1,
+   "evidence": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/alckmin-vai-comandar-o-ministerio-da-seguranca-publica"
+  },
+  "d20261104-pol-1": {
+   "outcome": 1,
+   "evidence": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/alckmin-vai-comandar-o-ministerio-da-seguranca-publica"
+  },
+  "d20261115-pol-2": {
+   "outcome": 1,
+   "evidence": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2562481"
+  },
+  "d20261105-pol-1": {
+   "outcome": 1,
+   "evidence": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/176208"
   }
  },
  "withdrawn": [
