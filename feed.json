@@ -10563,6 +10563,56 @@
      "url": "https://www.infomoney.com.br/brasil/fim-da-escala-6x1-empresas-terao-de-informar-jornada-semanal-e-folgas/"
     }
    ]
+  },
+  {
+   "id": "d20261201-esp-4",
+   "cat": "Esporte",
+   "q": "A Fifa vai confirmar ao menos US$ 220 milhões em prêmios para a Copa do Mundo Feminina de 2027, no Brasil, o dobro de 2023?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2026-12-04T18:00:00-03:00",
+   "crit": "Sim, se a Fifa anunciar oficialmente, até 31/01/2027, premiação em dinheiro de US$ 220 milhões ou mais para a Copa Feminina de 2027, sem contar verba de preparação e pagamentos a clubes. Não, se o valor for menor ou não houver anúncio até essa data.",
+   "src": "Fifa (comunicados do Conselho em inside.fifa.com)",
+   "desc": "A venda de pacotes de ingressos abriu em 1º/12. A Fifa já confirmou US$ 2,5 milhões de preparação por seleção, e o Conselho deve tratar do restante em dezembro. Em 2023, os prêmios somaram US$ 110 milhões.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/fifa-planeja-dobrar-premiacao-da-copa-do-mundo-feminina-de-2027-no-brasil"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/copa-feminina-no-brasil-fifa-inicia-primeira-fase-da-venda-da-de-ingressos"
+    }
+   ]
+  },
+  {
+   "id": "d20261201-fin-3",
+   "cat": "Finanças",
+   "q": "Com alerta de sobra de até 5 milhões de barris por dia em 2027, o petróleo Brent vai terminar 2026 abaixo de US$ 85?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.2,
+    0.8
+   ],
+   "close": "2026-12-23T18:00:00-03:00",
+   "crit": "Sim, se o preço spot Brent (FOB) de 31/12/2026 divulgado pela EIA for inferior a US$ 85,00 por barril; sem cotação nesse dia, vale a do último dia anterior com cotação em dezembro. Não, se for igual ou superior a US$ 85,00.",
+   "src": "EIA (Europe Brent Spot Price FOB)",
+   "desc": "A consultoria Rystad vê risco de grande excedente de petróleo em 2027, com o Brent perto de US$ 80. Em 1º/12, o barril era negociado perto de US$ 92, depois de forte queda em novembro.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/mercado-de-petroleo-corre-risco-de-um-grande-excedente-em-2027-alerta-rystad/"
+    }
+   ]
   }
  ],
  "resolutions": {
