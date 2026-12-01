@@ -10663,6 +10663,29 @@
      "url": "https://www.metropoles.com/esportes/rogerio-ceni-nega-contato-com-flamengo-e-reforca-foco-no-bahia"
     }
    ]
+  },
+  {
+   "id": "d20261201-neg-4",
+   "cat": "Negócios",
+   "q": "Depois de a Arsesp autorizar reajuste médio de 6,2% nas tarifas da Sabesp a partir de janeiro de 2027, a ação SBSP3 fechará 4/12 acima do fechamento de 1/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.52,
+    0.48
+   ],
+   "close": "2026-12-02T10:00:00-03:00",
+   "crit": "Sim, se o preço de fechamento de SBSP3 no pregão da B3 de 4/12/2026 for maior que o fechamento de 1/12/2026, conforme os dados oficiais da B3. Não, se for igual ou menor, ou se não houver pregão em alguma das datas.",
+   "src": "B3 (cotações oficiais de fechamento de SBSP3)",
+   "desc": "Em 1º/12, a Sabesp informou em fato relevante que a Arsesp autorizou reajuste nominal médio de 6,2% nas tarifas de aplicação a partir de 1º/1/2027; a diferença para a tarifa de equilíbrio será coberta pelo fundo estadual de universalização do saneamento.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/brasil/sabesp-anuncia-reajuste-tarifario-medio-de-62-a-partir-de-janeiro-de-2027/"
+    }
+   ]
   }
  ],
  "resolutions": {
