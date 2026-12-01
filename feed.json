@@ -10118,6 +10118,79 @@
      "url": "https://www.infomoney.com.br/mercados/magalu-mglu3-acao-sobe-mais-de-10-no-dia-e-caminha-para-alta-de-130-em-novembro/"
     }
    ]
+  },
+  {
+   "id": "d20261130-esp-6",
+   "cat": "Esporte",
+   "q": "Depois de chegar aos 500 gols na carreira, Neymar terá a permanência no Santos em 2027 anunciada oficialmente até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.8,
+    0.2
+   ],
+   "close": "2026-12-02T18:00:00-03:00",
+   "crit": "Sim, se o Santos anunciar oficialmente, até 31/1/2027, a renovação ou um novo contrato de Neymar que inclua a temporada 2027. Não, se não houver esse anúncio até a data ou se a saída for anunciada.",
+   "src": "Santos FC (comunicados oficiais)",
+   "desc": "O contrato do atacante vai até 31/12. O presidente do Santos disse que a permanência só será discutida depois da votação que escolhe o comando do clube, marcada para 12/12.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/neymar-recebe-homenagem-do-santos-apos-atingir-500-gols-na-carreira"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/brasileirao-neymar-marca-duas-vezes-e-santos-bate-o-vitoria-no-barradao"
+    }
+   ]
+  },
+  {
+   "id": "d20261130-neg-5",
+   "cat": "Negócios",
+   "q": "Com o minério em queda pelo terceiro mês e o Vale Day nesta terça em Nova York, a Vale (VALE3) fechará 4/12 acima do fechamento de 30/11?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-01T10:00:00-03:00",
+   "crit": "Sim, se o preço de fechamento de VALE3 na B3 em 4/12/2026 for maior que o de 30/11/2026, com ajuste por proventos se houver. Não, se for igual ou menor.",
+   "src": "B3 (cotação de fechamento de VALE3)",
+   "desc": "No encontro anual com investidores, em 1º/12, analistas esperam respostas sobre minério, frete e projeções para 2027. No ano, a ação acumulava queda de mais de 20%, segundo o InfoMoney.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/o-que-a-vale-vale3-deve-dizer-ao-mercado-no-vale-day-nesta-terca/"
+    }
+   ]
+  },
+  {
+   "id": "d20261130-eco-6",
+   "cat": "Economia",
+   "q": "A União Europeia vai adiar pela terceira vez a lei antidesmatamento, que afeta a soja brasileira e está marcada para valer em 30/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.1,
+    0.9
+   ],
+   "close": "2026-12-11T18:00:00-03:00",
+   "crit": "Sim, se for publicado no Diário Oficial da UE, até 30/12/2026, um ato que adie para depois dessa data a aplicação da lei às grandes e médias empresas. Não, se a data de 30/12/2026 for mantida.",
+   "src": "Diário Oficial da União Europeia (EUR-Lex)",
+   "desc": "A regra exige rastrear produtos como a soja para mostrar que não vêm de áreas desmatadas depois de 2020. Compradores europeus já pagam mais pelo farelo argentino que pelo brasileiro, informou o g1.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/europa-esta-pagando-mais-pelo-farelo-de-soja-argentino-do-que-pelo-brasileiro-com-lei-antidesmatamento-prestes-a-entrar-em-vigor.ghtml"
+    }
+   ]
   }
  ],
  "resolutions": {
