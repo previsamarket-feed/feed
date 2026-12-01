@@ -10509,6 +10509,60 @@
      "url": "https://www.metropoles.com/colunas/vinicius-passarelli/aliados-reagem-a-possivel-ministerio-para-kassab-belo-troco-em-tarcisio"
     }
    ]
+  },
+  {
+   "id": "d20261201-eco-3",
+   "cat": "Economia",
+   "q": "Depois de concordarem em voltar a conversar, Brasil e Venezuela vão fechar até 31/3/2027 um acordo sobre a dívida de mais de US$ 1,8 bilhão?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.1,
+    0.9
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se o Itamaraty, o Ministério da Fazenda ou o governo da Venezuela anunciar até 31/03/2027 um acordo oficial para o pagamento ou a renegociação da dívida com o Brasil. Não, se houver apenas conversas ou nenhum anúncio de acordo até essa data.",
+   "src": "Itamaraty, Ministério da Fazenda e Diário Oficial da União",
+   "desc": "Os chanceleres dos dois países se reuniram em Brasília em 30/11 e se comprometeram a dialogar sobre a dívida pendente. Não há data marcada para a próxima etapa.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/visita-de-chanceler-venezuelano-a-brasilia-marca-reaproximacao-com-o-brasil"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mundo/brasil-e-venezuela-concordam-em-conversar-sobre-divida-pendente-de-quase-us2bi/"
+    }
+   ]
+  },
+  {
+   "id": "d20261201-neg-3",
+   "cat": "Negócios",
+   "q": "Com a nova jornada valendo a partir de 16/12, as empresas vão ganhar mais prazo além de 15/1/2027 para atualizar os contratos no eSocial?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.15,
+    0.85
+   ],
+   "close": "2026-12-31T18:00:00-03:00",
+   "crit": "Sim, se o Ministério do Trabalho, o portal do eSocial ou ato no Diário Oficial da União adiar, até 15/01/2027, o prazo de envio das novas jornadas dos contratos ativos para depois dessa data. Não, se o prazo de 15/01/2027 não for adiado.",
+   "src": "Ministério do Trabalho e Emprego, eSocial (gov.br) e Diário Oficial da União",
+   "desc": "A emenda reduz o limite semanal de 44 para 42 horas e garante dois dias de descanso. As empresas precisam informar a nova jornada também nos contratos já ativos.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/empresas-devem-informar-como-reduzirao-jornada-a-partir-desta-terca-1o-12"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/brasil/fim-da-escala-6x1-empresas-terao-de-informar-jornada-semanal-e-folgas/"
+    }
+   ]
   }
  ],
  "resolutions": {
