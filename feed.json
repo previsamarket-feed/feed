@@ -10613,6 +10613,56 @@
      "url": "https://www.infomoney.com.br/mercados/mercado-de-petroleo-corre-risco-de-um-grande-excedente-em-2027-alerta-rystad/"
     }
    ]
+  },
+  {
+   "id": "d20261201-eco-4",
+   "cat": "Economia",
+   "q": "Depois de tirar o tema da pauta nesta terça, a Aneel vai aprovar até 15/12 a consulta pública da conta de luz com preço por horário?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-07T18:00:00-03:00",
+   "crit": "Sim, se a diretoria da Aneel aprovar, até 15/12/2026, a abertura de consulta pública sobre a tarifa por horário (Tarifa Hora Certa) para a baixa tensão, conforme decisão ou comunicado oficial da agência. Não, se o tema for adiado, retirado de pauta, rejeitado ou não for aprovado até essa data.",
+   "src": "Aneel (pauta, decisões da diretoria e comunicados oficiais)",
+   "desc": "A relatora retirou o item em 1º/12 para analisar pedidos de distribuidoras e do setor solar, e há previsão de retomá-lo em 8/12. A ideia em debate mira quem consome a partir de 500 kWh por mês, com início proposto para 2028.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/aneel-propoe-que-75-milhoes-paguem-mais-por-energia-em-horario-de-pico/"
+    }
+   ]
+  },
+  {
+   "id": "d20261201-esp-5",
+   "cat": "Esporte",
+   "q": "Com a saída de Leonardo Jardim noticiada nesta terça, o Flamengo, campeão brasileiro, vai anunciar o novo técnico até 18/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2026-12-05T18:00:00-03:00",
+   "crit": "Sim, se o Flamengo anunciar em canal oficial, até 18/12/2026, a contratação de um novo técnico para o time principal masculino de futebol. Não, se não houver esse anúncio até essa data, se Leonardo Jardim continuar no cargo ou se for indicado apenas um interino.",
+   "src": "Flamengo (site e canais oficiais do clube)",
+   "desc": "Em 1º/12, veículos de imprensa informaram que o português decidiu deixar o clube ao fim do Brasileirão. Em 25/11, a presidência do Flamengo tratava a saída como rumor; o contrato vai até o fim de 2027.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/presidente-do-flamengo-bap-diz-que-saida-de-leonardo-jardim-e-apenas-rumor"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/rogerio-ceni-nega-contato-com-flamengo-e-reforca-foco-no-bahia"
+    }
+   ]
   }
  ],
  "resolutions": {
