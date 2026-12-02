@@ -10189,6 +10189,60 @@
      "url": "https://g1.globo.com/mundo/noticia/2026/12/02/acordo-com-ue-avanca-mas-tensoes-entre-lula-e-milei-desafiam-mercosul.ghtml"
     }
    ]
+  },
+  {
+   "id": "d20261202-eco-3",
+   "cat": "Economia",
+   "q": "Depois de o PIB cair 0,4% no 3º trimestre, o IBGE vai mostrar nova queda no 4º trimestre, o que caracterizaria recessão técnica?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se a primeira divulgação do IBGE para o 4º trimestre de 2026 mostrar variação do PIB abaixo de zero sobre o 3º trimestre, com ajuste sazonal. Não, se for zero ou positiva.",
+   "src": "IBGE (Contas Nacionais Trimestrais)",
+   "desc": "Foi a primeira queda trimestral desde 2021. O governo espera retomada no 4º trimestre, e algumas consultorias projetam de estabilidade a alta de 0,3%.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/pib-terceiro-trimestre-2026-ibge-021226/"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/governo-se-diz-surpreso-com-pib-culpa-juros-e-ve-retomada-no-4o-trimestre"
+    }
+   ]
+  },
+  {
+   "id": "d20261202-pol-3",
+   "cat": "Política",
+   "q": "Mesmo com a informação de que a escolha ficará para 2027, Lula vai enviar ao Senado ainda em 2026 uma indicação para a vaga aberta no STF?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.1,
+    0.9
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se o Diário Oficial da União ou o Senado registrar, até 31/12/2026, mensagem presidencial indicando um nome para a vaga no STF. Não, se não houver registro até essa data.",
+   "src": "Diário Oficial da União e Senado Federal",
+   "desc": "Segundo o Metrópoles, o presidente avisou ao comando do Senado, em 2/12, que deixará a indicação para 2027. Senadores vinham pedindo que o nome fosse enviado a tempo de votação neste ano.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/igor-gadelha/lula-avisa-a-alcolumbre-que-deixara-indicacao-ao-stf-para-2027"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/senadores-querem-que-lula-acelere-indicacao-ao-stf-para-votar-ainda-em-2026"
+    }
+   ]
   }
  ],
  "resolutions": {
