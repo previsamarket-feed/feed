@@ -305,23 +305,6 @@
    ]
   },
   {
-   "id": "d20261028-pol-2",
-   "cat": "Política",
-   "q": "A Anatel fará a terceira audiência pública sobre o edital do leilão da faixa de 6 GHz até 30/11/2026?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.65,
-    0.35
-   ],
-   "close": "2026-11-09T18:00:00-03:00",
-   "crit": "Sim, se a Anatel realizar até 30/11/2026 a audiência pública da Consulta Pública nº 37/2026 em Fortaleza, conforme a página de consultas públicas da Anatel. Não, caso contrário.",
-   "src": "Anatel (página de consultas públicas)",
-   "desc": "A consulta sobre o edital foi esticada até 7 de dezembro e uma nova audiência, em Fortaleza, era esperada para novembro, sem data definida."
-  },
-  {
    "id": "d20261028-pol-3",
    "cat": "Política",
    "q": "Flávio Bolsonaro, que chegou aos EUA em 28/10, voltará ao Brasil até 12/12/2026?",
@@ -622,33 +605,6 @@
    ]
   },
   {
-   "id": "d20261029-fin-3",
-   "cat": "Finanças",
-   "q": "Os líderes da União Europeia vão indicar formalmente o sucessor de Lagarde na presidência do BCE até 31/12/2026?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.45,
-    0.55
-   ],
-   "close": "2026-11-13T18:00:00-03:00",
-   "crit": "Sim, se, até 31/12/2026, o Conselho Europeu (líderes da UE) anunciar oficialmente a indicação ou nomeação de um nome para a presidência do Banco Central Europeu. Não, se não houver indicação formal até essa data. Fonte: Conselho Europeu e BCE.",
-   "src": "Conselho Europeu / Banco Central Europeu",
-   "desc": "Christine Lagarde anunciou em 29/10 que deixará o comando do BCE em 7/2/2027, oito meses antes do fim do mandato, previsto para outubro de 2027.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/presidente-do-bce-christine-lagarde-renuncia-ao-cargo-a-partir-de-7-de-fevereiro/"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/mundo/christine-lagarde-renuncia-ao-bce-8-meses-antes-do-fim-de-mandato"
-    }
-   ]
-  },
-  {
    "id": "d20261029-eco-3",
    "cat": "Economia",
    "q": "Com a IFI vendo déficit de 0,5% do PIB em 2026, o governo vai ampliar a contenção de despesas acima de R$ 16,1 bilhões no relatório do 5º bimestre, até 30/11?",
@@ -929,52 +885,6 @@
    ]
   },
   {
-   "id": "d20261031-fin-2",
-   "cat": "Finanças",
-   "q": "O ouro, em meio à fuga para segurança nos mercados, fechará 13/11 acima do fechamento de 30/10 na COMEX?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-12T18:00:00-03:00",
-   "crit": "Sim, se o preço de liquidação (settlement) do contrato de ouro mais negociado da COMEX (CME Group) em 13/11/2026 for maior que o de 30/10/2026. Não, se for igual ou menor.",
-   "src": "CME Group (COMEX, preços de liquidação do ouro)",
-   "desc": "Em 30/10 a bolsa brasileira caiu pela quinta vez seguida e o Nasdaq recuou 2,86%, em dia de forte aversão a risco.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-30102026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261031-tec-1",
-   "cat": "Tecnologia",
-   "q": "A Nvidia, que projetou receita de US$ 108 bilhões para o trimestre, vai divulgar receita acima de US$ 108 bilhões?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.8,
-    0.2
-   ],
-   "close": "2026-11-12T18:00:00-03:00",
-   "crit": "Sim, se o comunicado de resultados da Nvidia do trimestre fiscal encerrado em outubro de 2026, divulgado até 30/11/2026, trouxer receita total maior que US$ 108,0 bilhões. Não, se for igual ou menor. Se o balanço não sair até 30/11, a pergunta será retirada.",
-   "src": "Nvidia (Relações com Investidores)",
-   "desc": "No trimestre anterior a receita foi de US$ 96,2 bilhões, acima dos US$ 92,5 bilhões esperados. A guia para o trimestre atual é de US$ 108 bilhões, com margem de 2% para mais ou para menos.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/nvidia-resultados-segundo-trimestre-2026/"
-    }
-   ]
-  },
-  {
    "id": "d20261031-tec-2",
    "cat": "Tecnologia",
    "q": "A Câmara vai aprovar em plenário o PL 4.675/2025, que cria regras para as grandes plataformas digitais, até 15/12/2026?",
@@ -1146,29 +1056,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/entretenimento/disney-planeja-demissao-em-massa-para-reduzir-20-nos-custos"
-    }
-   ]
-  },
-  {
-   "id": "d20261103-pol-3",
-   "cat": "Política",
-   "q": "Depois da aprovação no Senado, o Congresso vai promulgar a PEC da Segurança Pública até 30/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.7,
-    0.3
-   ],
-   "close": "2026-11-04T08:00:00-03:00",
-   "crit": "Sim, se até 30/11/2026 o Congresso Nacional promulgar a PEC da Segurança Pública, com a emenda constitucional publicada no Diário Oficial da União. Não, se a promulgação não ocorrer nesse prazo ou se o texto voltar à Câmara dos Deputados para nova votação.",
-   "src": "Diário Oficial da União e Congresso Nacional (www.congressonacional.leg.br)",
-   "desc": "O Senado aprovou a PEC, que, segundo a imprensa, segue para promulgação. A pergunta é só se a emenda constitucional será de fato promulgada e publicada no prazo.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/senado-pec-da-seguranca-maioridade"
     }
    ]
   },
@@ -1462,29 +1349,6 @@
    ]
   },
   {
-   "id": "d20261105-esp-2",
-   "cat": "Esporte",
-   "q": "O Flamengo ainda terá pelo menos 6 pontos de vantagem sobre o segundo colocado ao fim da 35ª rodada do Brasileirão?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.45,
-    0.55
-   ],
-   "close": "2026-11-17T22:00:00-03:00",
-   "crit": "Sim, se na tabela oficial da CBF, depois de concluídos os jogos da 35ª rodada de Flamengo e do segundo colocado, o Flamengo tiver 6 pontos ou mais de vantagem sobre o segundo colocado. Não, se a vantagem for menor.",
-   "src": "CBF (tabela do Brasileirão)",
-   "desc": "A vantagem é de 6 pontos hoje, e qualquer tropeço do líder, ou vitória do rival, a reduz.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/brasileirao-flamengo-vence-gremio-e-abre-vantagem-de-6-pontos-na-lideranca"
-    }
-   ]
-  },
-  {
    "id": "d20261105-pol-1",
    "cat": "Política",
    "q": "A comissão mista que vai analisar a MP do 'imposto do pecado' será instalada no Congresso até 30/11?",
@@ -1765,33 +1629,6 @@
    ]
   },
   {
-   "id": "d20261107-eco-1",
-   "cat": "Economia",
-   "q": "Depois de saltar de 11,75% para 12,50% numa semana, a mediana do Focus para a Selic de 2027 ficará acima de 12,50% no boletim de 16/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.45,
-    0.55
-   ],
-   "close": "2026-11-13T18:00:00-03:00",
-   "crit": "Sim, se a mediana da projeção para a Selic no fim de 2027 no Relatório Focus do Banco Central divulgado em 16/11/2026 for maior que 12,50%. Não, se for igual ou menor.",
-   "src": "Banco Central do Brasil (Relatório Focus)",
-   "desc": "No Focus de 3/11, a mediana da Selic de 2027 subiu de 11,75% para 12,50%. Dias depois, o Copom manteve a taxa em 13,75% e citou aumento das incertezas.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-03112026/"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/banco-central-copom-decisao-selic-04112026/"
-    }
-   ]
-  },
-  {
    "id": "d20261107-eco-2",
    "cat": "Economia",
    "q": "A Petrobras vai aumentar o preço do diesel para as distribuidoras até 30/11, com o produto cerca de 20% abaixo da paridade de importação e o subsídio federal em revisão?",
@@ -1867,29 +1704,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/brasil/parlamentares-de-saida-podem-indicar-r-116-bilhoes-em-emendas-de-2027"
-    }
-   ]
-  },
-  {
-   "id": "d20261107-tec-3",
-   "cat": "Tecnologia",
-   "q": "Com mais de US$ 750 milhões em pré-venda e duas semanas para a estreia, GTA 6 chegará aos jogadores em 19/11 sem novo adiamento?",
-   "outs": [
-    "Sim, estreia em 19/11",
-    "Não, Rockstar adia"
-   ],
-   "p": [
-    0.88,
-    0.12
-   ],
-   "close": "2026-11-17T12:00:00-03:00",
-   "crit": "Sim, se, até o encerramento, a Rockstar Games não tiver anunciado nos canais oficiais um novo adiamento e o jogo estiver liberado para PS5 e Xbox Series X|S em 19/11/2026. Não, se a Rockstar anunciar qualquer data posterior a 19/11/2026 antes dessa data. Fonte: comunicados da Rockstar Games.",
-   "src": "Rockstar Games (comunicados oficiais e loja PlayStation/Xbox)",
-   "desc": "A Rockstar divulgou 39 novas imagens e mantém a estreia de GTA 6 em 19/11/2026 para PS5 e Xbox Series X|S. O jogo já foi adiado antes, o que mantém a dúvida entre os fãs.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/entretenimento/games/gta-6-rockstar-divulga-novas-imagens-do-jogo-antes-do-lancamento"
     }
    ]
   },
@@ -2086,75 +1900,6 @@
    ]
   },
   {
-   "id": "d20261108-eco-3",
-   "cat": "Economia",
-   "q": "Com o mercado vendo crescimento de só 1,20% em 2027 e inflação de 4,76%, a mediana do Focus para o PIB de 2027 ficará abaixo de 1,20% no boletim de 16/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-13T18:00:00-03:00",
-   "crit": "Sim, se a mediana de crescimento do PIB de 2027 no Boletim Focus do Banco Central de 16/11/2026 for menor que 1,20%. Não, se for igual ou maior.",
-   "src": "Banco Central do Brasil (Boletim Focus de 16/11/2026)",
-   "desc": "A projeção para o PIB de 2027 caiu de 1,31% para 1,20% no boletim de 3/11, enquanto a de inflação subiu.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-03112026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261108-esp-5",
-   "cat": "Esporte",
-   "q": "O Brasil vai marcar 3 gols ou mais contra Singapura, em 17/11, no segundo amistoso na Ásia?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.62,
-    0.38
-   ],
-   "close": "2026-11-17T03:00:00-03:00",
-   "crit": "Sim, se a Seleção Brasileira marcar 3 gols ou mais nos 90 minutos mais acréscimos de Singapura x Brasil, em 17/11/2026, conforme súmula da CBF. Não, se marcar 2 gols ou menos. Se o jogo for adiado ou cancelado, a pergunta será retirada.",
-   "src": "CBF (súmula e resultado oficial do amistoso)",
-   "desc": "A partida é às 7h de Brasília, em Singapura, contra um adversário bem abaixo do Brasil no ranking da Fifa.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/selecao-brasileira-inicia-apresentacao-para-jogos-contra-japao-e-singapura"
-    }
-   ]
-  },
-  {
-   "id": "d20261108-eco-4",
-   "cat": "Economia",
-   "q": "O governo, que paga R$ 2,12 por litro de diesel e já prorrogou o subsídio duas vezes, vai estendê-lo além de 26/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.8,
-    0.2
-   ],
-   "close": "2026-11-17T12:00:00-03:00",
-   "crit": "Sim, se, até 26/11/2026, for publicado no Diário Oficial da União (decreto, medida provisória, portaria ou ato equivalente) ou anunciado oficialmente pelo governo federal ato que mantenha a subvenção ao diesel além de 26/11/2026. Não, se o prazo vencer em 26/11/2026 sem ato de prorrogação. Fonte: Diário Oficial da União e comunicados do governo federal.",
-   "src": "Diário Oficial da União e Agência Gov (comunicados oficiais do governo federal)",
-   "desc": "A subvenção de R$ 2,12 por litro vale até 26/11, custa cerca de R$ 40 bilhões no ano e já foi renovada em setembro e em outubro; o governo estuda nova extensão.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/colunas/andreza-matais/governo-deve-prorrogar-subsidio-ao-diesel-para-conter-inflacao-e-greve"
-    }
-   ]
-  },
-  {
    "id": "d20261108-esp-6",
    "cat": "Esporte",
    "q": "Quem será campeão da Copa do Brasil na final única de 6/12, no Mané Garrincha, entre Grêmio e Palmeiras?",
@@ -2224,29 +1969,6 @@
    ]
   },
   {
-   "id": "d20261111-eco-1",
-   "cat": "Economia",
-   "q": "O governo vai protocolar no Congresso, até 30/11, o projeto de ajuste fiscal de R$ 70 bilhões a R$ 80 bilhões para 2027?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.55,
-    0.45
-   ],
-   "close": "2026-11-13T12:00:00-03:00",
-   "crit": "Sim, se, até 30/11/2026, um projeto de lei ou projeto de lei complementar de ajuste fiscal que altere o cálculo dos pisos de saúde e educação for protocolado na Câmara ou no Senado, conforme os sites do Congresso Nacional. Não, caso contrário.",
-   "src": "Congresso Nacional (Câmara dos Deputados e Senado Federal)",
-   "desc": "Segundo a imprensa, o texto retiraria receitas extraordinárias do cálculo dos pisos de saúde e educação e deve ser apresentado nos próximos dias.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/governo-acerta-com-congresso-projeto-de-ajuste-fiscal-de-ate-r-80-bi-em-2027-diz-fonte/"
-    }
-   ]
-  },
-  {
    "id": "d20261111-fin-2",
    "cat": "Finanças",
    "q": "Com a ata do Copom indicando pausa nos cortes sem prazo definido, o Copom manterá a Selic em 13,75% em dezembro?",
@@ -2266,52 +1988,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/economia/decisao-copom-manutencao-taxa-selic-pressao-fiscal/"
-    }
-   ]
-  },
-  {
-   "id": "d20261111-tec-1",
-   "cat": "Tecnologia",
-   "q": "GTA 6, que já foi adiado duas vezes, estará disponível para jogar até 20/11, sem novo adiamento?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.85,
-    0.15
-   ],
-   "close": "2026-11-16T18:00:00-03:00",
-   "crit": "Sim, se o GTA 6 for liberado para jogar, em PlayStation ou Xbox, até 20/11/2026, conforme a Rockstar Games ou a Take-Two. Não, se a Rockstar anunciar novo adiamento ou se o jogo não estiver disponível nessa data.",
-   "src": "Rockstar Games / Take-Two Interactive (comunicados oficiais)",
-   "desc": "A estreia está marcada para 19/11, depois de adiamentos de 2025 para maio e depois para novembro de 2026.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/business/global/exercito-dos-eua-oferece-folga-para-jogar-gta-6-a-soldados-que-renovarem-contrato/"
-    }
-   ]
-  },
-  {
-   "id": "d20261111-neg-1",
-   "cat": "Negócios",
-   "q": "A B3, que divulga balanço em 12/11, terá lucro líquido no 3º trimestre maior que o do 2º trimestre de 2026?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.55,
-    0.45
-   ],
-   "close": "2026-11-12T12:00:00-03:00",
-   "crit": "Sim, se o lucro líquido do 3T26 da B3, no release de resultados divulgado até 20/11/2026, for maior que o lucro líquido do 2T26 informado no mesmo documento. Não, se for igual ou menor. Se o balanço não sair até 20/11, a pergunta será retirada.",
-   "src": "B3 (Relações com Investidores, release 3T26)",
-   "desc": "A B3 divulga o balanço do 3º trimestre em meio à oscilação do dólar e dos juros.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/calendario-de-resultados-terceiro-trimestre-2026-da-bolsa-brasileira/"
     }
    ]
   },
@@ -2433,29 +2109,6 @@
    ]
   },
   {
-   "id": "d20261111-tec-3",
-   "cat": "Tecnologia",
-   "q": "Com o governo subindo o tom contra as big techs, a Câmara vai aprovar o texto-base do PL 4675/25, que regula economicamente as grandes plataformas digitais, até 21/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.4,
-    0.6
-   ],
-   "close": "2026-11-16T18:00:00-03:00",
-   "crit": "Sim, se o plenário da Câmara dos Deputados aprovar o texto-base do PL 4675/25 até 21/11/2026, conforme o registro de votações no site da Câmara. Não, se o texto não for votado, for retirado de pauta, for rejeitado ou a votação ficar para depois de 21/11/2026.",
-   "src": "Câmara dos Deputados (Agência Câmara e painel de votações do plenário)",
-   "desc": "O relator, deputado Aliel Machado, disse ao InfoMoney que pretende levar o projeto ao plenário na terça-feira (17). Há quem defenda regras mais duras para as plataformas e quem veja risco à inovação e à liberdade de expressão; adiamentos de pauta são comuns.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/proposta-sobre-regulacao-das-big-techs-deve-ser-votada-na-semana-que-vem-diz-relator/"
-    }
-   ]
-  },
-  {
    "id": "d20261112-eco-1",
    "cat": "Economia",
    "q": "Com o desemprego em 5,2%, o menor nível para um trimestre desde 2012, a taxa de desocupação do trimestre encerrado em outubro ficará abaixo de 5,2%?",
@@ -2537,52 +2190,6 @@
    ]
   },
   {
-   "id": "d20261112-tec-1",
-   "cat": "Tecnologia",
-   "q": "Em meio à corrida bilionária das big techs por IA, a Amazon (AMZN) fechará 20/11 acima do fechamento de 13/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-13T12:00:00-03:00",
-   "crit": "Sim, se o fechamento de AMZN na Nasdaq em 20/11/2026 for maior que o fechamento de 13/11/2026. Não, se for igual ou menor.",
-   "src": "Nasdaq (cotações históricas de AMZN)",
-   "desc": "Pergunta sobre a variação semanal da ação; não é recomendação de investimento.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/google-amazon-meta-e-microsoft-investirao-us-650-bi-com-corrida-intensa-por-ia/"
-    }
-   ]
-  },
-  {
-   "id": "d20261112-tec-2",
-   "cat": "Tecnologia",
-   "q": "Depois do tombo das ações de IA em Wall Street, a Nvidia (NVDA) fechará 20/11 acima do fechamento de 13/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-13T12:00:00-03:00",
-   "crit": "Sim, se o fechamento de NVDA na Nasdaq em 20/11/2026 for maior que o fechamento de 13/11/2026. Não, se for igual ou menor.",
-   "src": "Nasdaq (cotações históricas de NVDA)",
-   "desc": "Pergunta sobre a variação semanal da ação; não é recomendação de investimento.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/nvidia-divulga-balanco-que-pode-definir-humor-no-mercado/"
-    }
-   ]
-  },
-  {
    "id": "d20261112-esp-1",
    "cat": "Esporte",
    "q": "São Paulo x Fluminense, no Morumbis, em 19/11, pela 35ª rodada do Brasileirão: quem leva?",
@@ -2629,29 +2236,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/esportes/cbf-detalha-datas-horarios-e-locais-das-rodadas-35-e-36-do-brasileirao"
-    }
-   ]
-  },
-  {
-   "id": "d20261112-pol-2",
-   "cat": "Política",
-   "q": "Depois de o Senado aprovar a renegociação de dívidas rurais (MP 1.376/2026), a lei será sancionada e publicada no Diário Oficial até 27/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.6,
-    0.4
-   ],
-   "close": "2026-11-17T18:00:00-03:00",
-   "crit": "Sim, se a lei de conversão da MP 1.376/2026 for sancionada e publicada no Diário Oficial da União até 27/11/2026. Não, se não for publicada até essa data ou se houver veto total.",
-   "src": "Diário Oficial da União e Planalto",
-   "desc": "O texto aprovado em 11/11 segue para sanção; produtores pedem pressa, e o governo e o setor financeiro discutem o custo da medida.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/comissao-mista-aprova-mp-da-renegociacao-de-dividas-rurais"
     }
    ]
   },
@@ -2808,75 +2392,6 @@
    ]
   },
   {
-   "id": "d20261113-fin-2",
-   "cat": "Finanças",
-   "q": "Com o Brent em torno de US$ 92 depois de ter passado de US$ 115, o preço spot do petróleo fechará 20/11 abaixo de US$ 90 o barril?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.38,
-    0.62
-   ],
-   "close": "2026-11-13T12:00:00-03:00",
-   "crit": "Sim, se o preço spot do Brent em 20/11/2026, na série diária da EIA (Europe Brent Spot Price FOB), for menor que US$ 90,00 por barril. Não, se for igual ou maior.",
-   "src": "EIA (Europe Brent Spot Price FOB, série diária)",
-   "desc": "O Brent recuou nas últimas semanas com a expectativa de desfecho no conflito com o Irã; em 12/11 operava perto de US$ 92.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-12112026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261113-tec-1",
-   "cat": "Tecnologia",
-   "q": "Com as big techs sob pressão por gastos bilionários em IA, a Microsoft (MSFT) fechará 20/11 acima do fechamento de 13/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-13T12:00:00-03:00",
-   "crit": "Sim, se o fechamento de MSFT na Nasdaq em 20/11/2026 for maior que o fechamento de 13/11/2026. Não, se for igual ou menor.",
-   "src": "Nasdaq (cotações históricas de MSFT)",
-   "desc": "Pergunta sobre a variação semanal da ação; não é recomendação de investimento.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/futuros-de-ny-caem-com-incertezas-sobre-a-nvidia-e-inflacao-ao-produtor-no-radar/"
-    }
-   ]
-  },
-  {
-   "id": "d20261113-tec-2",
-   "cat": "Tecnologia",
-   "q": "Com as ações de tecnologia ainda oscilando por incertezas em Wall Street, a Apple (AAPL) fechará 20/11 acima do fechamento de 13/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-13T12:00:00-03:00",
-   "crit": "Sim, se o fechamento de AAPL na Nasdaq em 20/11/2026 for maior que o fechamento de 13/11/2026. Não, se for igual ou menor.",
-   "src": "Nasdaq (cotações históricas de AAPL)",
-   "desc": "Pergunta sobre a variação semanal da ação; não é recomendação de investimento.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/futuros-de-ny-caem-com-incertezas-sobre-a-nvidia-e-inflacao-ao-produtor-no-radar/"
-    }
-   ]
-  },
-  {
    "id": "d20261113-esp-1",
    "cat": "Esporte",
    "q": "Quem leva Vasco x Internacional, em 19/11, pela 35ª rodada do Brasileirão?",
@@ -2923,33 +2438,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/esportes/cbf-detalha-datas-horarios-e-locais-das-rodadas-35-e-36-do-brasileirao"
-    }
-   ]
-  },
-  {
-   "id": "d20261113-pol-1",
-   "cat": "Política",
-   "q": "O Plenário do STF vai referendar, por maioria, a liminar de Dino que manteve o fim da escala 6x1 em 16/12 e flexibilizou as regras de transição?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.72,
-    0.28
-   ],
-   "close": "2026-11-13T10:00:00-03:00",
-   "crit": "Sim, se, até 20/11/2026, a maioria dos ministros do STF votar para referendar a liminar concedida em 12/11/2026 pelo ministro Flávio Dino nas ações sobre a escala 6x1, conforme o portal do STF. Não, se a liminar for rejeitada ou se a análise for suspensa (pedido de vista ou destaque) sem conclusão até 20/11.",
-   "src": "Portal do STF (consulta processual e notícias do STF)",
-   "desc": "A sessão virtual extraordinária vai das 11h de 13/11 às 11h de 16/11. A liminar manteve a mudança para 16/12 e permitiu distribuir as 42 horas semanais em cinco dias.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/fim-da-escala-6x1-stf-analisa-a-partir-de-sexta-feira-decisao-de-dino/"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/colunas/manoela-alcantara/dino-mantem-fim-da-escala-6x1-em-dezembro-e-flexibiliza-regras"
     }
    ]
   },
@@ -3027,33 +2515,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/bitcoin-perde-us-70-mil-e-amplia-queda-ate-onde-o-btc-pode-cair/"
-    }
-   ]
-  },
-  {
-   "id": "d20261113-neg-3",
-   "cat": "Negócios",
-   "q": "Depois de a FAA parar todas as decolagens nos EUA por falha de comunicação, atrasando mais de 10 mil voos, o governo americano vai divulgar a causa oficial do problema até 20/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.55,
-    0.45
-   ],
-   "close": "2026-11-16T12:00:00-03:00",
-   "crit": "Sim, se, até 20/11/2026 (23h59, horário de Brasília), a FAA ou outro órgão do governo dos EUA divulgar em comunicado oficial a causa da paralisação nacional de voos de 13/11/2026. Não, se não houver comunicado oficial com a causa até essa data (relatos de fontes ou da imprensa não valem).",
-   "src": "FAA (faa.gov/newsroom) e comunicados do Departamento de Transportes dos EUA",
-   "desc": "A FAA mandou parar as decolagens em todo o país em 13/11 por problemas de comunicação entre controladores e pilotos. Em 2023, uma pane parecida teve causa apontada em poucos dias; a pergunta mede se o órgão oficial dará a explicação em uma semana.",
-   "news": [
-    {
-     "name": "g1",
-     "url": "https://g1.globo.com/mundo/noticia/2026/11/13/suspensao-de-voos-nos-eua-e-a-segunda-paralisacao-nacional-desde-o-11-de-setembro.ghtml"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mundo/fbi-investiga-se-atualizacao-de-software-provocou-apagao-aereo-nos-eua/"
     }
    ]
   },
@@ -3196,52 +2657,6 @@
    ]
   },
   {
-   "id": "d20261114-tec-1",
-   "cat": "Tecnologia",
-   "q": "GTA 6 será lançado em 19/11, como marcado, sem novo adiamento?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.88,
-    0.12
-   ],
-   "close": "2026-11-17T12:00:00-03:00",
-   "crit": "Sim, se o jogo Grand Theft Auto VI ficar disponível ao público para PS5 e Xbox Series X|S em 19/11/2026, conforme a Rockstar Games. Não, se o lançamento for adiado.",
-   "src": "Rockstar Games e Take-Two Interactive (comunicados oficiais)",
-   "desc": "A versão física padrão virá sem disco, só com código de download, e o jogo ocupará 212 GB no PS5.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/colunas/metropoles-games/gta-6-tera-versao-fisica-sem-disco-e-exigira-212-gb-no-ps5"
-    }
-   ]
-  },
-  {
-   "id": "d20261114-tec-2",
-   "cat": "Tecnologia",
-   "q": "A Nvidia vai projetar para o próximo trimestre receita acima dos US$ 108 bilhões previstos para o atual?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.78,
-    0.22
-   ],
-   "close": "2026-11-17T12:00:00-03:00",
-   "crit": "Sim, se o comunicado de resultados da Nvidia, divulgado em 17/11/2026, trouxer projeção (valor central) de receita para o trimestre seguinte acima de US$ 108 bilhões. Não, se for igual ou menor.",
-   "src": "Nvidia (Relações com Investidores, comunicado de resultados)",
-   "desc": "O balanço sai em 17/11, em meio à troca de comando na empresa e à pressão sobre as ações de IA.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/nvidia-o-que-14-saidas-repentinas-de-ceos-podem-dizer-sobre-o-futuro-das-acoes/"
-    }
-   ]
-  },
-  {
    "id": "d20261114-neg-1",
    "cat": "Negócios",
    "q": "A Magazine Luiza (MGLU3), que subiu forte após o balanço do 3º tri, fechará 27/11 acima do fechamento de 13/11?",
@@ -3338,29 +2753,6 @@
    ]
   },
   {
-   "id": "d20261114-pol-2",
-   "cat": "Política",
-   "q": "Os presidentes dos EUA e da China vão se reunir pessoalmente na cúpula da Apec, em Shenzhen, até 20/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.7,
-    0.3
-   ],
-   "close": "2026-11-16T12:00:00-03:00",
-   "crit": "Sim, se, até 20/11/2026, houver encontro presencial entre os presidentes dos EUA e da China na cúpula da Apec, em Shenzhen, confirmado por comunicado oficial da Casa Branca ou da chancelaria chinesa. Não, caso contrário.",
-   "src": "Casa Branca e Ministério das Relações Exteriores da China (comunicados)",
-   "desc": "A cúpula da Apec ocorre na próxima semana e o mercado acompanha o clima entre as duas maiores economias.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-13112026/"
-    }
-   ]
-  },
-  {
    "id": "d20261114-pol-3",
    "cat": "Política",
    "q": "Com a Câmara pedindo ao STF que derrube seis pontos da liminar de Dino sobre a escala 6x1, o Supremo vai alterar ao menos um deles até 16/12?",
@@ -3432,29 +2824,6 @@
    ]
   },
   {
-   "id": "d20261115-tec-1",
-   "cat": "Tecnologia",
-   "q": "Depois de tantos adiamentos, GTA 6 chegará aos consoles em 19/11, como marcado, sem novo adiamento?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.85,
-    0.15
-   ],
-   "close": "2026-11-17T12:00:00-03:00",
-   "crit": "Sim, se o jogo Grand Theft Auto VI for lançado oficialmente, com download ou venda liberados, em 19/11/2026 (horário de Brasília ou fuso local de lançamento), conforme comunicado da Rockstar Games ou da Take-Two. Não, se o lançamento for adiado ou ocorrer em outra data.",
-   "src": "Rockstar Games / Take-Two Interactive (comunicados oficiais)",
-   "desc": "O lançamento está marcado para 19/11/2026, para PS5 e Xbox Series, em versão digital e física.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/entretenimento/game/gta-6-preco-r-416"
-    }
-   ]
-  },
-  {
    "id": "d20261115-tec-2",
    "cat": "Tecnologia",
    "q": "Em meio ao vaivém das big techs de Wall Street, a Tesla fechará 20/11 acima do fechamento de 13/11?",
@@ -3474,31 +2843,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-13112026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261115-esp-1",
-   "cat": "Esporte",
-   "q": "Depois da derrota para o Japão, o Brasil vai vencer Singapura no último amistoso do ano, em 17/11?",
-   "outs": [
-    "Vitória do Brasil",
-    "Empate",
-    "Vitória de Singapura"
-   ],
-   "p": [
-    0.74,
-    0.16,
-    0.1
-   ],
-   "close": "2026-11-17T05:00:00-03:00",
-   "crit": "Vitória do Brasil, se o Brasil vencer no tempo normal o amistoso contra Singapura de 17/11/2026 (7h de Brasília, em Singapura). Empate, se terminar empatado. Vitória de Singapura, se Singapura vencer, conforme a súmula e o resultado oficial da CBF.",
-   "src": "CBF (súmula e resultado oficial)",
-   "desc": "A Seleção perdeu para o Japão por 3 x 2 em 14/11 e fecha a Data Fifa contra Singapura.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/selecao-brasileira-inicia-apresentacao-para-jogos-contra-japao-e-singapura"
     }
    ]
   },
@@ -3524,52 +2868,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/esportes/cbf-detalha-datas-horarios-e-locais-das-rodadas-35-e-36-do-brasileirao"
-    }
-   ]
-  },
-  {
-   "id": "d20261115-pol-1",
-   "cat": "Política",
-   "q": "Com o texto-base do ajuste fiscal de R$ 50 bi a R$ 60 bi aprovado por 45 a 31, o Senado vai concluir a votação do projeto, com os destaques, até 19/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.75,
-    0.25
-   ],
-   "close": "2026-11-16T20:00:00-03:00",
-   "crit": "Sim, se o Plenário do Senado Federal concluir, até 19/11/2026, a votação do PLP 299/2026 (texto-base e destaques) e enviar o projeto à Câmara, conforme o site do Senado. Não, caso contrário.",
-   "src": "Agência Senado / site do Senado Federal",
-   "desc": "Os destaques estavam previstos para terça (17/11). O texto prevê novo corte linear de 10% em benefícios tributários e teto menor para o crescimento das despesas.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/senado-aprova-texto-base-do-ajuste-fiscal-do-governo-lula-por-45-votos-a-31/"
-    }
-   ]
-  },
-  {
-   "id": "d20261115-pol-2",
-   "cat": "Política",
-   "q": "Com votação anunciada para terça (17/11), a Câmara vai aprovar o projeto de regulação econômica das big techs, o PL 4675/25, até 30/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.35,
-    0.65
-   ],
-   "close": "2026-11-17T10:00:00-03:00",
-   "crit": "Sim, se o Plenário da Câmara dos Deputados aprovar o texto-base do PL 4675/2025 até 30/11/2026, conforme o site da Câmara. Não, caso contrário.",
-   "src": "Câmara dos Deputados (site e Agência Câmara)",
-   "desc": "O relator disse que o projeto, que cria no Cade uma superintendência para mercados digitais, deve ir ao plenário em 17/11, se houver votos.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/proposta-sobre-regulacao-das-big-techs-deve-ser-votada-na-semana-que-vem-diz-relator/"
     }
    ]
   },
@@ -3668,29 +2966,6 @@
    ]
   },
   {
-   "id": "d20261115-pol-4",
-   "cat": "Política",
-   "q": "Com 36% de faltas no 2º dia do Enem 2026 e ataques hackers à página do Inep, o gabarito oficial sai mesmo na quarta (18/11), como o governo prometeu?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.85,
-    0.15
-   ],
-   "close": "2026-11-17T20:00:00-03:00",
-   "crit": "Sim, se o Inep divulgar o gabarito oficial das provas do Enem 2026 até 23h59 de 18/11/2026, conforme seu site oficial. Não, se a divulgação ocorrer depois dessa data.",
-   "src": "Inep (gov.br/inep)",
-   "desc": "O Inep marcou o gabarito oficial para 18/11, e as notas individuais só saem em janeiro de 2027. O segundo dia teve abstenção preliminar de 36%, a maior em anos.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/enem-2026-mais-de-um-terco-dos-candidatos-nao-compareceu-ao-2o-dia"
-    }
-   ]
-  },
-  {
    "id": "d20261115-neg-4",
    "cat": "Negócios",
    "q": "Com R$ 7,5 bilhões de prejuízo só até setembro, os Correios vão fechar 2026 com perda maior que os R$ 8,5 bilhões de 2025?",
@@ -3783,31 +3058,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/previa-pib-focus-falas-fed-agenda-segunda-feira-16112026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261116-esp-1",
-   "cat": "Esporte",
-   "q": "Alemanha x Holanda, na última rodada da fase de grupos da Nations League, em 16/11: quem leva?",
-   "outs": [
-    "Alemanha",
-    "Empate",
-    "Holanda"
-   ],
-   "p": [
-    0.36,
-    0.28,
-    0.36
-   ],
-   "close": "2026-11-16T12:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado do jogo Alemanha x Holanda de 16/11/2026 nos 90 minutos mais acréscimos, conforme a súmula e o site oficial da UEFA. Empate, se terminar igualado.",
-   "src": "UEFA (uefa.com, Nations League)",
-   "desc": "O jogo está na agenda de segunda-feira (16/11), na última rodada da fase de grupos, com 10 partidas.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/nations-league-com-alemanha-x-holanda-veja-agenda-desta-segunda-feira"
     }
    ]
   },
@@ -4300,29 +3550,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/brasil/apos-eleicoes-foco-de-lula-e-consolidar-ministerio-da-seguranca-este-mes"
-    }
-   ]
-  },
-  {
-   "id": "d20261117-tec-3",
-   "cat": "Tecnologia",
-   "q": "Com o balanço da Nvidia saindo hoje após o fechamento e dúvidas sobre o ritmo da IA, a receita do 3º trimestre fiscal passará de US$ 108 bilhões?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.8,
-    0.2
-   ],
-   "close": "2026-11-17T17:30:00-03:00",
-   "crit": "Sim, se o comunicado de resultados do 3º trimestre do ano fiscal de 2027 da Nvidia, divulgado em 17/11/2026, informar receita total acima de US$ 108 bilhões. Não, se a receita informada for de US$ 108 bilhões ou menos.",
-   "src": "Comunicado de resultados da Nvidia (nvidia.com/investor-relations)",
-   "desc": "O Goldman Sachs projeta receita de US$ 110,1 bilhões, ligeiramente acima do consenso, segundo a imprensa; a Nvidia costuma superar a própria projeção.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/nvidia-divulga-balanco-cercada-por-duvidas-sobre-expansao-da-ia-e-sucessao-de-ceo/"
     }
    ]
   },
@@ -10684,6 +9911,282 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/brasil/sabesp-anuncia-reajuste-tarifario-medio-de-62-a-partir-de-janeiro-de-2027/"
+    }
+   ]
+  },
+  {
+   "id": "d20261202-eco-1",
+   "cat": "Economia",
+   "q": "O IPCA de novembro, que o IBGE divulga em dezembro, vai subir mais de 0,25% depois de o IPCA-15 marcar 0,22% com tomate e carnes em alta?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-08T18:00:00-03:00",
+   "crit": "Sim, se o IBGE divulgar IPCA de novembro de 2026 acima de 0,25%. Não, se for igual ou menor que 0,25%.",
+   "src": "IBGE (SIDRA, IPCA)",
+   "desc": "O IPCA-15 de novembro subiu 0,22%, abaixo do esperado, com o grupo Alimentação e Bebidas em 1,51% (tomate +38,9%, carnes +3,65%). O IPCA cheio de novembro mostra se a pressão dos alimentos continuou.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/ipca-15-previa-inflacao-ibge-novembro-2026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261202-eco-2",
+   "cat": "Economia",
+   "q": "Depois de sete quedas seguidas, o Boletim Focus de 14/12 vai mostrar a projeção de crescimento do PIB de 2027 abaixo de 0,90%?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-11T18:00:00-03:00",
+   "crit": "Sim, se o Boletim Focus do Banco Central de 14/12/2026 trouxer mediana do PIB de 2027 abaixo de 0,90%. Não, se for igual ou maior que 0,90%.",
+   "src": "Banco Central do Brasil (Boletim Focus)",
+   "desc": "No Focus de 30/11 a projeção para o PIB de 2027 caiu de 1% para 0,90%, sétima queda semanal seguida, enquanto o PMI da indústria foi a 43,4, o pior nível desde maio de 2020.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-30112026/"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/pmi-retracao-da-industria-do-brasil-se-aprofunda-em-novembro-com-queda-da-demanda/"
+    }
+   ]
+  },
+  {
+   "id": "d20261202-fin-1",
+   "cat": "Finanças",
+   "q": "Depois de cair 2,08% em 1º/12, com a estreia do novo ministro da Fazenda frustrando o mercado, o Ibovespa fechará 11/12 acima de 174.631 pontos?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-02T09:30:00-03:00",
+   "crit": "Sim, se o fechamento do Ibovespa em 11/12/2026 for maior que 174.631,18 pontos (fechamento de 1/12). Não, se for igual ou menor, ou se não houver pregão em 11/12.",
+   "src": "B3 (fechamento oficial do Ibovespa)",
+   "desc": "O Ibovespa fechou 1/12 em 174.631 pontos, queda de 2,08%, no primeiro pregão de dezembro, com os juros futuros em alta e o discurso do novo ministro da Fazenda considerado protocolar.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-01122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261202-fin-2",
+   "cat": "Finanças",
+   "q": "Com o dólar fechando 1º/12 a R$ 5,587, a PTAX de venda de 11/12 ficará acima de R$ 5,60?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.42,
+    0.58
+   ],
+   "close": "2026-12-02T09:30:00-03:00",
+   "crit": "Sim, se a PTAX de venda divulgada pelo Banco Central para 11/12/2026 for maior que R$ 5,60. Não, se for igual ou menor.",
+   "src": "Banco Central do Brasil (PTAX)",
+   "desc": "O dólar comercial subiu 0,33% em 1º/12, a R$ 5,587, e a projeção do Focus para o fim de 2026 é de R$ 5,60.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-01122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261202-tec-1",
+   "cat": "Tecnologia",
+   "q": "O CEO da Nvidia vai participar da audiência pública da Comissão Bancária do Senado dos EUA marcada para 3/12 sobre chips de IA e China?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.88,
+    0.12
+   ],
+   "close": "2026-12-03T08:00:00-03:00",
+   "crit": "Sim, se o registro oficial da Comissão Bancária do Senado dos EUA mostrar o CEO da Nvidia depondo na audiência de 3/12/2026. Não, se a audiência for adiada ou ele não comparecer.",
+   "src": "Comissão Bancária do Senado dos EUA (banking.senate.gov)",
+   "desc": "Depois de depor a portas fechadas na Câmara em 1º/12, o CEO da Nvidia tem audiência pública no Senado dos EUA em 3/12, às 12h de Brasília, sobre controle de exportação de chips avançados de IA.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/tecnologia/noticia/2026/12/01/eua-china-huang-congresso.ghtml"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/business/nvidia-reforca-controle-sobre-chips-de-ia-apos-preocupacao-com-desvio-para-a-china/"
+    }
+   ]
+  },
+  {
+   "id": "d20261202-tec-2",
+   "cat": "Tecnologia",
+   "q": "Depois de as duas empresas se processarem por segredos comerciais, Apple e OpenAI vão encerrar por acordo ou desistência ao menos uma das ações até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.2,
+    0.8
+   ],
+   "close": "2026-12-20T18:00:00-03:00",
+   "crit": "Sim, se, até 31/3/2027, registro judicial ou comunicado das empresas mostrar acordo ou desistência que encerre ao menos uma das duas ações. Não, se ambas seguirem em andamento.",
+   "src": "Registros judiciais (CourtListener/PACER) e comunicados da Apple e da OpenAI",
+   "desc": "Em 27/11 a OpenAI processou a Apple por suposto roubo de segredos comerciais e bloqueio de fornecedores, depois de a Apple já ter processado a OpenAI neste ano.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/tecnologia/noticia/2026/11/27/open-ai-apple-ia-segredo-processo.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261202-neg-1",
+   "cat": "Negócios",
+   "q": "Depois de os EUA proporem tarifa de 10% sobre aviões prontos do Brasil, a medida será oficializada no Federal Register até 31/12/2026?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2026-12-20T18:00:00-03:00",
+   "crit": "Sim, se, até 31/12/2026, o Federal Register ou a USTR publicar ato que institua tarifa de 10% sobre aeronaves brasileiras. Não, se não houver publicação nesse prazo.",
+   "src": "Federal Register e USTR (ustr.gov)",
+   "desc": "A Embraer disse que a tarifa pode elevar passagens e inflação nos EUA, e o governo brasileiro chamou a medida de descabida.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/noticia/2026/11/26/embraer-aeronaves-eua.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261202-neg-2",
+   "cat": "Negócios",
+   "q": "Com dívida de R$ 65 bilhões, a Raízen vai anunciar por fato relevante acordo para vender sua divisão de distribuição de combustíveis até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2026-12-20T18:00:00-03:00",
+   "crit": "Sim, se, até 31/3/2027, a Raízen divulgar fato relevante na CVM com contrato ou acordo vinculante de venda da distribuição de combustíveis. Não, se não houver.",
+   "src": "Raízen (RI) e CVM",
+   "desc": "Em 27/11 o fundador e acionista disse à Reuters que a venda da distribuição é uma das alternativas, sem processo formal em andamento, em meio à maior recuperação extrajudicial do país.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/noticia/2026/11/27/raizen-avalia-venda-de-sua-divisao-de-distribuicao-de-combustiveis.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261202-esp-1",
+   "cat": "Esporte",
+   "q": "Quem leva Cruzeiro x Internacional, em 2/12, na rodada final do Brasileirão, com o Inter lutando contra o rebaixamento?",
+   "outs": [
+    "Cruzeiro",
+    "Empate",
+    "Internacional"
+   ],
+   "p": [
+    0.42,
+    0.27,
+    0.31
+   ],
+   "close": "2026-12-02T18:00:00-03:00",
+   "crit": "Vence a opção do resultado em 90 minutos (mais acréscimos) de Cruzeiro x Internacional, em 2/12/2026 às 21h30, conforme súmula e tabela da CBF.",
+   "src": "CBF (súmula e tabela do Brasileirão)",
+   "desc": "O Cruzeiro já é terceiro colocado, com 69 pontos e vaga na Libertadores; o Internacional abre a última rodada no Z4."
+  },
+  {
+   "id": "d20261202-esp-2",
+   "cat": "Esporte",
+   "q": "Quem leva Santos x Botafogo, em 2/12, na última rodada do Brasileirão, com o Botafogo ainda ameaçado de rebaixamento?",
+   "outs": [
+    "Santos",
+    "Empate",
+    "Botafogo"
+   ],
+   "p": [
+    0.4,
+    0.28,
+    0.32
+   ],
+   "close": "2026-12-02T18:00:00-03:00",
+   "crit": "Vence a opção do resultado em 90 minutos (mais acréscimos) de Santos x Botafogo, em 2/12/2026 às 21h30, conforme súmula e tabela da CBF.",
+   "src": "CBF (súmula e tabela do Brasileirão)",
+   "desc": "O Santos, em 7º com 53 pontos, joga por vaga na fase preliminar da Libertadores; o Botafogo pode se manter na Série A com vitória."
+  },
+  {
+   "id": "d20261202-pol-1",
+   "cat": "Política",
+   "q": "A Câmara vai aprovar em plenário, até 22/12, a medida provisória do novo Desenrola, que autoriza a União a gastar até R$ 15 bilhões na compra de dívidas?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-12T18:00:00-03:00",
+   "crit": "Sim, se o plenário da Câmara dos Deputados aprovar a MP do Desenrola 3.0 até 22/12/2026, conforme o site da Câmara. Não, se não for votada ou for rejeitada até essa data.",
+   "src": "Câmara dos Deputados (tramitação da MP)",
+   "desc": "A comissão mista tenta votar o parecer em 2/12; o recesso começa em 23/12 e a MP perde a validade se não passar nas duas Casas até 4/3/2027.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/aliados-de-lula-temem-deixar-votacao-do-desenrola-e-das-bets-para-2027"
+    }
+   ]
+  },
+  {
+   "id": "d20261202-pol-2",
+   "cat": "Política",
+   "q": "O presidente da Argentina vai comparecer pessoalmente à cúpula do Mercosul de 4/12, em Montevidéu, em meio a tensões entre Brasil e Argentina?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2026-12-04T08:00:00-03:00",
+   "crit": "Sim, se comunicado oficial ou registro da cúpula do Mercosul de 4/12/2026 mostrar o presidente argentino presente em Montevidéu. Não, se ele não comparecer pessoalmente.",
+   "src": "Presidência do Uruguai e Mercosul (mercosur.int)",
+   "desc": "A cúpula marca a passagem da presidência rotativa do Uruguai para a Argentina e debate o acordo com a União Europeia, em vigor provisório desde 1º/5, e divergências sobre acordos fora do bloco.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/02/acordo-com-ue-avanca-mas-tensoes-entre-lula-e-milei-desafiam-mercosul.ghtml"
     }
    ]
   }
