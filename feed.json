@@ -10243,6 +10243,56 @@
      "url": "https://www.metropoles.com/brasil/senadores-querem-que-lula-acelere-indicacao-ao-stf-para-votar-ainda-em-2026"
     }
    ]
+  },
+  {
+   "id": "d20261202-eco-4",
+   "cat": "Economia",
+   "q": "Com o PIB em queda de 0,4% no 3º trimestre, o governo vai enviar ao Congresso até 22/12 a PEC do novo pacote fiscal?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2026-12-11T18:00:00-03:00",
+   "crit": "Sim, se a Câmara ou o Senado registrar, até 22/12/2026, uma PEC de autoria do Poder Executivo com medidas de ajuste fiscal. Não, se não houver esse registro até a data. Anúncio sem envio do texto não conta.",
+   "src": "Câmara dos Deputados, Senado Federal e Diário Oficial da União",
+   "desc": "O ministro da Fazenda confirmou em 2/12 que o governo prepara um novo pacote, provavelmente por PEC, e o líder do PT no Senado falou em enviar e votar ainda neste ano.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/durigan-confirma-novo-pacote-fiscal-e-diz-ser-natural-queda-do-pib-com-juros-altos/"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/governo-quer-apresentar-e-votar-novo-pacote-fiscal-ainda-neste-ano-diz-lider-do-pt/"
+    }
+   ]
+  },
+  {
+   "id": "d20261202-neg-3",
+   "cat": "Negócios",
+   "q": "Na divisão da Azzas 2154 em duas empresas, as ações da nova SOMA vão começar a ser negociadas na B3 até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se a B3 ou comunicado da companhia confirmar que as ações da SOMA estrearam na bolsa até 31/3/2027. Não, se a negociação não tiver começado até essa data.",
+   "src": "B3, CVM e fatos relevantes da companhia",
+   "desc": "O conselho da Azzas aprovou as etapas da cisão que cria a Arezzo&Co e a SOMA. A estreia depende da conclusão da operação, do registro na CVM e da listagem no Novo Mercado.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/azzas-2154-aprova-etapas-de-reorganizacao-para-separar-arezzoco-e-soma/"
+    }
+   ]
   }
  ],
  "resolutions": {
