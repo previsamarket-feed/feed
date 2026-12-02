@@ -10293,6 +10293,52 @@
      "url": "https://www.infomoney.com.br/mercados/azzas-2154-aprova-etapas-de-reorganizacao-para-separar-arezzoco-e-soma/"
     }
    ]
+  },
+  {
+   "id": "d20261202-pol-4",
+   "cat": "Política",
+   "q": "A Alesp vai aprovar até 31/12 o projeto do governo Tarcísio que extingue fundos estaduais, entre eles o do Instituto Butantan?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2026-12-11T18:00:00-03:00",
+   "crit": "Sim, se o plenário da Alesp aprovar até 31/12/2026 texto que extinga o fundo próprio do Instituto Butantan. Não, se não houver essa aprovação até a data ou se o texto aprovado preservar o fundo.",
+   "src": "Assembleia Legislativa de São Paulo (al.sp.gov.br)",
+   "desc": "O governo paulista propôs acabar com fundos próprios de institutos de pesquisa e nega que haja corte de verbas. A mudança depende do voto dos deputados estaduais.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/02/projeto-de-tarcisio-acaba-com-fundos-proprios-do-butantan-e-de-outros-institutos-de-pesquisa-de-sp.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261202-pol-5",
+   "cat": "Política",
+   "q": "Isnaldo Bulhões, líder do MDB na Câmara, será anunciado até 31/12 como ministro da articulação política do próximo governo Lula?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2026-12-03T12:00:00-03:00",
+   "crit": "Sim, se o presidente ou o governo anunciar oficialmente, até 31/12/2026, Isnaldo Bulhões para a Secretaria de Relações Institucionais. Não, se não houver esse anúncio ou se outro nome for escolhido.",
+   "src": "Presidência da República e Diário Oficial da União",
+   "desc": "Nas conversas para montar o próximo governo, o deputado do MDB aparece como cotado para cuidar da relação com o Congresso.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/02/lula-avanca-nas-negociacoes-com-frente-ampla-e-articulacao-politica-pode-ficar-com-lider-do-mdb.ghtml"
+    }
+   ]
   }
  ],
  "resolutions": {
