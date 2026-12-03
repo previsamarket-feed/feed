@@ -10339,6 +10339,56 @@
      "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/02/lula-avanca-nas-negociacoes-com-frente-ampla-e-articulacao-politica-pode-ficar-com-lider-do-mdb.ghtml"
     }
    ]
+  },
+  {
+   "id": "d20261202-neg-4",
+   "cat": "Negócios",
+   "q": "Com a presidente da Petrobras falando em não acumular caixa, a estatal vai anunciar um novo dividendo extraordinário até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.12,
+    0.88
+   ],
+   "close": "2027-02-19T18:00:00-03:00",
+   "crit": "Sim, se a Petrobras anunciar, entre 3/12/2026 e 31/3/2027, em fato relevante ou comunicado, um dividendo classificado como extraordinário. Não, se só houver dividendos ordinários, juros sobre capital próprio ou nenhum anúncio.",
+   "src": "Petrobras (Relações com Investidores) e CVM",
+   "desc": "Em Nova York, Magda Chambriard disse que a empresa pode voltar a pagar valores extras se as finanças permitirem, sem fixar data.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/petrobras-considera-queda-de-acoes-como-temporaria-e-espera-retorno-dos-investidores/"
+    }
+   ]
+  },
+  {
+   "id": "d20261202-esp-3",
+   "cat": "Esporte",
+   "q": "Cobrado em US$ 1 milhão e sob risco de perder 6 pontos, o Corinthians vai pagar ou acertar essas dívidas na Fifa até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.88,
+    0.12
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 o Corinthians comunicar oficialmente o pagamento ou um acordo com os credores que afaste a perda de 6 pontos. Não, se o prazo acabar sem isso ou se a Fifa ou a CBF confirmarem a dedução.",
+   "src": "Fifa, CBF e comunicados oficiais do Corinthians",
+   "desc": "A entidade deu ao clube até o fim do ano para resolver pendências com a antiga comissão técnica e um empresário.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/corinthians-perdera-pontos-no-brasileirao-se-nao-quitar-dividas-diz-fifa"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/corinthians-corre-risco-de-perder-pontos-apos-seis-novos-transfer-bans"
+    }
+   ]
   }
  ],
  "resolutions": {
