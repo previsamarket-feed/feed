@@ -7671,6 +7671,56 @@
      "url": "https://www.metropoles.com/colunas/milena-teixeira/o-futuro-de-alexandre-silveira-no-lula-4"
     }
    ]
+  },
+  {
+   "id": "d20261203-eco-3",
+   "cat": "Economia",
+   "q": "Com resistências dentro do próprio bloco, o Mercosul e o Canadá vão anunciar a conclusão das negociações de livre-comércio até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.2,
+    0.8
+   ],
+   "close": "2027-02-15T18:00:00-03:00",
+   "crit": "Sim, se até 31/3/2027 o Itamaraty ou o governo do Canadá anunciar oficialmente a conclusão das negociações do acordo entre o Mercosul e o Canadá. Não, se não houver esse anúncio até a data; acordo só com o Brasil ou conclusão de capítulos isolados não conta.",
+   "src": "Itamaraty (gov.br/mre) e governo do Canadá (international.canada.ca)",
+   "desc": "A meta de fechar o acordo no 1º semestre de 2026 não se cumpriu, e o premiê canadense é esperado em Brasília no começo de 2027.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/lula-vai-a-cupula-do-mercosul-sob-tensao-com-milei-e-impasses-para-resolver"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/conclusao-de-parte-do-acordo-comercial-entre-mercosul-e-canada-avanca-diz-itamaraty/"
+    }
+   ]
+  },
+  {
+   "id": "d20261203-esp-4",
+   "cat": "Esporte",
+   "q": "Depois da saída de José Boto, o Flamengo vai anunciar o novo diretor de futebol até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2026-12-08T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 o Flamengo anunciar em seus canais oficiais o nome que vai ocupar a direção de futebol, mesmo que a posse seja depois. Não, se não houver anúncio até essa data; solução apenas interina não conta.",
+   "src": "Clube de Regatas do Flamengo (flamengo.com.br)",
+   "desc": "O clube campeão brasileiro anunciou a saída do diretor de futebol junto com a do técnico.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/flamengo-oficializa-saidas-do-tecnico-leonardo-jardim-e-jose-boto"
+    }
+   ]
   }
  ],
  "resolutions": {
