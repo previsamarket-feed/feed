@@ -7813,6 +7813,56 @@
      "url": "https://www.metropoles.com/esportes/kaka-teria-tentado-convencer-endrick-a-jogar-pelo-milan-diz-jornal"
     }
    ]
+  },
+  {
+   "id": "d20261203-tec-3",
+   "cat": "Tecnologia",
+   "q": "Aprovada na Câmara, a lei que põe as big techs sob regras de concorrência do Cade vai passar no plenário do Senado até 22/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.1,
+    0.9
+   ],
+   "close": "2026-12-15T12:00:00-03:00",
+   "crit": "Sim, se o plenário do Senado aprovar o PL 4675/2025, com ou sem mudanças, até 22/12/2026. Não, se não houver essa aprovação até a data, mesmo que o texto avance em comissões.",
+   "src": "Senado Federal (tramitação e resultado do plenário)",
+   "desc": "A Câmara aprovou em 3/12 o projeto que cria no Cade uma área para os mercados digitais; o texto seguiu para o Senado.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/03/camara-regulamentacao-economica-das-big-techs.ghtml"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/camara-aprova-projeto-que-regulamenta-atuacao-das-big-techs-no-brasil/"
+    }
+   ]
+  },
+  {
+   "id": "d20261203-esp-6",
+   "cat": "Esporte",
+   "q": "A reforma do estádio das Laranjeiras e do CT do Fluminense, obra estimada em R$ 300 milhões, vai passar na 2ª votação da Câmara do Rio até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-07T18:00:00-03:00",
+   "crit": "Sim, se a Câmara Municipal do Rio aprovar em segunda discussão, até 31/12/2026, o projeto da operação urbana das Laranjeiras e do CT, com ou sem emendas. Não, se a aprovação não ocorrer até a data.",
+   "src": "Câmara Municipal do Rio de Janeiro",
+   "desc": "O projeto passou em primeira discussão em 3/12 e ainda pode receber emendas.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/03/camara-do-rio-aprova-projeto-em-primeira-discussao-sobre-reforma-de-ct-e-estadio-do-fluminense.ghtml"
+    }
+   ]
   }
  ],
  "resolutions": {
