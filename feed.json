@@ -186,29 +186,6 @@
    ]
   },
   {
-   "id": "d20261023-pol-2",
-   "cat": "Política",
-   "q": "A arrecadação federal de outubro superará R$ 240 bilhões, depois do recorde de R$ 239,4 bi em setembro?",
-   "outs": [
-    "Sim, acima de R$ 240 bi",
-    "Não, R$ 240 bi ou menos"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-19T18:00:00-03:00",
-   "crit": "Sim, se a Receita Federal divulgar, até 30/11/2026, arrecadação das receitas federais de outubro de 2026 acima de R$ 240,0 bilhões (valor nominal total).",
-   "src": "Receita Federal (Análise da Arrecadação das Receitas Federais)",
-   "desc": "Setembro foi o maior valor para o mês desde 2000; outubro costuma ficar perto do resultado de setembro.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/arrecadacao-soma-r-239384-bi-em-setembro-maior-valor-para-o-mes-desde-2000/"
-    }
-   ]
-  },
-  {
    "id": "d20261028-fin-2",
    "cat": "Finanças",
    "q": "O Tesouro vai voltar a fazer leilão de títulos prefixados até 6/11, depois de cancelar os da semana passada?",
@@ -363,29 +340,6 @@
    ]
   },
   {
-   "id": "d20261028-fin-3",
-   "cat": "Finanças",
-   "q": "O Ibovespa fechará acima de 175 mil pontos em 27/11/2026?",
-   "outs": [
-    "Sim, acima de 175 mil",
-    "Não, 175 mil ou menos"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-27T09:30:00-03:00",
-   "crit": "Sim, se o fechamento oficial do Ibovespa em 27/11/2026, divulgado pela B3, for superior a 175.000 pontos. Não, se for igual ou inferior. Se não houver pregão nesse dia, vale o último fechamento anterior.",
-   "src": "B3 (fechamento oficial do Ibovespa)",
-   "desc": "O Ibovespa caiu cerca de 2% em 28/10/2026 e operava perto de 172 mil pontos, segundo o InfoMoney.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-28102026/"
-    }
-   ]
-  },
-  {
    "id": "d20261028-pol-6",
    "cat": "Política",
    "q": "O Senado vai fixar a alíquota de referência da CBS de 2027 em 11% ou mais, depois de o TCU propor 11,3%?",
@@ -432,56 +386,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/ibovespa-estresse-continua-por-que-indice-cai-forte-apos-terca-mais-tranquila-no-mercado-28102026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261029-eco-1",
-   "cat": "Economia",
-   "q": "O IPCA-15 de novembro, prévia da inflação do IBGE, ficará acima dos 0,18% de outubro?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.55,
-    0.45
-   ],
-   "close": "2026-11-23T18:00:00-03:00",
-   "crit": "Sim, se o IPCA-15 de novembro de 2026, divulgado pelo IBGE até 30/11/2026, for maior que 0,18%. Não, se for igual ou menor. Se não for divulgado até 30/11, a pergunta será retirada.",
-   "src": "IBGE (IPCA-15)",
-   "desc": "O IPCA-15 de outubro subiu 0,18%, abaixo do esperado pelo mercado, puxado pela queda da energia elétrica. Alimentos dão sinais de alta.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/ipca-15-previa-da-inflacao-sobe-018-em-outubro-abaixo-do-esperado-pelo-mercado/"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/mercado-mais-caro-inflacao-de-alimentos-volta-a-subir-e-tem-sinais-de-alta"
-    }
-   ]
-  },
-  {
-   "id": "d20261029-eco-2",
-   "cat": "Economia",
-   "q": "O rombo nas contas externas de outubro, que foi de US$ 5,1 bilhões em setembro, será maior que o do mês anterior?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-23T18:00:00-03:00",
-   "crit": "Sim, se o déficit em transações correntes de outubro de 2026, divulgado pelo Banco Central até 30/11/2026, for maior que US$ 5,1 bilhões. Não, se for menor, igual ou houver superávit. Sem divulgação até 30/11, a pergunta será retirada.",
-   "src": "Banco Central do Brasil (Estatísticas do Setor Externo)",
-   "desc": "Em setembro o déficit foi de US$ 5,1 bilhões, cerca de 42% menor que os US$ 8,8 bilhões de setembro de 2025.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/contas-externas-tem-deficit-de-us-51-bilhoes-em-setembro-diz-bc"
     }
    ]
   },
@@ -605,75 +509,6 @@
    ]
   },
   {
-   "id": "d20261029-eco-3",
-   "cat": "Economia",
-   "q": "Com a IFI vendo déficit de 0,5% do PIB em 2026, o governo vai ampliar a contenção de despesas acima de R$ 16,1 bilhões no relatório do 5º bimestre, até 30/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.4,
-    0.6
-   ],
-   "close": "2026-11-19T18:00:00-03:00",
-   "crit": "Sim, se o Relatório de Avaliação de Receitas e Despesas Primárias do 5º bimestre de 2026, publicado até 30/11/2026, indicar contenção total (bloqueio mais contingenciamento) acima de R$ 16,1 bilhões. Não, se o valor for igual ou menor, se houver descontingenciamento ou se o relatório não sair até essa data. Fonte: Ministério do Planejamento e Orçamento e Ministério da Fazenda.",
-   "src": "Relatório bimestral de receitas e despesas primárias (Planejamento e Fazenda)",
-   "desc": "Em 24/09, o governo anunciou contenção de R$ 16,1 bi (R$ 2,4 bi de bloqueio e R$ 13,6 bi de contingenciamento). Em 29/10, a IFI projetou déficit primário de 0,5% do PIB em 2026 e apontou cerca de R$ 40 bi de gastos e perdas fora do Orçamento.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/ifi-projeta-alta-deficit-primario-2026-gastos-extra-orcamento/"
-    }
-   ]
-  },
-  {
-   "id": "d20261030-eco-1",
-   "cat": "Economia",
-   "q": "O IGP-M de novembro, que subiu 1,47% em outubro, ficará abaixo de 1,00%?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-24T18:00:00-03:00",
-   "crit": "Sim, se a variação do IGP-M de novembro de 2026, divulgada pela FGV até 30/11/2026, for menor que 1,00%. Não, se for igual ou maior que 1,00% ou se não for divulgada até essa data.",
-   "src": "FGV IBRE (IGP-M de novembro de 2026)",
-   "desc": "O IGP-M de outubro subiu 1,47%, com petróleo alto e preços ao produtor pressionados. O dólar recuou de cerca de R$ 5,50 para R$ 5,34 desde a semana passada.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-29102026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261030-eco-2",
-   "cat": "Economia",
-   "q": "Depois do superávit de R$ 4,8 bilhões em setembro, o Governo Central terá superávit primário também em outubro?",
-   "outs": [
-    "Sim, superávit",
-    "Não, déficit"
-   ],
-   "p": [
-    0.4,
-    0.6
-   ],
-   "close": "2026-11-24T18:00:00-03:00",
-   "crit": "Sim, se o resultado primário do Governo Central de outubro de 2026, divulgado pelo Tesouro Nacional até 30/11/2026, for positivo. Não, se for déficit ou zero ou se não for divulgado até essa data.",
-   "src": "Tesouro Nacional (Resultado do Tesouro Nacional, outubro de 2026)",
-   "desc": "Em setembro o Governo Central teve superávit de R$ 4,8 bilhões, mas o ano ainda soma déficit de R$ 90,2 bilhões. Agosto tinha fechado com déficit de R$ 13,6 bilhões.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/contas-do-governo-registram-superavit-de-r-48-bilhoes-em-setembro"
-    }
-   ]
-  },
-  {
    "id": "d20261030-fin-1",
    "cat": "Finanças",
    "q": "Com o Ibovespa em queda forte desde a reeleição e fiscal no radar, S&P, Fitch ou Moody's vão piorar a nota ou a perspectiva do Brasil até 31/12?",
@@ -724,29 +559,6 @@
    ]
   },
   {
-   "id": "d20261030-pol-1",
-   "cat": "Política",
-   "q": "Depois da reeleição, o governo vai anunciar oficialmente até 30/11 quem será o ministro da Fazenda a partir de 1º/1/2027?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.35,
-    0.65
-   ],
-   "close": "2026-11-20T18:00:00-03:00",
-   "crit": "Sim, se até 30/11/2026 o Palácio do Planalto ou a Presidência da República anunciar oficialmente o nome do ministro da Fazenda que ocupará o cargo a partir de 01/01/2027 (inclusive confirmando o atual). Não, caso contrário.",
-   "src": "Planalto / Secom e Diário Oficial da União",
-   "desc": "Com o mercado em queda e o ajuste fiscal cobrado, circulam nomes para a Fazenda no novo mandato. O ministro atual afirma que há medidas fiscais prontas.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-27102026/"
-    }
-   ]
-  },
-  {
    "id": "d20261030-pol-2",
    "cat": "Política",
    "q": "O TSE vai diplomar o presidente e o vice-presidente eleitos em 2026 até 18/12/2026?",
@@ -762,29 +574,6 @@
    "crit": "Sim, se a cerimônia de diplomação do presidente e do vice-presidente da República eleitos em 2026 for realizada pelo Tribunal Superior Eleitoral até 18/12/2026, conforme o site do TSE. Não, caso contrário.",
    "src": "TSE (Tribunal Superior Eleitoral)",
    "desc": "Nas últimas eleições a diplomação do presidente ocorreu na segunda quinzena ou em meados de dezembro, antes da posse em 1º de janeiro.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-27102026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261030-pol-3",
-   "cat": "Política",
-   "q": "O governo vai enviar ao Congresso um projeto ou PEC de ajuste fiscal com corte de despesas ou benefícios até 30/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.4,
-    0.6
-   ],
-   "close": "2026-11-20T18:00:00-03:00",
-   "crit": "Sim, se até 30/11/2026 o governo federal protocolar na Câmara ou no Senado projeto de lei ou PEC cujo objetivo declarado seja ajuste fiscal por corte de despesas ou de benefícios, conforme os sites do Congresso. Não, caso contrário.",
-   "src": "Câmara dos Deputados, Senado Federal e Diário Oficial da União",
-   "desc": "Após a queda forte da bolsa, o governo diz que o equilíbrio fiscal virá do corte de privilégios e não de programas sociais; o Valor Econômico aponta possível bloqueio de despesas não obrigatórias.",
    "news": [
     {
      "name": "InfoMoney",
@@ -862,29 +651,6 @@
    ]
   },
   {
-   "id": "d20261031-eco-2",
-   "cat": "Economia",
-   "q": "A dívida bruta do governo, que ficou em 82,9% do PIB (R$ 11,1 trilhões) em setembro, passará de 83,0% em outubro?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-25T18:00:00-03:00",
-   "crit": "Sim, se o Banco Central divulgar, até 15/12/2026, Dívida Bruta do Governo Geral de outubro de 2026 maior que 83,0% do PIB. Não, se for igual ou menor. Se não houver divulgação até 15/12, a pergunta será retirada.",
-   "src": "Banco Central do Brasil (Estatísticas Fiscais, DBGG)",
-   "desc": "A dívida bruta foi de 82,9% do PIB em setembro, segundo o BC. O dólar e os juros mais altos em outubro entram na conta do endividamento.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/contas-publicas-tem-deficit-de-r-55-bilhoes-em-setembro"
-    }
-   ]
-  },
-  {
    "id": "d20261031-tec-2",
    "cat": "Tecnologia",
    "q": "A Câmara vai aprovar em plenário o PL 4.675/2025, que cria regras para as grandes plataformas digitais, até 15/12/2026?",
@@ -931,81 +697,6 @@
     {
      "name": "g1",
      "url": "https://g1.globo.com/economia/noticia/2026/10/31/reforma-tributaria-novo-imposto-sobre-consumo-pode-ficar-acima-de-30percent-e-superar-o-de-paises-ricos-veja-a-comparacao.ghtml"
-    }
-   ]
-  },
-  {
-   "id": "d20261031-esp-5",
-   "cat": "Esporte",
-   "q": "Palmeiras x Estudiantes: quem será o campeão da Libertadores na final de 28/11, em Montevidéu?",
-   "outs": [
-    "Palmeiras",
-    "Estudiantes"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-28T14:00:00-03:00",
-   "crit": "Vence a opção do time que a Conmebol declarar campeão da Libertadores 2026 após a final de 28/11/2026, no Estádio Centenário (Montevidéu), valendo o resultado em prorrogação ou pênaltis. Fonte: Conmebol.",
-   "src": "Conmebol",
-   "desc": "Palmeiras e Estudiantes se enfrentam em jogo único na final, marcada para as 17h (Brasília) de 28/11. O Estudiantes eliminou o Flamengo nos pênaltis na semifinal e o Palmeiras passou pelo Fluminense também nos pênaltis.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/conmebol-divulga-horarios-das-finais-da-libertadores-e-sul-americana"
-    }
-   ]
-  },
-  {
-   "id": "d20261031-esp-6",
-   "cat": "Esporte",
-   "q": "Com o Flamengo três pontos à frente na briga pelo título, qual será o resultado de Palmeiras x Flamengo, no Brasileirão, em 21/11?",
-   "outs": [
-    "Vitória do Palmeiras",
-    "Empate",
-    "Vitória do Flamengo"
-   ],
-   "p": [
-    0.4,
-    0.28,
-    0.32
-   ],
-   "close": "2026-11-21T12:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado do jogo Palmeiras x Flamengo da 36ª rodada do Brasileirão 2026, no Nubank Parque, em 21/11/2026, no tempo regulamentar. Se o jogo for adiado ou cancelado, a pergunta será anulada. Fonte: CBF (súmula e tabela oficial).",
-   "src": "CBF",
-   "desc": "O duelo direto entre os dois primeiros colocados está marcado para as 16h30 de 21/11, na 36ª rodada, com o Flamengo na frente por três pontos a cinco rodadas do fim.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/cbf-detalha-datas-horarios-e-locais-das-rodadas-35-e-36-do-brasileirao"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/lider-do-brasileirao-flamengo-chega-a-873-de-chance-de-titulo"
-    }
-   ]
-  },
-  {
-   "id": "d20261031-esp-7",
-   "cat": "Esporte",
-   "q": "Atlético-MG x Boca Juniors: quem será o campeão da Sul-Americana na final de 21/11, em Barranquilla?",
-   "outs": [
-    "Atlético-MG",
-    "Boca Juniors"
-   ],
-   "p": [
-    0.45,
-    0.55
-   ],
-   "close": "2026-11-21T12:00:00-03:00",
-   "crit": "Vence a opção do time que a Conmebol declarar campeão da Copa Sul-Americana 2026 após a final de 21/11/2026, no Estádio Metropolitano Roberto Meléndez (Barranquilla), valendo o resultado em prorrogação ou pênaltis. Fonte: Conmebol.",
-   "src": "Conmebol",
-   "desc": "A final em jogo único está marcada para as 19h30 (Brasília) de 21/11, na Colômbia. Atlético-MG avançou mesmo após perder a volta da semifinal por 2 a 0 para o Montevideo City Torque.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/conmebol-divulga-horarios-das-finais-da-libertadores-e-sul-americana"
     }
    ]
   },
@@ -1060,52 +751,6 @@
    ]
   },
   {
-   "id": "d20261104-tec-1",
-   "cat": "Tecnologia",
-   "q": "GTA 6, previsto para 19 de novembro e já adiado duas vezes, chegará ao público nessa data, sem novo adiamento?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.82,
-    0.18
-   ],
-   "close": "2026-11-18T12:00:00-03:00",
-   "crit": "Sim, se o jogo Grand Theft Auto VI estiver disponível ao público em 19/11/2026, conforme a Rockstar Games. Não, se a Rockstar ou a Take-Two anunciarem novo adiamento até essa data.",
-   "src": "Rockstar Games / Take-Two (comunicados oficiais)",
-   "desc": "A data de 19/11/2026 foi mantida pela Rockstar em meio a rumores de novo atraso e a compras antecipadas já abertas.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/entretenimento/game/gta-6-preco-r-416"
-    }
-   ]
-  },
-  {
-   "id": "d20261104-pol-1",
-   "cat": "Política",
-   "q": "Depois da aprovação da PEC da Segurança Pública no Senado, o governo vai publicar a medida provisória que cria o Ministério da Segurança Pública até 30/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.4,
-    0.6
-   ],
-   "close": "2026-11-20T18:00:00-03:00",
-   "crit": "Sim, se até 30/11/2026 for publicada no Diário Oficial da União medida provisória (ou lei) que crie o Ministério da Segurança Pública. Não, caso contrário.",
-   "src": "Diário Oficial da União e Planalto",
-   "desc": "O governo prepara dividir o Ministério da Justiça e Segurança Pública por MP em novembro, mas o ato depende da promulgação da PEC pelo Congresso.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/apos-eleicoes-foco-de-lula-e-consolidar-ministerio-da-seguranca-este-mes"
-    }
-   ]
-  },
-  {
    "id": "d20261104-tec-3",
    "cat": "Tecnologia",
    "q": "Depois de a Justiça de SP proibir a Meta de usar conteúdo jornalístico sem autorização, sob multa de R$ 1 milhão por dia, a liminar continuará valendo em 30/11?",
@@ -1125,29 +770,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/colunas/manoela-alcantara/justica-proibe-meta-de-usar-noticias-para-treinar-inteligencia-artificial"
-    }
-   ]
-  },
-  {
-   "id": "d20261104-eco-3",
-   "cat": "Economia",
-   "q": "Com a criação de vagas formais em queda e o Caged de setembro em 121.305 (abaixo do esperado), o saldo de outubro ficará acima desse número?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.45,
-    0.55
-   ],
-   "close": "2026-11-27T18:00:00-03:00",
-   "crit": "Sim, se o Novo Caged de outubro de 2026, divulgado pelo Ministério do Trabalho e Emprego até 15/12/2026, mostrar saldo líquido de empregos formais acima de 121.305 vagas. Não, se o saldo for igual ou menor. Fonte: Novo Caged (MTE).",
-   "src": "Ministério do Trabalho e Emprego (Novo Caged)",
-   "desc": "Juros altos e comércio fraco pesam sobre o emprego formal; setembro veio abaixo da expectativa de 180 a 185 mil vagas.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/caged-setembro-vagas-juros-altos-comercio/"
     }
    ]
   },
@@ -1190,23 +812,6 @@
    "crit": "Sim, se o preço de fechamento da ITUB4 na B3 em 30/11/2026 for maior que o de 30/10/2026; Não, se for igual ou menor.",
    "src": "B3 (cotação de fechamento da ITUB4)",
    "desc": "O Itaú criou uma mesa dedicada a títulos de dívida emitidos por empresas, informou a CNN Brasil em 4/11/2026. A pergunta acompanha o desempenho da ação no mês."
-  },
-  {
-   "id": "d20261104-esp-8",
-   "cat": "Esporte",
-   "q": "Depois de vencer o AEK nos acréscimos, o Real Madrid vencerá o PSV no Bernabéu pela Champions em 24/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-24T12:00:00-03:00",
-   "crit": "Sim, se o Real Madrid vencer o PSV no tempo regulamentar na 5ª rodada da fase de liga da Champions League, em 24/11/2026, conforme a UEFA; Não, se empatar ou perder.",
-   "src": "UEFA (resultado oficial da partida)",
-   "desc": "Com gol de Valverde nos acréscimos contra o AEK, o Real Madrid manteve 100% de aproveitamento na Champions, segundo a CNN Brasil. O próximo jogo é contra o PSV, em Madri."
   },
   {
    "id": "d20261104-eco-4",
@@ -1278,29 +883,6 @@
    ]
   },
   {
-   "id": "d20261105-fin-1",
-   "cat": "Finanças",
-   "q": "O Ibovespa, que despencou 16,6% numa semana depois da reeleição, vai fechar novembro em alta sobre o fechamento de outubro?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.55,
-    0.45
-   ],
-   "close": "2026-11-27T12:00:00-03:00",
-   "crit": "Sim, se o fechamento do Ibovespa em 30/11/2026, divulgado pela B3, for maior que o fechamento de 30/10/2026. Não, se for igual ou menor.",
-   "src": "B3 (série histórica do Ibovespa)",
-   "desc": "Depois da forte queda e do aperto nos prefixados do Tesouro, o índice ainda tenta recuperar parte das perdas.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-26102026/"
-    }
-   ]
-  },
-  {
    "id": "d20261105-tec-1",
    "cat": "Tecnologia",
    "q": "A Câmara vai aprovar em plenário o PL 2.338/2023, o marco legal da inteligência artificial, até 31/12?",
@@ -1320,54 +902,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/brasil/ia-fazenda-tambem-quer-atualizar-regulacao-do-mercado-diz-secretario"
-    }
-   ]
-  },
-  {
-   "id": "d20261105-esp-1",
-   "cat": "Esporte",
-   "q": "Líder do Brasileirão com 76 pontos, o Flamengo vai vencer o Athletico-PR no Maracanã, em 18/11?",
-   "outs": [
-    "Vitória do Flamengo",
-    "Empate",
-    "Vitória do Athletico-PR"
-   ],
-   "p": [
-    0.62,
-    0.23,
-    0.15
-   ],
-   "close": "2026-11-18T18:00:00-03:00",
-   "crit": "Vitória do Flamengo, se o placar final do jogo da 35ª rodada, em 18/11/2026, for favorável ao Flamengo no tempo regulamentar; Empate, se terminar igualado; Vitória do Athletico-PR, se o placar for favorável ao Athletico-PR. Vale a súmula da CBF.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "O Flamengo bateu o Grêmio por 3 a 1 e abriu 6 pontos de vantagem sobre o Palmeiras; a rodada volta depois da Data Fifa.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/brasileirao-flamengo-vence-gremio-e-abre-vantagem-de-6-pontos-na-lideranca"
-    }
-   ]
-  },
-  {
-   "id": "d20261105-pol-1",
-   "cat": "Política",
-   "q": "A comissão mista que vai analisar a MP do 'imposto do pecado' será instalada no Congresso até 30/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.35,
-    0.65
-   ],
-   "close": "2026-11-20T18:00:00-03:00",
-   "crit": "Sim, se o Congresso Nacional registrar a instalação da comissão mista da MP 1.399/2026 até 30/11/2026, conforme o site do Congresso. Não, se a comissão não for instalada até essa data.",
-   "src": "Congresso Nacional (tramitação da MP 1.399/2026)",
-   "desc": "A MP, publicada em 4/11, precisa passar por comissão mista de deputados e senadores antes das votações nos plenários.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/governo-federal-publica-mp-do-imposto-do-pecado-com-aliquota-de"
     }
    ]
   },
@@ -1412,29 +946,6 @@
    "desc": "A Corsan já entregou uma estação de tratamento de esgoto em Iraí como parte de investimentos de mais de R$300 milhões. A pergunta investiga se haverá entrega de outra estação até 20 de dezembro de 2026."
   },
   {
-   "id": "d20261105-eco-3",
-   "cat": "Economia",
-   "q": "O IBGE, que abriu 27.279 vagas temporárias de recenseador para o Censo Agropecuário de 2027, vai prorrogar o prazo de inscrição, que termina em 25/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.25,
-    0.75
-   ],
-   "close": "2026-11-20T18:00:00-03:00",
-   "crit": "Sim, se o IBGE ou a Fundação Cesgranrio divulgarem, até 25/11/2026, edital ou aviso oficial que estenda a data final das inscrições além de 25/11/2026. Não, se o prazo for mantido em 25/11/2026.",
-   "src": "Site do IBGE (concursos) e da Fundação Cesgranrio",
-   "desc": "Inscrições vão de 6 a 25 de novembro, com taxa de R$ 70, para vagas de recenseador com salário a partir de R$ 1.741.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/ibge-anuncia-concurso-com-27-mil-vagas-temporarias-veja-salarios"
-    }
-   ]
-  },
-  {
    "id": "d20261105-eco-4",
    "cat": "Economia",
    "q": "Com OAB e CNI pedindo para empurrar a reforma tributária para 2028 e a Fazenda dizendo que o calendário de 2027 está mantido, o Congresso vai aprovar até 22/12 o adiamento do início da CBS?",
@@ -1477,35 +988,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/brasil/endividamento-das-familias-recua-pelo-2o-mes-seguido-e-atinge-816"
-    }
-   ]
-  },
-  {
-   "id": "d20261106-esp-1",
-   "cat": "Esporte",
-   "q": "Quem leva o duelo Cruzeiro x Palmeiras, no Mineirão, em 18/11, na 35ª rodada do Brasileirão?",
-   "outs": [
-    "Vitória do Cruzeiro",
-    "Empate",
-    "Vitória do Palmeiras"
-   ],
-   "p": [
-    0.36,
-    0.28,
-    0.36
-   ],
-   "close": "2026-11-18T12:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado do jogo Cruzeiro x Palmeiras, em 18/11/2026, após os 90 minutos mais acréscimos, conforme súmula e tabela oficial da CBF. Se o jogo for adiado para depois de 31/12/2026, a pergunta será retirada.",
-   "src": "CBF (tabela e súmula do Brasileirão)",
-   "desc": "O Palmeiras caça o líder Flamengo e encara o Cruzeiro em casa difícil, três dias antes do jogo do título.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/cbf-detalha-datas-horarios-e-locais-das-rodadas-35-e-36-do-brasileirao"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/confira-tabelas-de-flamengo-e-palmeiras-ate-o-fim-do-brasileirao"
     }
    ]
   },
@@ -1656,31 +1138,6 @@
    ]
   },
   {
-   "id": "d20261107-esp-2",
-   "cat": "Esporte",
-   "q": "Quem leva Corinthians x Botafogo, na Neo Química Arena, em 18/11, pela 35ª rodada do Brasileirão?",
-   "outs": [
-    "Corinthians",
-    "Empate",
-    "Botafogo"
-   ],
-   "p": [
-    0.4,
-    0.3,
-    0.3
-   ],
-   "close": "2026-11-18T18:00:00-03:00",
-   "crit": "Vence a opção que corresponder ao resultado ao fim dos 90 minutos de Corinthians x Botafogo em 18/11/2026, conforme a súmula da CBF. Se o jogo for adiado para depois de 30/11/2026, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela do Campeonato Brasileiro)",
-   "desc": "A CBF marcou o jogo para quarta, 18/11, às 21h30. A chance inicial vem do mando de campo e do histórico recente da tabela.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/cbf-detalha-datas-horarios-e-locais-das-rodadas-35-e-36-do-brasileirao"
-    }
-   ]
-  },
-  {
    "id": "d20261107-pol-2",
    "cat": "Política",
    "q": "O governo vai enviar ao Congresso, até 30/11, uma mensagem com ajustes no Orçamento de 2027, como o ministro da Fazenda disse que fará depois da COP31?",
@@ -1777,79 +1234,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/brasil/economia-br/na-camara-galipolo-descarta-mudanca-na-meta-da-inflacao-de-3"
-    }
-   ]
-  },
-  {
-   "id": "d20261108-eco-2",
-   "cat": "Economia",
-   "q": "O IGP-M de novembro, indicador que reajusta muitos aluguéis, vai subir mais do que o de outubro?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.45,
-    0.55
-   ],
-   "close": "2026-11-24T18:00:00-03:00",
-   "crit": "Sim, se a variação mensal do IGP-M de novembro/2026, divulgada pela FGV IBRE, for maior que a de outubro/2026. Não, se for igual ou menor.",
-   "src": "FGV IBRE (IGP-M)",
-   "desc": "O IGP-M mede preços no atacado, no consumo e na construção e é usado para reajustar contratos.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/economia-br/galipolo-se-explica-por-inflacao-fora-da-meta-e-preve-reducao-em-2026"
-    }
-   ]
-  },
-  {
-   "id": "d20261108-esp-1",
-   "cat": "Esporte",
-   "q": "Quem leva a final da Libertadores, em 28/11, em Montevidéu: Palmeiras ou Estudiantes?",
-   "outs": [
-    "Palmeiras",
-    "Estudiantes"
-   ],
-   "p": [
-    0.58,
-    0.42
-   ],
-   "close": "2026-11-28T12:00:00-03:00",
-   "crit": "Vence a opção do time declarado campeão da Libertadores 2026 pela Conmebol, no tempo normal, na prorrogação ou nos pênaltis. Fonte: Conmebol, em 28/11/2026.",
-   "src": "Conmebol (resultado oficial da final)",
-   "desc": "Final em jogo único, às 17h, no Estádio Centenário. Os dois chegaram nos pênaltis.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/esportes/palmeiras-estudiantes-final-libertadores-horario/"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/palmeiras-e-estudiantes-voltam-a-decidir-a-copa-libertadores-apos-58-anos"
-    }
-   ]
-  },
-  {
-   "id": "d20261108-esp-2",
-   "cat": "Esporte",
-   "q": "Quem leva a final da Sul-Americana, em 21/11, em Barranquilla: Atlético-MG ou Boca Juniors?",
-   "outs": [
-    "Atlético-MG",
-    "Boca Juniors"
-   ],
-   "p": [
-    0.48,
-    0.52
-   ],
-   "close": "2026-11-21T10:00:00-03:00",
-   "crit": "Vence a opção do time declarado campeão da Copa Sul-Americana 2026 pela Conmebol, no tempo normal, na prorrogação ou nos pênaltis. Fonte: Conmebol, em 21/11/2026.",
-   "src": "Conmebol (resultado oficial da final)",
-   "desc": "Final em jogo único, no Estádio Metropolitano Roberto Meléndez.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/atletico-mg-e-boca-juniors-se-reencontram-em-final-continental-apos-33-anos"
     }
    ]
   },
@@ -1992,31 +1376,6 @@
    ]
   },
   {
-   "id": "d20261111-esp-1",
-   "cat": "Esporte",
-   "q": "No amistoso de 29/11 no Japão, a Seleção Brasileira Feminina vai vencer o Japão no tempo normal?",
-   "outs": [
-    "Vitória do Brasil",
-    "Empate",
-    "Vitória do Japão"
-   ],
-   "p": [
-    0.4,
-    0.25,
-    0.35
-   ],
-   "close": "2026-11-28T18:00:00-03:00",
-   "crit": "Vitória do Brasil, se o Brasil vencer no tempo normal o amistoso de 29/11/2026 em Hiroshima. Empate, se terminar empatado no tempo normal. Vitória do Japão, se o Japão vencer, conforme a CBF ou a federação japonesa (JFA). Se o jogo não ocorrer em 29/11, a pergunta será retirada.",
-   "src": "CBF (súmula e resultado oficial) e JFA",
-   "desc": "Arthur Elias fez a última convocação do ano para dois amistosos no Japão, em 29/11 e 5/12.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/arthur-elias-convoca-selecao-brasileira-feminina-para-ultimos-jogos-em-2026"
-    }
-   ]
-  },
-  {
    "id": "d20261111-esp-2",
    "cat": "Esporte",
    "q": "Na primeira final em jogo único da história da Copa do Brasil, em Brasília, o Palmeiras vai ser campeão contra o Grêmio?",
@@ -2063,29 +1422,6 @@
    ]
   },
   {
-   "id": "d20261111-neg-3",
-   "cat": "Negócios",
-   "q": "Com capex maior e dividendos abaixo do esperado no 3º trimestre, o plano estratégico 2027-2031 da Petrobras terá investimento total acima dos US$ 109 bilhões do plano anterior?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.72,
-    0.28
-   ],
-   "close": "2026-11-23T06:00:00-03:00",
-   "crit": "Sim, se o Plano Estratégico 2027-2031, divulgado pela Petrobras (previsto para 23/11/2026), indicar investimento total superior a US$ 109 bilhões, valor do plano 2026-2030. Não, se indicar valor igual ou menor, ou se o plano não for divulgado até 30/11/2026.",
-   "src": "Petrobras (Plano Estratégico 2027-2031, fato relevante e site de Relações com Investidores)",
-   "desc": "Após o balanço do 3º trimestre, o mercado espera que o novo plano supere os US$ 109 bilhões do anterior, segundo o Broadcast. Analistas discutem se o aumento do capex é pontual ou estrutural e o efeito nos dividendos.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/petrobras-petr3-petr4-por-que-o-dia-23-de-novembro-virou-uma-data-chave-para-a-estatal-plano-negocios-apos-balanco/"
-    }
-   ]
-  },
-  {
    "id": "d20261111-eco-3",
    "cat": "Economia",
    "q": "Com os serviços em queda de 0,1% em setembro e bancos como XP e ASA projetando recuo, o PIB do 3º trimestre, divulgado pelo IBGE, vai fechar no negativo?",
@@ -2105,33 +1441,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/economia/queda-setor-servicos-setembro-pib/"
-    }
-   ]
-  },
-  {
-   "id": "d20261112-eco-1",
-   "cat": "Economia",
-   "q": "Com o desemprego em 5,2%, o menor nível para um trimestre desde 2012, a taxa de desocupação do trimestre encerrado em outubro ficará abaixo de 5,2%?",
-   "outs": [
-    "Sim, abaixo de 5,2%",
-    "Não, 5,2% ou mais"
-   ],
-   "p": [
-    0.62,
-    0.38
-   ],
-   "close": "2026-11-25T18:00:00-03:00",
-   "crit": "Sim, se o IBGE divulgar, até 15/12/2026, taxa de desocupação da PNAD Contínua do trimestre encerrado em outubro de 2026 menor que 5,2%. Não, se for 5,2% ou maior. Se o dado não sair até 15/12, a pergunta será retirada.",
-   "src": "IBGE (PNAD Contínua)",
-   "desc": "A taxa recuou a 5,2% no trimestre até setembro, segundo o IBGE. Uns veem o mercado de trabalho aquecido sustentando o consumo; outros, pressão sobre a Selic.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/taxa-de-desemprego-recua-5-2-menor-nivel-2012/"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/desemprego-recua-para-52-no-trimestre-encerrado-em-setembro-aponta-ibge"
     }
    ]
   },
@@ -2159,83 +1468,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/economia/desaceleracao-pib-segundo-trimestre-2026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261112-fin-1",
-   "cat": "Finanças",
-   "q": "Depois de o dólar bater o maior fechamento do ano (R$ 5,586 em 10/11), a PTAX de venda de 30/11 ficará acima de R$ 5,50?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.62,
-    0.38
-   ],
-   "close": "2026-11-27T18:00:00-03:00",
-   "crit": "Sim, se a PTAX de venda de 30/11/2026, divulgada pelo Banco Central, for maior que R$ 5,5000. Não, se for igual ou menor.",
-   "src": "Banco Central do Brasil (PTAX)",
-   "desc": "O dólar comercial fechou a R$ 5,562 em 11/11, com o mercado de olho no pacote fiscal e no cenário externo.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/bolsa-sobe-042-com-expectativa-de-ajuste-fiscal-dolar-fecha-a-r-556"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10112026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261112-esp-1",
-   "cat": "Esporte",
-   "q": "São Paulo x Fluminense, no Morumbis, em 19/11, pela 35ª rodada do Brasileirão: quem leva?",
-   "outs": [
-    "Vitória do São Paulo",
-    "Empate",
-    "Vitória do Fluminense"
-   ],
-   "p": [
-    0.4,
-    0.28,
-    0.32
-   ],
-   "close": "2026-11-19T18:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado após os 90 minutos mais acréscimos, conforme a súmula e a tabela oficial da CBF. Se o jogo não ocorrer até 26/11/2026, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "Jogo marcado para quinta-feira (19/11), às 21h30, no Morumbis.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/cbf-detalha-datas-horarios-e-locais-das-rodadas-35-e-36-do-brasileirao"
-    }
-   ]
-  },
-  {
-   "id": "d20261112-esp-2",
-   "cat": "Esporte",
-   "q": "Grêmio x Bahia, na Arena do Grêmio, em 18/11, pela 35ª rodada do Brasileirão: quem leva?",
-   "outs": [
-    "Vitória do Grêmio",
-    "Empate",
-    "Vitória do Bahia"
-   ],
-   "p": [
-    0.42,
-    0.28,
-    0.3
-   ],
-   "close": "2026-11-18T18:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado após os 90 minutos mais acréscimos, conforme a súmula e a tabela oficial da CBF. Se o jogo não ocorrer até 25/11/2026, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "Jogo marcado para quarta-feira (18/11), às 21h30, em Porto Alegre.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/cbf-detalha-datas-horarios-e-locais-das-rodadas-35-e-36-do-brasileirao"
     }
    ]
   },
@@ -2342,133 +1574,6 @@
    ]
   },
   {
-   "id": "d20261113-eco-1",
-   "cat": "Economia",
-   "q": "Com o dólar disparando para R$ 5,60, a mediana do Focus para o câmbio no fim de 2026 ficará acima de R$ 5,35 no boletim de 23/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.6,
-    0.4
-   ],
-   "close": "2026-11-20T18:00:00-03:00",
-   "crit": "Sim, se a mediana do dólar para o fim de 2026 no Boletim Focus de 23/11/2026 for maior que R$ 5,35. Não, se for igual ou menor. Fonte: Banco Central do Brasil (Focus, tabela de expectativas de mercado).",
-   "src": "Banco Central do Brasil (Boletim Focus)",
-   "desc": "No Focus de 9/11 a mediana do câmbio para o fim do ano estava em R$ 5,35, enquanto o dólar à vista chegou perto de R$ 5,60.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-09112026/"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/focus-mercado-volta-a-subir-projecoes-para-juros-e-dolar-em-2026"
-    }
-   ]
-  },
-  {
-   "id": "d20261113-eco-2",
-   "cat": "Economia",
-   "q": "Depois de o IPCA de outubro desacelerar para 0,14% e ficar abaixo do esperado, o IPCA-15 de novembro vai subir mais de 0,30%?",
-   "outs": [
-    "Sim, acima de 0,30%",
-    "Não, 0,30% ou menos"
-   ],
-   "p": [
-    0.35,
-    0.65
-   ],
-   "close": "2026-11-20T18:00:00-03:00",
-   "crit": "Sim, se o IPCA-15 de novembro de 2026, divulgado pelo IBGE até 30/11/2026, tiver variação mensal maior que 0,30%. Não, se for 0,30% ou menor. Se não for divulgado até 30/11, a pergunta será retirada.",
-   "src": "IBGE (IPCA-15, SIDRA)",
-   "desc": "A inflação oficial de outubro foi de 0,14%, abaixo dos 0,25% esperados, e a de 12 meses ficou em 4,63%, acima do teto da meta.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-12112026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261113-esp-1",
-   "cat": "Esporte",
-   "q": "Quem leva Vasco x Internacional, em 19/11, pela 35ª rodada do Brasileirão?",
-   "outs": [
-    "Vitória do Vasco",
-    "Empate",
-    "Vitória do Internacional"
-   ],
-   "p": [
-    0.42,
-    0.29,
-    0.29
-   ],
-   "close": "2026-11-19T12:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado de Vasco x Internacional, em 19/11/2026, após os 90 minutos mais acréscimos, conforme súmula e site oficial da CBF. Se o jogo for adiado ou cancelado, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "O jogo está marcado para as 19h30 de quinta-feira (19/11), na volta do campeonato após a Data Fifa.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/cbf-detalha-datas-horarios-e-locais-das-rodadas-35-e-36-do-brasileirao"
-    }
-   ]
-  },
-  {
-   "id": "d20261113-esp-2",
-   "cat": "Esporte",
-   "q": "Quem leva Santos x Grêmio, no Morumbis, em 23/11, pela 36ª rodada do Brasileirão?",
-   "outs": [
-    "Vitória do Santos",
-    "Empate",
-    "Vitória do Grêmio"
-   ],
-   "p": [
-    0.4,
-    0.28,
-    0.32
-   ],
-   "close": "2026-11-23T12:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado de Santos x Grêmio, em 23/11/2026, após os 90 minutos mais acréscimos, conforme súmula e site oficial da CBF. Se o jogo for adiado ou cancelado, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "O jogo está marcado para as 21h de segunda-feira (23/11), no Morumbis.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/cbf-detalha-datas-horarios-e-locais-das-rodadas-35-e-36-do-brasileirao"
-    }
-   ]
-  },
-  {
-   "id": "d20261113-pol-2",
-   "cat": "Política",
-   "q": "Depois de o Senado aprovar o ajuste fiscal por 45 votos a 31, a Câmara vai aprovar o texto-base do PLP 299/2026 em plenário até 2/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.4,
-    0.6
-   ],
-   "close": "2026-11-20T18:00:00-03:00",
-   "crit": "Sim, se o plenário da Câmara dos Deputados aprovar o texto-base do PLP 299/2026 até 02/12/2026, conforme o site da Câmara. Não, caso contrário.",
-   "src": "Câmara dos Deputados (tramitação do PLP 299/2026)",
-   "desc": "O Senado aprovou o texto-base em 12/11 e votará destaques em 17/11; na Câmara, o destino do projeto ainda é incerto.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/senado-aprova-texto-base-do-ajuste-fiscal-do-governo-lula-por-45-votos-a-31/"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/apos-senado-ajuste-fiscal-vira-incognita-na-camara-governo-busca-motta"
-    }
-   ]
-  },
-  {
    "id": "d20261113-eco-3",
    "cat": "Economia",
    "q": "Depois de ameaçar dobrar as tarifas sobre o México por causa de uma caravana de cerca de 1.500 migrantes, os EUA vão oficializar aumento de tarifas sobre produtos mexicanos até 30/11?",
@@ -2492,29 +1597,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/mundo/trump-ameaca-dobrar-tarifas-e-cobra-mexico-por-caravanas-de-imigrantes"
-    }
-   ]
-  },
-  {
-   "id": "d20261113-fin-3",
-   "cat": "Finanças",
-   "q": "Depois de perder os US$ 70 mil pela primeira vez desde agosto e acumular queda de mais de 21% em 2026, o Bitcoin vai fechar 20/11 acima de US$ 70 mil?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.4,
-    0.6
-   ],
-   "close": "2026-11-20T12:00:00-03:00",
-   "crit": "Sim, se a cotação de fechamento diário (23h59 UTC) do Bitcoin em 20/11/2026 for superior a US$ 70.000, conforme o histórico do CoinMarketCap. Não, se for igual ou inferior.",
-   "src": "CoinMarketCap (coinmarketcap.com/currencies/bitcoin/historical-data)",
-   "desc": "O Bitcoin voltou a ficar abaixo de US$ 70 mil em 13/11, com incerteza sobre os juros nos EUA, menor apetite por risco e menos entrada de dinheiro institucional; a pergunta mede se ele recupera esse patamar em uma semana.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/bitcoin-perde-us-70-mil-e-amplia-queda-ate-onde-o-btc-pode-cair/"
     }
    ]
   },
@@ -2611,52 +1693,6 @@
    ]
   },
   {
-   "id": "d20261114-fin-1",
-   "cat": "Finanças",
-   "q": "O Ibovespa, que fechou a 171.324 pontos em 12/11 e tem a segunda semana seguida no azul, fechará 27/11 acima desse nível?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-27T10:00:00-03:00",
-   "crit": "Sim, se o fechamento oficial do Ibovespa em 27/11/2026 for superior a 171.324,31 pontos. Não, se for igual ou inferior.",
-   "src": "B3 (pontuação de fechamento do Ibovespa)",
-   "desc": "O índice oscila entre o fiscal, o exterior e a temporada de balanços; o dólar subiu mais de 1,6% em 12/11.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-13112026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261114-fin-2",
-   "cat": "Finanças",
-   "q": "O dólar comercial, que fechou a R$ 5,652 em 12/11, vai fechar 27/11 acima de R$ 5,65?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-27T10:00:00-03:00",
-   "crit": "Sim, se a cotação de venda do dólar comercial no fechamento de 27/11/2026 for superior a R$ 5,65. Não, se for igual ou inferior.",
-   "src": "Banco Central do Brasil (cotações de fechamento)",
-   "desc": "A moeda disparou 1,62% em 12/11, em dia de votação do ajuste fiscal no Senado e de inflação nos EUA.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-13112026/"
-    }
-   ]
-  },
-  {
    "id": "d20261114-neg-1",
    "cat": "Negócios",
    "q": "A Magazine Luiza (MGLU3), que subiu forte após o balanço do 3º tri, fechará 27/11 acima do fechamento de 13/11?",
@@ -2703,56 +1739,6 @@
    ]
   },
   {
-   "id": "d20261114-esp-1",
-   "cat": "Esporte",
-   "q": "Quem leva Flamengo x Palmeiras, no Nubank Parque, em 21/11, jogo apontado como o do título na 36ª rodada do Brasileirão?",
-   "outs": [
-    "Vitória do Flamengo",
-    "Empate",
-    "Vitória do Palmeiras"
-   ],
-   "p": [
-    0.36,
-    0.3,
-    0.34
-   ],
-   "close": "2026-11-21T12:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado de Flamengo x Palmeiras em 21/11/2026, após os 90 minutos mais acréscimos, conforme a súmula da CBF. Se o jogo for adiado ou cancelado, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "O jogo está marcado para as 16h30 de sábado (21/11) e é a atração da 36ª rodada.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/cbf-detalha-datas-horarios-e-locais-das-rodadas-35-e-36-do-brasileirao"
-    }
-   ]
-  },
-  {
-   "id": "d20261114-esp-2",
-   "cat": "Esporte",
-   "q": "Quem leva Atlético-MG x Corinthians, na Arena MRV, em 25/11, jogo que fecha a 36ª rodada do Brasileirão?",
-   "outs": [
-    "Vitória do Atlético-MG",
-    "Empate",
-    "Vitória do Corinthians"
-   ],
-   "p": [
-    0.4,
-    0.29,
-    0.31
-   ],
-   "close": "2026-11-25T12:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado de Atlético-MG x Corinthians em 25/11/2026, após os 90 minutos mais acréscimos, conforme a súmula da CBF. Se o jogo for adiado ou cancelado, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "A partida encerra a 36ª rodada, na quarta-feira (25/11).",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/cbf-detalha-datas-horarios-e-locais-das-rodadas-35-e-36-do-brasileirao"
-    }
-   ]
-  },
-  {
    "id": "d20261114-pol-3",
    "cat": "Política",
    "q": "Com a Câmara pedindo ao STF que derrube seis pontos da liminar de Dino sobre a escala 6x1, o Supremo vai alterar ao menos um deles até 16/12?",
@@ -2772,29 +1758,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/brasil/fim-da-6x1-camara-pede-que-stf-derrube-parte-das-regras-fixadas-por-dino"
-    }
-   ]
-  },
-  {
-   "id": "d20261115-eco-1",
-   "cat": "Economia",
-   "q": "Depois de desacelerar para 0,32% em outubro, o IPCA-15 de novembro vai ficar acima de 0,32%?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.45,
-    0.55
-   ],
-   "close": "2026-11-25T18:00:00-03:00",
-   "crit": "Sim, se o IBGE divulgar, em 26/11/2026, IPCA-15 de novembro de 2026 acima de 0,32% na variação mensal. Não, se for igual ou menor.",
-   "src": "IBGE (IPCA-15, SIDRA)",
-   "desc": "O IPCA-15 de outubro caiu de 0,70% para 0,32%, com 4,62% em 12 meses. O IBGE divulga a prévia de novembro em 26/11.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/previa-da-inflacao-ipca-15-desacelera-para-032-em-outubro"
     }
    ]
   },
@@ -2847,31 +1810,6 @@
    ]
   },
   {
-   "id": "d20261115-esp-2",
-   "cat": "Esporte",
-   "q": "Quem leva Palmeiras x Flamengo, no Nubank Parque, pela 36ª rodada do Brasileirão, em 21/11?",
-   "outs": [
-    "Vitória do Palmeiras",
-    "Empate",
-    "Vitória do Flamengo"
-   ],
-   "p": [
-    0.36,
-    0.28,
-    0.36
-   ],
-   "close": "2026-11-21T12:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado de Palmeiras x Flamengo em 21/11/2026, após os 90 minutos mais acréscimos, conforme súmula e tabela oficial da CBF. Se o jogo for adiado para depois de 31/12/2026, a pergunta será retirada.",
-   "src": "CBF (tabela e súmula do Brasileirão)",
-   "desc": "O duelo está marcado para sábado (21/11), às 16h30, pela 36ª rodada.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/cbf-detalha-datas-horarios-e-locais-das-rodadas-35-e-36-do-brasileirao"
-    }
-   ]
-  },
-  {
    "id": "d20261115-fin-3",
    "cat": "Finanças",
    "q": "Com Bradesco e Itaú já com juros maiores no crédito imobiliário, a Caixa, dona de 68% do mercado, vai anunciar aumento da taxa do financiamento até 31/12?",
@@ -2918,31 +1856,6 @@
    ]
   },
   {
-   "id": "d20261115-esp-3",
-   "cat": "Esporte",
-   "q": "Quem leva Corinthians x Botafogo, na Neo Química Arena, em 18/11, pela 35ª rodada do Brasileirão, com o Corinthians na zona de rebaixamento?",
-   "outs": [
-    "Vitória do Corinthians",
-    "Empate",
-    "Vitória do Botafogo"
-   ],
-   "p": [
-    0.38,
-    0.3,
-    0.32
-   ],
-   "close": "2026-11-18T12:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado de Corinthians x Botafogo em 18/11/2026, após os 90 minutos mais acréscimos, conforme a súmula da CBF. Se o jogo for adiado ou cancelado, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "O Corinthians ocupa a 17ª posição, dentro do Z4, e recebe o Botafogo na quarta-feira (18/11).",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/seedorf-exalta-torcida-do-corinthians-em-meio-a-luta-contra-o-rebaixamento"
-    }
-   ]
-  },
-  {
    "id": "d20261115-pol-3",
    "cat": "Política",
    "q": "Depois da pane que parou os voos nos EUA por mais de quatro horas, o Congresso americano vai aprovar verba extra para modernizar o controle de tráfego aéreo até 31/12?",
@@ -2985,79 +1898,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/correios-tem-prejuizo-de-r-19-bilhao-no-terceiro-trimestre-alta-de-19-em-um-ano/"
-    }
-   ]
-  },
-  {
-   "id": "d20261116-pol-1",
-   "cat": "Política",
-   "q": "Depois de o Kremlin e a Casa Branca confirmarem o encontro entre Putin, Trump e Xi em Shenzhen, na cúpula da Apec, os três líderes se reunirão pessoalmente até 20/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.75,
-    0.25
-   ],
-   "close": "2026-11-18T18:00:00-03:00",
-   "crit": "Sim, se, até 20/11/2026, os governos da Rússia, dos EUA ou da China (ou agências oficiais como Xinhua e TASS) confirmarem que Putin, Trump e Xi Jinping participaram da mesma reunião presencial em Shenzhen. Não, se a reunião for cancelada, adiada para depois de 20/11 ou ocorrer sem a presença dos três.",
-   "src": "Kremlin (kremlin.ru), Casa Branca (whitehouse.gov) e agência Xinhua",
-   "desc": "O Kremlin marcou o encontro para 19/11, às margens da Apec; a China ainda não havia se manifestado publicamente.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/mundo/kremlin-confirma-reuniao-entre-putin-trump-e-xi-em-19-de-novembro"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/mundo/casa-branca-confirma-reuniao-de-trump-com-putin-e-xi-jinping-na-china"
-    }
-   ]
-  },
-  {
-   "id": "d20261116-pol-2",
-   "cat": "Política",
-   "q": "O Cidadania vai aprovar, na reunião de 21/11, a incorporação do partido ao PP, que está prevista para 27/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.8,
-    0.2
-   ],
-   "close": "2026-11-20T18:00:00-03:00",
-   "crit": "Sim, se, até 27/11/2026, o Cidadania ou o PP divulgarem oficialmente que a direção nacional do Cidadania aprovou a incorporação ao PP por maioria absoluta. Não, se a proposta for rejeitada, adiada ou não aprovada até essa data.",
-   "src": "Cidadania, PP e Tribunal Superior Eleitoral (TSE)",
-   "desc": "A direção nacional do Cidadania foi convocada para 21/11, às 14h, por videoconferência, para votar a proposta.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/cidadania-convoca-reuniao-para-votar-incorporacao-ao-pp"
-    }
-   ]
-  },
-  {
-   "id": "d20261116-eco-1",
-   "cat": "Economia",
-   "q": "A mediana do Focus para o IPCA de 2026 no boletim de 23/11 será maior que a do boletim de 16/11, divulgado hoje?",
-   "outs": [
-    "Sim, maior",
-    "Não, igual ou menor"
-   ],
-   "p": [
-    0.45,
-    0.55
-   ],
-   "close": "2026-11-20T18:00:00-03:00",
-   "crit": "Sim, se a mediana de IPCA 2026 no Relatório Focus de 23/11/2026 for maior que a do Focus de 16/11/2026. Não, se for igual ou menor. Fonte: tabela de expectativas de mercado do Banco Central.",
-   "src": "Banco Central do Brasil (Relatório Focus)",
-   "desc": "O Focus é divulgado toda segunda-feira, às 8h25; o de 16/11 sai na mesma manhã em que a pergunta abre.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/previa-pib-focus-falas-fed-agenda-segunda-feira-16112026/"
     }
    ]
   },
@@ -3135,79 +1975,6 @@
    ]
   },
   {
-   "id": "d20261116-esp-3",
-   "cat": "Esporte",
-   "q": "Quem leva Cruzeiro x Palmeiras, em 18/11, pela 35ª rodada do Brasileirão, com o Cruzeiro vice-líder com 73 pontos e o Palmeiras em 3º com 60?",
-   "outs": [
-    "Vitória do Cruzeiro",
-    "Empate",
-    "Vitória do Palmeiras"
-   ],
-   "p": [
-    0.4,
-    0.3,
-    0.3
-   ],
-   "close": "2026-11-18T14:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado de Cruzeiro x Palmeiras em 18/11/2026 (20h30), após os 90 minutos mais acréscimos, conforme a súmula da CBF. Se o jogo for adiado ou cancelado, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "O Palmeiras precisa vencer para seguir na caça ao líder Flamengo, que tem 76 pontos.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/brasileirao-retorna-nesta-semana-confira-todos-os-jogos-da-35a-rodada"
-    }
-   ]
-  },
-  {
-   "id": "d20261116-esp-4",
-   "cat": "Esporte",
-   "q": "Quem leva Flamengo x Athletico-PR, em 18/11, pela 35ª rodada do Brasileirão, com o Flamengo líder com 76 pontos e o Athletico em 5º com 54?",
-   "outs": [
-    "Vitória do Flamengo",
-    "Empate",
-    "Vitória do Athletico-PR"
-   ],
-   "p": [
-    0.6,
-    0.24,
-    0.16
-   ],
-   "close": "2026-11-18T14:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado de Flamengo x Athletico-PR em 18/11/2026 (20h30), após os 90 minutos mais acréscimos, conforme a súmula da CBF. Se o jogo for adiado ou cancelado, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "O líder Flamengo recebe o Athletico-PR, quinto colocado, na quarta-feira (18/11), na briga pelo título.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/brasileirao-retorna-nesta-semana-confira-todos-os-jogos-da-35a-rodada"
-    }
-   ]
-  },
-  {
-   "id": "d20261116-fin-3",
-   "cat": "Finanças",
-   "q": "Com o dólar fechando a R$ 5,77 em 16/11, a maior cotação desde abril de 2025, a Ptax de venda do Banco Central de 30/11 chegará a R$ 6,00 ou mais?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.12,
-    0.88
-   ],
-   "close": "2026-11-27T18:00:00-03:00",
-   "crit": "Sim, se a Ptax de venda do dólar divulgada pelo Banco Central para 30/11/2026 for igual ou superior a R$ 6,00. Não, se for inferior a R$ 6,00. Fonte: Banco Central do Brasil (cotações e boletins, Ptax).",
-   "src": "Banco Central do Brasil (Ptax)",
-   "desc": "A moeda subiu 2,15% na segunda-feira em meio a dúvidas fiscais e juros altos nos EUA, e analistas debatem se os R$ 6 entram no radar.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/por-que-dolar-sobe-nesta-segunda/"
-    }
-   ]
-  },
-  {
    "id": "d20261116-neg-3",
    "cat": "Negócios",
    "q": "Depois de a ação cair quase 30% com o corte na projeção de lucro e de o governo estudar trocar o comando do Banco do Brasil, o banco vai anunciar a saída ou a substituição da sua presidente até 31/12?",
@@ -3254,29 +2021,6 @@
    ]
   },
   {
-   "id": "d20261117-eco-1",
-   "cat": "Economia",
-   "q": "Com o desemprego em 5,2% no trimestre até setembro, o IBGE vai mostrar taxa abaixo de 5,2% no trimestre até outubro?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.4,
-    0.6
-   ],
-   "close": "2026-11-24T18:00:00-03:00",
-   "crit": "Sim, se a taxa de desocupação do trimestre encerrado em outubro de 2026, divulgada pelo IBGE na PNAD Contínua até 12/12/2026, for menor que 5,2%. Não, se for igual ou maior. Se não for divulgada até 12/12, a pergunta será retirada.",
-   "src": "IBGE (PNAD Contínua)",
-   "desc": "A taxa recuou de 5,4% para 5,2% no trimestre encerrado em setembro, nível mais baixo da série. O dado seguinte sai no fim do mês.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/desemprego-recua-para-52-no-trimestre-encerrado-em-setembro-aponta-ibge"
-    }
-   ]
-  },
-  {
    "id": "d20261117-eco-2",
    "cat": "Economia",
    "q": "Depois de o IBC-Br cair 0,2% em setembro, o PIB do 3º trimestre terá variação negativa frente ao 2º trimestre?",
@@ -3300,29 +2044,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/economia/ibc-br-previa-do-pib-setembro-2026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261117-fin-1",
-   "cat": "Finanças",
-   "q": "Com o fiscal no radar, o Tesouro Prefixado 2032, que pagava 15,26% ao ano em 16/11, terá taxa de compra acima disso em 27/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.45,
-    0.55
-   ],
-   "close": "2026-11-26T18:00:00-03:00",
-   "crit": "Sim, se a taxa de compra do Tesouro Prefixado 2032 em 27/11/2026, no fechamento, conforme o Tesouro Transparente, for maior que 15,26% ao ano. Não, se for igual ou menor.",
-   "src": "Tesouro Nacional (Tesouro Transparente, taxas e preços)",
-   "desc": "As taxas dos títulos longos subiram na segunda-feira (16/11) com a preocupação fiscal, e o prefixado 2032 foi de 15,19% para 15,26%.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-taxas-sobem-e-prefixado-2032-paga-1526-com-fiscal-no-radar/"
     }
    ]
   },
@@ -3446,137 +2167,6 @@
    ]
   },
   {
-   "id": "d20261117-esp-1",
-   "cat": "Esporte",
-   "q": "Quem será campeão da Copa Sul-Americana na final entre Atlético-MG e Boca Juniors, em 21/11, na Colômbia?",
-   "outs": [
-    "Atlético-MG",
-    "Boca Juniors"
-   ],
-   "p": [
-    0.42,
-    0.58
-   ],
-   "close": "2026-11-21T15:00:00-03:00",
-   "crit": "Vence a opção do time declarado campeão pela Conmebol após a final de 21/11/2026 (19h30 de Brasília, em Barranquilla), incluindo prorrogação e pênaltis, conforme o site oficial da Conmebol.",
-   "src": "Conmebol (site oficial da Sul-Americana)",
-   "desc": "Os dois clubes se reencontram em final continental depois de 33 anos; o Atlético-MG chega após uma sequência negativa.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/atletico-mg-e-boca-juniors-se-reencontram-em-final-continental-apos-33-anos"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/conmebol-divulga-horarios-das-finais-da-libertadores-e-sul-americana"
-    }
-   ]
-  },
-  {
-   "id": "d20261117-esp-2",
-   "cat": "Esporte",
-   "q": "Quem será campeão da Libertadores na final entre Palmeiras e Estudiantes, em 28/11, no Uruguai?",
-   "outs": [
-    "Palmeiras",
-    "Estudiantes"
-   ],
-   "p": [
-    0.6,
-    0.4
-   ],
-   "close": "2026-11-28T12:00:00-03:00",
-   "crit": "Vence a opção do time declarado campeão pela Conmebol após a final de 28/11/2026 (17h de Brasília, Estádio Centenário), incluindo prorrogação e pênaltis, conforme o site oficial da Conmebol.",
-   "src": "Conmebol (site oficial da Libertadores)",
-   "desc": "O Palmeiras chegou à 8ª final de Libertadores da sua história, avançando nos pênaltis na semifinal.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/palmeiras-chega-a-8a-final-da-libertadores-e-se-torna-3o-com-mais-decisoes"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/conmebol-divulga-horarios-das-finais-da-libertadores-e-sul-americana"
-    }
-   ]
-  },
-  {
-   "id": "d20261117-pol-1",
-   "cat": "Política",
-   "q": "Depois do Senado, a Câmara vai aprovar o texto-base do projeto de ajuste fiscal em plenário até 12/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.6,
-    0.4
-   ],
-   "close": "2026-11-18T12:00:00-03:00",
-   "crit": "Sim, se o plenário da Câmara dos Deputados aprovar o texto-base do projeto de ajuste fiscal enviado pelo governo até 12/12/2026, conforme a Agência Câmara ou o painel de votações. Não, se não houver aprovação do texto-base até essa data.",
-   "src": "Câmara dos Deputados (Agência Câmara e painel de votações)",
-   "desc": "O Senado concluiria em 17/11 a votação dos destaques; o pacote, com impacto estimado em R$ 60 bilhões em 2027, segue então para os deputados.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/ajuste-fiscal-motta-vai-reunir-lideres-para-definir-votacao-na-camara/"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/senado-vota-destaques-da-oposicao-no-ajuste-fiscal-governo-foca-na-camara"
-    }
-   ]
-  },
-  {
-   "id": "d20261117-pol-2",
-   "cat": "Política",
-   "q": "O governo vai publicar no Diário Oficial a medida provisória que cria o Ministério da Segurança Pública até 30/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.6,
-    0.4
-   ],
-   "close": "2026-11-18T12:00:00-03:00",
-   "crit": "Sim, se for publicada no Diário Oficial da União, até 30/11/2026, medida provisória que cria o Ministério da Segurança Pública. Não, se não houver publicação até essa data.",
-   "src": "Diário Oficial da União (imprensa.gov.br)",
-   "desc": "A criação da pasta por MP era esperada para os próximos dias, segundo a imprensa, com o texto ainda em revisão no governo.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/de-volta-a-brasilia-lula-vai-definir-desenho-do-novo-governo-veja-cotados"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/apos-eleicoes-foco-de-lula-e-consolidar-ministerio-da-seguranca-este-mes"
-    }
-   ]
-  },
-  {
-   "id": "d20261117-pol-3",
-   "cat": "Política",
-   "q": "Com Lula pedindo ajustes e a assinatura prevista para quinta (19/11), o decreto que regulamenta o fim da escala 6x1 será publicado no Diário Oficial da União até 21/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.6,
-    0.4
-   ],
-   "close": "2026-11-18T18:00:00-03:00",
-   "crit": "Sim, se um decreto presidencial regulamentando a nova jornada de trabalho (emenda do fim da escala 6x1) for publicado no Diário Oficial da União entre 18/11/2026 e 21/11/2026. Não, se não houver publicação nesse período.",
-   "src": "Diário Oficial da União (in.gov.br)",
-   "desc": "O ministro do Trabalho disse que o presidente pediu mudanças no texto e deve assinar na quinta; o governo já adiou a publicação de outro decreto sobre o tema.",
-   "news": [
-    {
-     "name": "g1",
-     "url": "https://g1.globo.com/politica/noticia/2026/11/17/lula-se-reune-com-ministro-do-trabalho-para-ajustes-no-decreto-que-regulamentara-fim-da-escala-6x1.ghtml"
-    }
-   ]
-  },
-  {
    "id": "d20261117-neg-3",
    "cat": "Negócios",
    "q": "Com quatro dos cinco diretores da Aneel votando pelo fim antecipado da concessão da Enel em São Paulo e um pedido de vista, a agência vai concluir a votação aprovando a recomendação até 31/12?",
@@ -3596,56 +2186,6 @@
     {
      "name": "g1",
      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/11/17/aneel-forma-maioria-para-recomendar-o-encerramento-antecipado-da-concessao-da-enel-em-sp.ghtml"
-    }
-   ]
-  },
-  {
-   "id": "d20261118-eco-1",
-   "cat": "Economia",
-   "q": "Depois de bater recorde em outubro de 2025, com R$ 261,9 bilhões, a arrecadação federal de outubro de 2026 vai passar de R$ 270 bilhões?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.75,
-    0.25
-   ],
-   "close": "2026-11-22T18:00:00-03:00",
-   "crit": "Sim, se o relatório de arrecadação da Receita Federal de outubro de 2026, divulgado até 30/11/2026, trouxer arrecadação total das receitas federais acima de R$ 270,0 bilhões. Não, se for de R$ 270,0 bilhões ou menos. Se não for divulgado até 30/11, a pergunta será retirada.",
-   "src": "Receita Federal (Análise da Arrecadação das Receitas Federais)",
-   "desc": "Em outubro de 2025 a arrecadação somou R$ 261,9 bilhões, o maior valor para o mês desde 1995; com a inflação do período, repetir o nível já levaria a algo próximo de R$ 270 bilhões.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/arrecadacao-federal-soma-r-261908-bilhoes-em-outubro-e-bate-recorde-diz-receita/"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/pacote-fiscal-e-o-primeiro-passo-para-ajuste-gradual-afirma-durigan"
-    }
-   ]
-  },
-  {
-   "id": "d20261118-eco-2",
-   "cat": "Economia",
-   "q": "Depois de subir de 12,50% para 12,75%, a projeção do Focus para a Selic no fim de 2027 ficará acima de 12,75% no boletim de 23/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.3,
-    0.7
-   ],
-   "close": "2026-11-21T12:00:00-03:00",
-   "crit": "Sim, se a mediana da Selic para o fim de 2027 no Boletim Focus de 23/11/2026 for maior que 12,75%. Não, se for igual ou menor.",
-   "src": "Banco Central do Brasil (Boletim Focus)",
-   "desc": "No Focus de 16/11 o mercado elevou a Selic de 2027 para 12,75% ao ano, enquanto reduziu o PIB de 2027 para 1,02% e o IPCA de 2026 para 5,11%.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/pacote-fiscal-e-o-primeiro-passo-para-ajuste-gradual-afirma-durigan"
     }
    ]
   },
@@ -3788,83 +2328,6 @@
    ]
   },
   {
-   "id": "d20261118-esp-1",
-   "cat": "Esporte",
-   "q": "Quem leva Coritiba x Santos, no Couto Pereira, em 18/11, pela 35ª rodada do Brasileirão?",
-   "outs": [
-    "Coritiba",
-    "Empate",
-    "Santos"
-   ],
-   "p": [
-    0.42,
-    0.3,
-    0.28
-   ],
-   "close": "2026-11-18T17:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado de Coritiba x Santos de 18/11/2026 nos 90 minutos mais acréscimos, conforme a súmula da CBF. Empate, se terminar igualado.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "O Coritiba é o 13º colocado, com 42 pontos, cinco acima da zona de rebaixamento; o jogo começa às 19h30.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/brasileirao-retorna-nesta-quarta-com-seis-jogos-na-reta-final-do-torneio"
-    }
-   ]
-  },
-  {
-   "id": "d20261118-esp-2",
-   "cat": "Esporte",
-   "q": "Quem leva Remo x Chapecoense, no Mangueirão, em 18/11, pela 35ª rodada do Brasileirão, com o Remo precisando vencer para seguir na briga?",
-   "outs": [
-    "Remo",
-    "Empate",
-    "Chapecoense"
-   ],
-   "p": [
-    0.55,
-    0.25,
-    0.2
-   ],
-   "close": "2026-11-18T16:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado de Remo x Chapecoense de 18/11/2026 nos 90 minutos mais acréscimos, conforme a súmula da CBF. Empate, se terminar igualado.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "O Remo tem 29 pontos e precisa vencer para manter chances de permanência; a Chapecoense já está rebaixada. Jogo às 20h.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/brasileirao-retorna-nesta-quarta-com-seis-jogos-na-reta-final-do-torneio"
-    }
-   ]
-  },
-  {
-   "id": "d20261118-pol-1",
-   "cat": "Política",
-   "q": "Depois de os presidentes da Câmara e do Senado pedirem a Moraes a liberação das ações, o STF vai pautar o julgamento da Lei da Dosimetria até 18/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.4,
-    0.6
-   ],
-   "close": "2026-11-25T12:00:00-03:00",
-   "crit": "Sim, se até 18/12/2026 o julgamento das ações sobre a Lei da Dosimetria for incluído na pauta do Plenário do STF (presencial ou virtual), conforme o portal do STF. Não, caso contrário.",
-   "src": "Portal do STF (pauta de julgamentos e consulta processual)",
-   "desc": "O presidente do STF, Edson Fachin, disse que o julgamento pode ocorrer ainda em 2026 se o relator, Alexandre de Moraes, liberar as ações; a lei está suspensa até o julgamento.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/colunas/manoela-alcantara/fachin-preve-julgamento-da-dosimetria-neste-ano-se-moraes-liberar-acoes"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/alcolumbre-e-motta-cobram-de-moraes-julgamento-da-lei-da-dosimetria"
-    }
-   ]
-  },
-  {
    "id": "d20261118-pol-2",
    "cat": "Política",
    "q": "Depois de a Câmara aprovar a MP de R$ 6,6 bilhões para subsidiar diesel e gasolina, o Senado vai aprová-la até 15/12?",
@@ -3884,29 +2347,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/brasil/camara-aprova-mp-que-libera-r-66-bilhoes-para-subsidiar-gasolina-e-diesel"
-    }
-   ]
-  },
-  {
-   "id": "d20261118-esp-3",
-   "cat": "Esporte",
-   "q": "O Corinthians, 17º colocado com 37 pontos, estará fora da zona de rebaixamento ao fim da 36ª rodada do Brasileirão (25/11)?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.35,
-    0.65
-   ],
-   "close": "2026-11-18T12:00:00-03:00",
-   "crit": "Sim, se na tabela oficial da CBF, concluídos todos os jogos da 36ª rodada (inclusive Atlético-MG x Corinthians, em 25/11/2026), o Corinthians estiver em 16º lugar ou melhor. Não, se estiver entre o 17º e o 20º lugar.",
-   "src": "CBF (tabela do Brasileirão)",
-   "desc": "Antes da 35ª rodada o Corinthians era o 17º, dentro do Z4, empatado em pontos com o Grêmio (18º); o Remo tem 29 pontos e a Chapecoense já está rebaixada.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/brasileirao-retorna-nesta-quarta-com-seis-jogos-na-reta-final-do-torneio"
     }
    ]
   },
@@ -4003,33 +2443,6 @@
    ]
   },
   {
-   "id": "d20261118-fin-4",
-   "cat": "Finanças",
-   "q": "Depois de cair 1,34% e fechar a 167.538 pontos, com o dólar a R$ 5,87 e o fiscal no radar, o Ibovespa fechará 27/11 acima desse nível?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-19T09:30:00-03:00",
-   "crit": "Sim, se o fechamento do Ibovespa na B3 em 27/11/2026 for maior que 167.537,95 pontos (fechamento de 18/11/2026). Não, se for igual ou menor.",
-   "src": "B3 (cotações históricas do Ibovespa)",
-   "desc": "A bolsa recuou 1,34% em 18/11 em meio a incertezas sobre o pacote de ajuste fiscal, enquanto o dólar subiu 1,46% e encerrou a R$ 5,87, o maior valor desde abril de 2025.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/bolsa-fecha-em-queda-com-incertezas-sobre-pacote-de-ajuste-fiscal"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18112026/"
-    }
-   ]
-  },
-  {
    "id": "d20261119-eco-1",
    "cat": "Economia",
    "q": "O IPCA acumulado em 12 meses de novembro, que estava em 4,63% em outubro, ficará abaixo de 4,63%?",
@@ -4049,52 +2462,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/economia/ipca-inflacao-outubro-2026-dados-ibge/"
-    }
-   ]
-  },
-  {
-   "id": "d20261119-eco-2",
-   "cat": "Economia",
-   "q": "Depois de o IPCA de outubro vir em 0,14%, abaixo do esperado, a prévia da inflação de novembro (IPCA-15) ficará acima de 0,20%?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-24T08:00:00-03:00",
-   "crit": "Sim, se o IBGE divulgar, até 30/11/2026, IPCA-15 de novembro de 2026 acima de 0,20% no mês. Não, se for 0,20% ou menos.",
-   "src": "IBGE (SIDRA, IPCA-15)",
-   "desc": "A prévia mede a inflação do meio de outubro ao meio de novembro e ajuda a calibrar a expectativa para a Selic.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/ipca-inflacao-outubro-2026-dados-ibge/"
-    }
-   ]
-  },
-  {
-   "id": "d20261119-fin-1",
-   "cat": "Finanças",
-   "q": "Com o dólar a R$ 5,86 em meio ao fiscal no radar, a PTAX de venda de 27/11 ficará acima de R$ 5,86?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-20T10:00:00-03:00",
-   "crit": "Sim, se a PTAX de venda do Banco Central em 27/11/2026 for superior a R$ 5,86. Não, se for igual ou inferior.",
-   "src": "Banco Central do Brasil (cotações PTAX)",
-   "desc": "O real vem perdendo valor com a cautela sobre as contas públicas e juros mais altos nos EUA.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18112026/"
     }
    ]
   },
@@ -4195,156 +2562,6 @@
    ]
   },
   {
-   "id": "d20261119-esp-1",
-   "cat": "Esporte",
-   "q": "Quem leva Palmeiras x Flamengo, no Nubank Parque, em 21/11, pela 36ª rodada, com o Flamengo líder com 79 pontos e o Palmeiras com 73?",
-   "outs": [
-    "Vitória do Palmeiras",
-    "Empate",
-    "Vitória do Flamengo"
-   ],
-   "p": [
-    0.36,
-    0.28,
-    0.36
-   ],
-   "close": "2026-11-21T12:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado após os 90 minutos mais acréscimos, conforme a súmula oficial da CBF.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "Um confronto direto pelo título: seis pontos separam as equipes.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/matheus-pereira-marca-golaco-e-cruzeiro-bate-o-palmeiras-de-virada"
-    }
-   ]
-  },
-  {
-   "id": "d20261119-esp-2",
-   "cat": "Esporte",
-   "q": "Depois de liderar com 390 pontos contra 366 de Piastri, Norris terá mais de 24 pontos de vantagem sobre o companheiro após o GP de Las Vegas?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-21T18:00:00-03:00",
-   "crit": "Sim, se na classificação oficial de pilotos da FIA após o GP de Las Vegas (corrida de 22/11, horário de Brasília) Norris tiver mais de 24 pontos de vantagem sobre Piastri. Não, se tiver 24 ou menos.",
-   "src": "FIA / Fórmula 1 (classificação oficial de pilotos)",
-   "desc": "A corrida é a 22ª do ano e a chuva forte em Las Vegas pode mexer no cronograma.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/f1-gp-de-las-vegas-tera-inicio-nesta-quinta-feira-veja-horarios"
-    }
-   ]
-  },
-  {
-   "id": "d20261119-pol-1",
-   "cat": "Política",
-   "q": "Depois de o Senado aprovar o pacote fiscal, a Câmara vai aprovar o texto-base em plenário já na sessão extraordinária marcada para 23/11 (até 24/11)?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.4,
-    0.6
-   ],
-   "close": "2026-11-23T10:00:00-03:00",
-   "crit": "Sim, se o plenário da Câmara aprovar o texto-base do projeto de ajuste fiscal (PLP 299/2026) até 24/11/2026. Não, caso contrário.",
-   "src": "Câmara dos Deputados (Agência Câmara e painel de votações)",
-   "desc": "O presidente da Câmara marcou sessão extraordinária para segunda-feira (23/11) para começar a discutir o pacote.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/governo-aguarda-hugo-motta-e-camara-votara-ajuste-fiscal-na-proxima-semana"
-    }
-   ]
-  },
-  {
-   "id": "d20261119-esp-3",
-   "cat": "Esporte",
-   "q": "Quem leva Cruzeiro x Chapecoense, na Arena Condá, em 21/11, pela 36ª rodada, com o Cruzeiro em 3º com 63 pontos?",
-   "outs": [
-    "Vitória do Cruzeiro",
-    "Empate",
-    "Vitória da Chapecoense"
-   ],
-   "p": [
-    0.5,
-    0.27,
-    0.23
-   ],
-   "close": "2026-11-21T17:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado após os 90 minutos mais acréscimos, conforme a súmula oficial da CBF.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "O Cruzeiro, embalado pela virada sobre o Palmeiras, tenta manter o terceiro lugar.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/matheus-pereira-marca-golaco-e-cruzeiro-bate-o-palmeiras-de-virada"
-    }
-   ]
-  },
-  {
-   "id": "d20261119-pol-3",
-   "cat": "Política",
-   "q": "Depois de um novo rascunho da COP31 tirar todas as menções a combustíveis fósseis, o texto final aprovado em Antália voltará a citá-los?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.3,
-    0.7
-   ],
-   "close": "2026-11-20T06:00:00-03:00",
-   "crit": "Sim, se a decisão final aprovada na plenária de encerramento da COP31 (até 23/11/2026) contiver a expressão 'combustíveis fósseis' (fossil fuels) no texto oficial publicado pela UNFCCC. Não, se o texto final aprovado até 23/11/2026 não trouxer a expressão ou se nenhuma decisão final for aprovada até essa data.",
-   "src": "UNFCCC (texto oficial das decisões da COP31)",
-   "desc": "A conferência termina em 20/11. O primeiro rascunho falava em transição para longe dos combustíveis fósseis; a versão de 19/11 trocou o termo por sistemas de energia limpos e renováveis.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/mundo/nova-minuta-de-documento-final-da-cop31-tira-mencao-a-combustiveis-fosseis"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/mundo/cop31-divulga-1o-resumo-apos-semana-sem-avancos-e-cita-proposta-do-brasil"
-    }
-   ]
-  },
-  {
-   "id": "d20261119-pol-4",
-   "cat": "Política",
-   "q": "Pressionado pelo mercado a revelar a equipe econômica, Lula vai anunciar oficialmente o novo ministro da Fazenda até 30/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.4,
-    0.6
-   ],
-   "close": "2026-11-21T12:00:00-03:00",
-   "crit": "Sim, se, até 30/11/2026, o presidente Lula ou o Palácio do Planalto anunciar oficialmente o nome do novo ministro da Fazenda (comunicado oficial, publicação no Diário Oficial da União ou declaração pública do presidente). Não, se até essa data não houver anúncio oficial; reportagens com fontes e especulações não contam.",
-   "src": "Planalto (gov.br/planalto) e Diário Oficial da União",
-   "desc": "Lula disse que não tem pressa para definir os ministros, mas o mercado cobra os nomes. A Reuters apontou que a decisão pode sair na próxima semana.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/lula-pode-definir-nome-da-fazenda-na-proxima-semana-fonteles-e-alckmin-sao-favoritos/"
-    },
-    {
-     "name": "g1",
-     "url": "https://g1.globo.com/politica/noticia/2026/11/19/pressionado-a-apresentar-nomes-da-equipe-economica-lula-diz-que-vai-indicar-ministerios-quando-quiser"
-    }
-   ]
-  },
-  {
    "id": "d20261119-fin-3",
    "cat": "Finanças",
    "q": "Depois de suspender os prefixados e o IPCA+ em 19/11 com os juros disparando, o Tesouro Direto vai interromper de novo a negociação desses títulos em algum pregão até 27/11?",
@@ -4387,52 +2604,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/colunas/manoela-alcantara/moraes-pauta-julgamento-de-acoes-que-questionam-lei-da-dosimetria-no-stf"
-    }
-   ]
-  },
-  {
-   "id": "d20261120-eco-1",
-   "cat": "Economia",
-   "q": "Com o dólar a R$ 5,93, a maior cotação desde abril de 2025, e o Focus ainda projetando R$ 5,40 para o fim de 2026, a mediana do câmbio no boletim de 23/11 será de R$ 5,50 ou mais?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.6,
-    0.4
-   ],
-   "close": "2026-11-22T18:00:00-03:00",
-   "crit": "Sim, se o Boletim Focus do Banco Central divulgado em 23/11/2026 trouxer mediana da taxa de câmbio para o fim de 2026 igual ou superior a R$ 5,50 por dólar. Não, se a mediana for inferior a R$ 5,50 ou se o boletim não sair até 25/11/2026.",
-   "src": "Banco Central do Brasil (Boletim Focus, Expectativas de Mercado)",
-   "desc": "No Focus de 16/11, a mediana do câmbio para o fim de 2026 subiu de R$ 5,35 para R$ 5,40. Na quinta (19/11), o dólar à vista fechou a R$ 5,9323, na sexta alta seguida, mesmo com leilão de US$ 1 bilhão do Banco Central.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-19112026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261120-eco-2",
-   "cat": "Economia",
-   "q": "Depois de 121.305 vagas formais em setembro, 43% a menos que um ano antes, o Caged de outubro, previsto para 30/11, terá saldo acima de 100 mil vagas?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.25,
-    0.75
-   ],
-   "close": "2026-11-28T18:00:00-03:00",
-   "crit": "Sim, se o saldo de empregos formais de outubro de 2026 divulgado pelo Novo Caged do Ministério do Trabalho e Emprego, até 15/12/2026, for superior a 100.000 vagas. Não, se for igual ou inferior a 100.000 ou se não for divulgado até 15/12/2026.",
-   "src": "Ministério do Trabalho e Emprego (Novo Caged)",
-   "desc": "Setembro teve 121.305 vagas, contra 165,8 mil em agosto e 213 mil em setembro de 2025. O calendário do ministério aponta o Caged de outubro para 30/11, data sujeita a mudança.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/vendas-black-friday-2026-juros-inflacao-cnc/"
     }
    ]
   },
@@ -4533,264 +2704,6 @@
    ]
   },
   {
-   "id": "d20261120-esp-1",
-   "cat": "Esporte",
-   "q": "Quem leva Internacional x Vitória, no Beira-Rio, em 23/11, pela 36ª rodada do Brasileirão, com o Inter no Z4 com 38 pontos e o Vitória com 41?",
-   "outs": [
-    "Vitória do Internacional",
-    "Empate",
-    "Vitória do Vitória"
-   ],
-   "p": [
-    0.42,
-    0.28,
-    0.3
-   ],
-   "close": "2026-11-23T15:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado de Internacional x Vitória, em 23/11/2026, no tempo regulamentar (90 minutos mais acréscimos), conforme súmula e tabela oficiais da CBF. Se o jogo for adiado, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "O Inter perdeu por 2 a 1 para o Vasco em 19/11 e caiu para o Z4, com 38 pontos. O Vitória venceu o Bragantino por 2 a 1 e chegou a 41. O jogo está marcado para 19h30.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/cbf-detalha-datas-horarios-e-locais-das-rodadas-35-e-36-do-brasileirao"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/brasileirao-confira-os-melhores-momentos-dessa-quinta-feira-19-11"
-    }
-   ]
-  },
-  {
-   "id": "d20261120-esp-2",
-   "cat": "Esporte",
-   "q": "Quem leva Athletico-PR x Remo, na Arena da Baixada, em 22/11, pela 36ª rodada do Brasileirão, com o Remo na zona de rebaixamento?",
-   "outs": [
-    "Vitória do Athletico-PR",
-    "Empate",
-    "Vitória do Remo"
-   ],
-   "p": [
-    0.52,
-    0.28,
-    0.2
-   ],
-   "close": "2026-11-22T12:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado de Athletico-PR x Remo, em 22/11/2026, no tempo regulamentar (90 minutos mais acréscimos), conforme súmula e tabela oficiais da CBF. Se o jogo for adiado, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "O jogo abre o domingo da 36ª rodada, às 16h. Após a 35ª rodada, o Remo ocupa a zona de rebaixamento ao lado de Internacional, Grêmio e Chapecoense.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/cbf-detalha-datas-horarios-e-locais-das-rodadas-35-e-36-do-brasileirao"
-    }
-   ]
-  },
-  {
-   "id": "d20261120-esp-3",
-   "cat": "Esporte",
-   "q": "Quem leva Fluminense x Mirassol, no Maracanã, em 22/11, pela 36ª rodada do Brasileirão, com o Fluminense com 60 pontos depois de bater o São Paulo?",
-   "outs": [
-    "Vitória do Fluminense",
-    "Empate",
-    "Vitória do Mirassol"
-   ],
-   "p": [
-    0.55,
-    0.27,
-    0.18
-   ],
-   "close": "2026-11-22T14:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado de Fluminense x Mirassol, em 22/11/2026, no tempo regulamentar (90 minutos mais acréscimos), conforme súmula e tabela oficiais da CBF. Se o jogo for adiado, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "O Fluminense venceu o São Paulo por 1 a 0 em 19/11 e chegou aos 60 pontos, na briga por vaga direta na Libertadores. A partida está marcada para as 18h30.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/cbf-detalha-datas-horarios-e-locais-das-rodadas-35-e-36-do-brasileirao"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/brasileirao-confira-os-melhores-momentos-dessa-quinta-feira-19-11"
-    }
-   ]
-  },
-  {
-   "id": "d20261120-esp-4",
-   "cat": "Esporte",
-   "q": "Quem leva Santos x Grêmio, no Morumbis, em 23/11, pela 36ª rodada do Brasileirão, com o Grêmio na zona de rebaixamento?",
-   "outs": [
-    "Vitória do Santos",
-    "Empate",
-    "Vitória do Grêmio"
-   ],
-   "p": [
-    0.4,
-    0.3,
-    0.3
-   ],
-   "close": "2026-11-23T17:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado de Santos x Grêmio, em 23/11/2026, no tempo regulamentar (90 minutos mais acréscimos), conforme súmula e tabela oficiais da CBF. Se o jogo for adiado, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "O jogo fecha a segunda-feira da 36ª rodada, às 21h. Após a 35ª rodada, o Grêmio está no Z4, junto com Internacional, Remo e Chapecoense.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/cbf-detalha-datas-horarios-e-locais-das-rodadas-35-e-36-do-brasileirao"
-    }
-   ]
-  },
-  {
-   "id": "d20261120-pol-1",
-   "cat": "Política",
-   "q": "Com a Câmara marcando para 23/11 a votação do ajuste fiscal, o texto será sancionado e publicado no Diário Oficial até 27/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-22T18:00:00-03:00",
-   "crit": "Sim, se a lei do projeto de ajuste fiscal (PLP aprovado pelo Senado em 18/11) for sancionada e publicada no Diário Oficial da União até 27/11/2026. Não, se a sanção ou a publicação ocorrer depois, se a Câmara alterar o texto e ele voltar ao Senado ou se a votação não for concluída.",
-   "src": "Diário Oficial da União e Agência Câmara",
-   "desc": "O Senado concluiu a votação em 18/11 (69 a 2). O relator na Câmara manteve o texto sem mudanças para ir direto à sanção, e o presidente da Câmara marcou a votação para segunda (23/11). O governo quer a sanção neste ciclo para evitar mais contingenciamento.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/relator-da-camara-apresenta-parecer-sem-mudancas-no-ajuste-fiscal-de-lula"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/governo-lula-tenta-vencer-resistencias-e-concluir-votacao-do-ajuste-fiscal"
-    }
-   ]
-  },
-  {
-   "id": "d20261120-pol-2",
-   "cat": "Política",
-   "q": "Depois de assinar o decreto da escala 5x2 em 19/11, o Ministério do Trabalho vai publicar no Diário Oficial, até 27/11, portaria com regras para regimes especiais de jornada?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.55,
-    0.45
-   ],
-   "close": "2026-11-22T12:00:00-03:00",
-   "crit": "Sim, se o Diário Oficial da União publicar, de 21 a 27/11/2026, portaria do Ministério do Trabalho e Emprego (isolada ou conjunta) com regras complementares da nova jornada para regimes especiais, como 12x36, turnos de revezamento ou setores específicos. Não, caso contrário.",
-   "src": "Diário Oficial da União e Ministério do Trabalho e Emprego",
-   "desc": "O decreto, assinado em 19/11, regulamenta a transição do fim da escala 6x1: jornada de 42 horas em 16/12/2026 e de 40 horas em dezembro de 2027. Segundo reportagem, o ministério deve editar portarias complementares na próxima semana.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/entenda-os-proximos-passos-apos-regulamentacao-da-nova-jornada-5x2"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/lula-assina-hoje-decreto-que-regulamenta-fim-da-escala-6x1/"
-    }
-   ]
-  },
-  {
-   "id": "d20261120-esp-5",
-   "cat": "Esporte",
-   "q": "Quem leva Bahia x Coritiba, na Arena Fonte Nova, em 21/11, pela 36ª rodada do Brasileirão?",
-   "outs": [
-    "Vitória do Bahia",
-    "Empate",
-    "Vitória do Coritiba"
-   ],
-   "p": [
-    0.55,
-    0.25,
-    0.2
-   ],
-   "close": "2026-11-21T15:30:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado de Bahia x Coritiba, em 21/11/2026, no tempo regulamentar (90 minutos mais acréscimos), conforme súmula e tabela oficiais da CBF. Se o jogo for adiado, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "O jogo abre a 36ª rodada às 17h30 de sábado. O Bahia ainda busca vaga entre os cinco primeiros, enquanto o Coritiba tenta escapar da zona de rebaixamento.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/cbf-detalha-datas-horarios-e-locais-das-rodadas-35-e-36-do-brasileirao"
-    }
-   ]
-  },
-  {
-   "id": "d20261120-esp-6",
-   "cat": "Esporte",
-   "q": "Quem leva Botafogo x São Paulo, no Nilton Santos, em 23/11, pela 36ª rodada do Brasileirão?",
-   "outs": [
-    "Vitória do Botafogo",
-    "Empate",
-    "Vitória do São Paulo"
-   ],
-   "p": [
-    0.45,
-    0.28,
-    0.27
-   ],
-   "close": "2026-11-23T18:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado de Botafogo x São Paulo, em 23/11/2026, no tempo regulamentar (90 minutos mais acréscimos), conforme súmula e tabela oficiais da CBF. Se o jogo for adiado, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "A partida está marcada para as 20h de segunda-feira, 23/11. Os dois clubes estão no meio da tabela, na faixa entre o 6º e o 11º lugar.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/cbf-detalha-datas-horarios-e-locais-das-rodadas-35-e-36-do-brasileirao"
-    }
-   ]
-  },
-  {
-   "id": "d20261120-fin-3",
-   "cat": "Finanças",
-   "q": "Com a venda de ações de IA levando investidores aos títulos do Tesouro dos EUA, o juro do Treasury de 10 anos em 27/11 ficará abaixo do de 20/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-27T10:00:00-03:00",
-   "crit": "Sim, se a taxa dos títulos do Tesouro dos EUA de 10 anos em 27/11/2026, na Daily Treasury Par Yield Curve Rates, for menor que a de 20/11/2026. Não, se for igual ou maior.",
-   "src": "Departamento do Tesouro dos EUA (Daily Treasury Par Yield Curve Rates)",
-   "desc": "Em meio ao nervosismo com o setor de IA, os títulos do governo americano, mercado de US$ 32 trilhões, subiram e os juros de curto prazo caíram com a busca por segurança.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/titulos-do-tesouro-dos-eua-sobem-com-sell-off-em-ia-e-busca-por-ativos-seguros/"
-    }
-   ]
-  },
-  {
-   "id": "d20261120-tec-2",
-   "cat": "Tecnologia",
-   "q": "Depois de uma semana de queda das ações de IA, o índice Nasdaq Composite fechará 27/11 acima do fechamento de 20/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.52,
-    0.48
-   ],
-   "close": "2026-11-27T10:00:00-03:00",
-   "crit": "Sim, se o fechamento do Nasdaq Composite em 27/11/2026 for maior que o fechamento de 20/11/2026. Não, se for igual ou menor.",
-   "src": "Nasdaq (fechamento diário do Nasdaq Composite)",
-   "desc": "O Nasdaq voltou a cair numa semana marcada pela estreia de uma grande empresa de IA na bolsa e por dúvidas sobre o ritmo dos investimentos no setor.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/nasdaq-registra-queda-seguindo-baixa-de-acoes-da-anthropic/"
-    }
-   ]
-  },
-  {
    "id": "d20261120-eco-3",
    "cat": "Economia",
    "q": "Depois de Trump dizer que as Filipinas passarão a comprar 100% dos produtos agrícolas dos EUA a partir de 1º de janeiro, os dois países vão assinar um acordo comercial formal até 31/12?",
@@ -4879,52 +2792,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/mercados-globais-desabam-em-feriado-na-b3-e-goldman-alerta-quedas-devem-continuar/"
-    }
-   ]
-  },
-  {
-   "id": "d20261121-fin-1",
-   "cat": "Finanças",
-   "q": "Com o VIX acima de 40 pontos na sexta e o S&P 500 em correção, o índice de medo VIX fechará 27/11 acima de 30 pontos?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-27T09:00:00-03:00",
-   "crit": "Sim, se o fechamento oficial do índice VIX (Cboe) em 27/11/2026 for superior a 30,00 pontos. Não, se for igual ou inferior.",
-   "src": "Cboe (histórico do VIX)",
-   "desc": "Wall Street desabou em 20/11: S&P 500 -3,70% (6.910 pontos), Nasdaq -5,28% e semana de -10%, a pior desde março de 2020; o VIX chegou a superar 40 pontos.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/mercados-globais-desabam-em-feriado-na-b3-e-goldman-alerta-quedas-devem-continuar/"
-    }
-   ]
-  },
-  {
-   "id": "d20261121-fin-2",
-   "cat": "Finanças",
-   "q": "Com o Ibovespa em 166.376 pontos e queda de 0,92% em novembro, a bolsa fechará o mês (30/11) em baixa frente a outubro?",
-   "outs": [
-    "Sim, em baixa",
-    "Não, em alta ou estável"
-   ],
-   "p": [
-    0.55,
-    0.45
-   ],
-   "close": "2026-11-30T09:00:00-03:00",
-   "crit": "Sim, se o fechamento do Ibovespa em 30/11/2026, segundo a B3, for menor que o fechamento de 30/10/2026. Não, se for igual ou maior.",
-   "src": "B3 (série histórica do Ibovespa)",
-   "desc": "Até 19/11 o índice acumulava -0,92% no mês e -3,53% na semana, com dólar em alta, fiscal no radar e Wall Street em queda; em 20/11 a B3 não abriu (feriado).",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-19112026/"
     }
    ]
   },
@@ -5021,56 +2888,6 @@
    ]
   },
   {
-   "id": "d20261121-esp-1",
-   "cat": "Esporte",
-   "q": "Quem leva Chapecoense x Palmeiras, na Arena Condá, em 24/11, pelo Brasileirão, com o Palmeiras na vice-liderança?",
-   "outs": [
-    "Chapecoense",
-    "Empate",
-    "Palmeiras"
-   ],
-   "p": [
-    0.25,
-    0.27,
-    0.48
-   ],
-   "close": "2026-11-24T14:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado do jogo nos 90 minutos mais acréscimos, conforme a súmula e a tabela da CBF. Se o jogo não for disputado em 24/11/2026, a pergunta é retirada.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "O Palmeiras é vice-líder com 73 pontos (antes do clássico com o Flamengo em 21/11) e encara a Chapecoense na terça (24/11), às 18h.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/flamengo-chega-a-986-de-chance-de-titulo-no-brasileirao"
-    }
-   ]
-  },
-  {
-   "id": "d20261121-esp-2",
-   "cat": "Esporte",
-   "q": "Quem leva Coritiba x Flamengo, no Couto Pereira, em 29/11, pelo Brasileirão?",
-   "outs": [
-    "Coritiba",
-    "Empate",
-    "Flamengo"
-   ],
-   "p": [
-    0.27,
-    0.27,
-    0.46
-   ],
-   "close": "2026-11-29T12:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado do jogo nos 90 minutos mais acréscimos, conforme a súmula e a tabela da CBF. Se o jogo não for disputado em 29/11/2026, a pergunta é retirada.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "O Flamengo lidera com 79 pontos e tem 98,6% de chance de título, segundo estudo da UFMG; o jogo em Curitiba está marcado para domingo (29/11), às 16h.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/flamengo-chega-a-986-de-chance-de-titulo-no-brasileirao"
-    }
-   ]
-  },
-  {
    "id": "d20261121-esp-3",
    "cat": "Esporte",
    "q": "Quem será campeão da Copa do Brasil na final entre Palmeiras e Grêmio, em 6/12, no Mané Garrincha?",
@@ -5090,33 +2907,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/esportes/finalista-da-copa-do-brasil-palmeiras-tem-elenco-mais-valioso-do-pais"
-    }
-   ]
-  },
-  {
-   "id": "d20261121-pol-1",
-   "cat": "Política",
-   "q": "Ao votar o ajuste fiscal em 23/11, a Câmara aprovará o texto-base com pelo menos 300 votos favoráveis?",
-   "outs": [
-    "Sim, 300 ou mais",
-    "Não, menos de 300 ou sem aprovação"
-   ],
-   "p": [
-    0.4,
-    0.6
-   ],
-   "close": "2026-11-23T14:00:00-03:00",
-   "crit": "Sim, se o Plenário da Câmara aprovar o texto-base do projeto de lei complementar do ajuste fiscal em 23/11/2026 com 300 ou mais votos 'sim', conforme o painel da Câmara. Não, se tiver menos de 300 votos ou não houver aprovação nessa data.",
-   "src": "Câmara dos Deputados (painel de votação e Agência Câmara)",
-   "desc": "O presidente da Câmara marcou a votação para segunda (23/11); são necessários 257 votos e o relator diz já tê-los. No Senado, o texto-base passou por 45 a 31.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/relator-da-camara-apresenta-parecer-sem-mudancas-no-ajuste-fiscal-de-lula"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/papel-de-alcolumbre-na-votacao-do-ajuste-fiscal-amplia-dependencia-de-lula"
     }
    ]
   },
@@ -5144,52 +2934,6 @@
    ]
   },
   {
-   "id": "d20261122-eco-1",
-   "cat": "Economia",
-   "q": "Com a projeção do Focus para o IPCA de 2027 em 5,00%, depois de subir de 4,90%, o boletim de 30/11 vai manter a mediana em 5,00% ou mais?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.68,
-    0.32
-   ],
-   "close": "2026-11-30T07:00:00-03:00",
-   "crit": "Sim, se o Boletim Focus divulgado em 30/11/2026 trouxer mediana do IPCA de 2027 igual ou superior a 5,00%. Não, se for inferior.",
-   "src": "Banco Central do Brasil (Boletim Focus)",
-   "desc": "A mediana para 2027 subiu de 4,90% para 5,00% no boletim de 16/11, com dólar e fiscal pressionando as expectativas.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-16112026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261122-eco-2",
-   "cat": "Economia",
-   "q": "Depois de cair de 1,15% para 1,02% em uma semana, a projeção do Focus para o PIB de 2027 ficará abaixo de 1,02% no boletim de 30/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.55,
-    0.45
-   ],
-   "close": "2026-11-30T07:00:00-03:00",
-   "crit": "Sim, se a mediana do PIB de 2027 no Boletim Focus de 30/11/2026 for menor que 1,02%. Não, se for igual ou maior.",
-   "src": "Banco Central do Brasil (Boletim Focus)",
-   "desc": "Juros altos e incerteza fiscal vêm puxando para baixo a projeção de crescimento para 2027.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-16112026/"
-    }
-   ]
-  },
-  {
    "id": "d20261122-fin-1",
    "cat": "Finanças",
    "q": "Com os juros futuros subindo em toda a curva por causa do fiscal, o contrato DI para janeiro de 2029 terá ajuste acima de 15,00% ao ano em 27/11?",
@@ -5209,33 +2953,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-19112026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261122-fin-2",
-   "cat": "Finanças",
-   "q": "Com a Selic projetada em 13,75% para o fim de 2026 desde o boletim de 9/11, o Focus de 30/11 vai manter essa mediana exatamente em 13,75%?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.78,
-    0.22
-   ],
-   "close": "2026-11-30T07:00:00-03:00",
-   "crit": "Sim, se a mediana da Selic para o fim de 2026 no Boletim Focus de 30/11/2026 for exatamente 13,75%. Não, se for diferente.",
-   "src": "Banco Central do Brasil (Boletim Focus)",
-   "desc": "A mediana ficou em 13,75% nos boletins de 9/11 e 16/11, com o Copom marcado para 9/12.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-16112026/"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/decisao-copom-manutencao-taxa-selic-pressao-fiscal/"
     }
    ]
   },
@@ -5286,56 +3003,6 @@
    ]
   },
   {
-   "id": "d20261122-esp-1",
-   "cat": "Esporte",
-   "q": "Quem leva Fluminense x Cruzeiro, no Maracanã, em 27/11, pela 37ª rodada do Brasileirão?",
-   "outs": [
-    "Vitória do Fluminense",
-    "Empate",
-    "Vitória do Cruzeiro"
-   ],
-   "p": [
-    0.38,
-    0.28,
-    0.34
-   ],
-   "close": "2026-11-27T17:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado após 90 minutos mais acréscimos, conforme a súmula oficial da CBF. Se o jogo for adiado, a pergunta será retirada.",
-   "src": "CBF (súmula oficial)",
-   "desc": "Jogo da 37ª rodada na sexta, 27/11, às 20h, segundo a tabela detalhada da CBF. O Cruzeiro venceu a Chapecoense por 2 a 1 na 36ª rodada.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/brasileirao-confira-os-melhores-momentos-desse-sabado-21-11"
-    }
-   ]
-  },
-  {
-   "id": "d20261122-esp-2",
-   "cat": "Esporte",
-   "q": "Quem leva São Paulo x Remo, em 26/11, pela 37ª rodada do Brasileirão?",
-   "outs": [
-    "Vitória do São Paulo",
-    "Empate",
-    "Vitória do Remo"
-   ],
-   "p": [
-    0.5,
-    0.27,
-    0.23
-   ],
-   "close": "2026-11-26T17:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado após 90 minutos mais acréscimos, conforme a súmula oficial da CBF. Se o jogo for adiado, a pergunta será retirada.",
-   "src": "CBF (súmula oficial)",
-   "desc": "Jogo da 37ª rodada na quinta, 26/11, às 20h, segundo a tabela detalhada da CBF.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/brasileirao-confira-os-melhores-momentos-desse-sabado-21-11"
-    }
-   ]
-  },
-  {
    "id": "d20261122-pol-1",
    "cat": "Política",
    "q": "Com o prazo de propostas à Lei Orçamentária de 2027 terminando em 23/11, o Congresso vai aprovar a LOA em sessão conjunta até 22/12, antes do recesso?",
@@ -5372,56 +3039,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/politica/zanin-suspende-congresso-que-aprovaria-incorporacao-do-cidadania-ao-pp/"
-    }
-   ]
-  },
-  {
-   "id": "d20261123-neg-3",
-   "cat": "Negócios",
-   "q": "Com fontes falando em mais de US$ 120 bilhões, o plano 2027-2031 da Petrobras, previsto para hoje à noite, terá investimentos de US$ 120 bilhões ou mais?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.68,
-    0.32
-   ],
-   "close": "2026-11-23T18:00:00-03:00",
-   "crit": "Sim, se o Plano de Negócios 2027-2031 divulgado pela Petrobras em comunicado oficial, até 24/11/2026, previr investimentos totais de US$ 120 bilhões ou mais no período. Não, se o valor total divulgado for menor que US$ 120 bilhões ou se o plano não for divulgado até 24/11/2026.",
-   "src": "Petrobras (comunicado ao mercado e site de Relações com Investidores)",
-   "desc": "O plano atual (2026-2030) prevê US$ 109 bilhões. Segundo a Reuters, o conselho analisa o novo plano nesta segunda e a divulgação está prevista para a noite, com foco em exploração, Margem Equatorial e refino de diesel.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/petr4-plano-de-investimentos-da-petrobras-2027-2031-deve-superar-us-120-bi-dizem-fontes/"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/camara-ajuste-fiscal-petrobras-plano-negocios-agenda-23112026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261123-fin-3",
-   "cat": "Finanças",
-   "q": "Depois de o dólar comercial tocar R$ 6,00 nesta segunda e recuar para perto de R$ 5,95, a PTAX de venda de 27/11 ficará acima de R$ 6,00?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.3,
-    0.7
-   ],
-   "close": "2026-11-24T10:00:00-03:00",
-   "crit": "Sim, se a PTAX de venda de 27/11/2026 divulgada pelo Banco Central (média do fechamento) for maior que R$ 6,0000. Não, se for igual ou menor que R$ 6,0000.",
-   "src": "Banco Central do Brasil (PTAX)",
-   "desc": "O dólar chegou a R$ 6,00 no pregão, mas reduziu os ganhos com o fiscal e a votação do ajuste na Câmara no radar. A terceira parcial da PTAX saiu a R$ 5,9487 (venda).",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23112026/"
     }
    ]
   },
@@ -5491,102 +3108,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/acao-da-nvidia-salta-cerca-de-30-com-reintegracao-de-jensen-huang-como-ceo/"
-    }
-   ]
-  },
-  {
-   "id": "d20261124-eco-1",
-   "cat": "Economia",
-   "q": "Depois de desacelerar a 1,47% em outubro, o IGP-M, a chamada inflação do aluguel, vai subir menos de 1,47% em novembro?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-26T18:00:00-03:00",
-   "crit": "Sim, se a FGV divulgar IGP-M de novembro de 2026 menor que 1,47%. Não, se for igual ou maior. Divulgação prevista para 27/11/2026.",
-   "src": "FGV IBRE (divulgação do IGP-M de novembro de 2026)",
-   "desc": "O IGP-M subiu 1,47% em outubro (1,57% em setembro) e acumula 5,24% em 12 meses; o dólar mais alto em novembro pressiona os preços no atacado.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/igp-m-desacelera-alta-em-outubro-para-147-com-menor-pressao-de-precos-do-agro/"
-    }
-   ]
-  },
-  {
-   "id": "d20261124-eco-2",
-   "cat": "Economia",
-   "q": "Com o mercado subindo a inflação de 2026 para 5,15%, o Focus de 30/11 vai elevar de novo essa mediana?",
-   "outs": [
-    "Sim, acima de 5,15%",
-    "Não, 5,15% ou menos"
-   ],
-   "p": [
-    0.55,
-    0.45
-   ],
-   "close": "2026-11-30T07:00:00-03:00",
-   "crit": "Sim, se a mediana do IPCA de 2026 no Boletim Focus de 30/11/2026 for maior que 5,15%. Não, se for igual ou menor. Fonte: tabela de expectativas de mercado do Banco Central.",
-   "src": "Banco Central do Brasil (Boletim Focus de 30/11/2026)",
-   "desc": "A mediana do IPCA 2026 subiu de 5,11% para 5,15% entre 16 e 23/11, e a Fazenda também elevou sua projeção para 5,3%.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/focus-mercado-volta-a-subir-projecoes-para-a-inflacao-em-2026-e-2027"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/governo-eleva-projecao-de-inflacao-para-o-fim-de-2026-de-49-para-53"
-    }
-   ]
-  },
-  {
-   "id": "d20261124-fin-1",
-   "cat": "Finanças",
-   "q": "Depois de tocar R$ 6,00 pela primeira vez desde abril de 2025, o dólar vai fechar acima de R$ 6,00 em 27/11?",
-   "outs": [
-    "Sim, acima de R$ 6,00",
-    "Não, R$ 6,00 ou menos"
-   ],
-   "p": [
-    0.25,
-    0.75
-   ],
-   "close": "2026-11-27T10:00:00-03:00",
-   "crit": "Sim, se a cotação de fechamento do dólar comercial (venda) em 27/11/2026 for maior que R$ 6,00, conforme a cotação de fechamento do Banco Central/B3. Não, se for igual ou menor.",
-   "src": "Banco Central do Brasil (cotação de fechamento do dólar em 27/11/2026)",
-   "desc": "Em 23/11 o dólar bateu R$ 6,006 na máxima do dia, mas fechou a R$ 5,926 em meio ao debate fiscal.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23112026"
-    }
-   ]
-  },
-  {
-   "id": "d20261124-fin-2",
-   "cat": "Finanças",
-   "q": "Com o Ibovespa acumulando queda de 1,86% em novembro até 23/11, o índice vai fechar o mês em baixa?",
-   "outs": [
-    "Sim, em baixa",
-    "Não, em alta ou estável"
-   ],
-   "p": [
-    0.6,
-    0.4
-   ],
-   "close": "2026-11-30T10:00:00-03:00",
-   "crit": "Sim, se a variação do Ibovespa em novembro de 2026 (fechamento de 30/11 contra o fechamento de 30/10) for negativa, conforme a B3. Não, se for zero ou positiva.",
-   "src": "B3 (série histórica do Ibovespa)",
-   "desc": "O Ibovespa fechou a 164.796 pontos em 23/11, terceira queda seguida, e está +2,28% no ano.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23112026"
     }
    ]
   },
@@ -5683,56 +3204,6 @@
    ]
   },
   {
-   "id": "d20261124-esp-1",
-   "cat": "Esporte",
-   "q": "Quem leva Vila Nova x Atlético-GO, nos playoffs da Série B, em 27/11?",
-   "outs": [
-    "Vitória do Vila Nova",
-    "Empate",
-    "Vitória do Atlético-GO"
-   ],
-   "p": [
-    0.42,
-    0.3,
-    0.28
-   ],
-   "close": "2026-11-27T17:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado de Vila Nova x Atlético-GO, em 27/11/2026, no tempo regulamentar (90 minutos mais acréscimos), conforme súmula e tabela oficiais da CBF. Se o jogo for adiado, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela oficial da Série B)",
-   "desc": "O jogo está marcado para sexta (27/11), às 20h, na agenda da semana do futebol.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/brasileirao-de-segunda-a-sexta-e-champions-confira-a-agenda-da-semana"
-    }
-   ]
-  },
-  {
-   "id": "d20261124-esp-2",
-   "cat": "Esporte",
-   "q": "Quem leva Atlético-MG x Corinthians, em 25/11, com o Corinthians na zona de rebaixamento do Brasileirão?",
-   "outs": [
-    "Vitória do Atlético-MG",
-    "Empate",
-    "Vitória do Corinthians"
-   ],
-   "p": [
-    0.45,
-    0.3,
-    0.25
-   ],
-   "close": "2026-11-25T15:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado de Atlético-MG x Corinthians, em 25/11/2026, no tempo regulamentar (90 minutos mais acréscimos), conforme súmula e tabela oficiais da CBF. Se o jogo for adiado, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela oficial do Brasileirão)",
-   "desc": "Jogo atrasado da rodada, quarta (25/11), às 20h; o Corinthians tem 40 pontos e briga para sair do Z4.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/apos-titulo-do-flamengo-veja-o-que-esta-em-jogo-no-campeonato-brasileiro"
-    }
-   ]
-  },
-  {
    "id": "d20261124-pol-1",
    "cat": "Política",
    "q": "Com Eduardo Braga escolhido relator, o Congresso vai aprovar o Orçamento de 2027 até 22/12?",
@@ -5756,52 +3227,6 @@
    ]
   },
   {
-   "id": "d20261124-pol-2",
-   "cat": "Política",
-   "q": "Ao sancionar o ajuste fiscal aprovado pela Câmara sem alterações, Lula vai vetar algum trecho do texto?",
-   "outs": [
-    "Sim, com ao menos um veto",
-    "Não, sanção sem vetos"
-   ],
-   "p": [
-    0.3,
-    0.7
-   ],
-   "close": "2026-11-25T18:00:00-03:00",
-   "crit": "Sim, se a lei do PLP 299/2026 for publicada no Diário Oficial da União até 15/12/2026 com ao menos um veto, total ou parcial, a dispositivo. Não, se for sancionada sem vetos ou se não houver sanção expressa até essa data.",
-   "src": "Diário Oficial da União (lei de sanção do PLP 299/2026)",
-   "desc": "A Câmara aprovou o PLP 299/2026 em 23/11, sem mudanças em relação ao texto do Senado, e ele segue para sanção presidencial.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/camara-ajuste-fiscal-lula"
-    }
-   ]
-  },
-  {
-   "id": "d20261124-tec-3",
-   "cat": "Tecnologia",
-   "q": "Depois de saltar 6,5% em 23/11 com a volta de Jensen Huang à Nvidia, o Nasdaq Composite fechará 27/11 acima do fechamento de 23/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-25T12:00:00-03:00",
-   "crit": "Sim, se o fechamento do Nasdaq Composite em 27/11/2026 for maior que o de 23/11/2026. Não, se for igual ou menor.",
-   "src": "Nasdaq (cotação de fechamento do Nasdaq Composite)",
-   "desc": "O Nasdaq disparou em 23/11 depois da pior semana em mais de seis anos; em 27/11 o pregão encerra às 15h (Brasília).",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/nasdaq-disparada-volta-de-huang-a-nvidia-dow-e-sp-tambem-saltam/"
-    }
-   ]
-  },
-  {
    "id": "d20261124-pol-3",
    "cat": "Política",
    "q": "Com Lula autorizando a Fazenda a preparar uma PEC para limitar despesas obrigatórias, mas com o governo descartando outra PEC em 2026, o texto será protocolado no Congresso até 31/12?",
@@ -5821,33 +3246,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/politica/lula-autoriza-nova-pec-para-conter-gastos-com-saude-educacao-e-emendas/"
-    }
-   ]
-  },
-  {
-   "id": "d20261124-esp-3",
-   "cat": "Esporte",
-   "q": "Com 38 pontos, em 18º lugar, depois de levar 5 x 2 do Vitória, o Internacional terá o rebaixamento para a Série B confirmado matematicamente ao fim da 37ª rodada do Brasileirão?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.35,
-    0.65
-   ],
-   "close": "2026-11-26T12:00:00-03:00",
-   "crit": "Sim, se, ao término da 37ª rodada do Brasileirão (jogos de 26 a 29/11/2026), a tabela oficial da CBF mostrar o Internacional matematicamente rebaixado para a Série B. Não, se o clube ainda tiver chance matemática de escapar após essa rodada.",
-   "src": "CBF (tabela e regulamento do Campeonato Brasileiro Série A)",
-   "desc": "O Inter precisa vencer o Bragantino em 29/11 e depende dos resultados de Grêmio e Mirassol para seguir vivo na briga contra a queda.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/internacional-pode-cair-para-a-serie-b-na-proxima-rodada-confira-cenarios"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/presidente-do-inter-dispara-apos-goleada-para-o-vitoria-inadmissivel"
     }
    ]
   },
@@ -5927,60 +3325,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/brasil/copom-mantem-taxa-selic-e-juros-ficam-em-1375-ao-ano"
-    }
-   ]
-  },
-  {
-   "id": "d20261125-fin-1",
-   "cat": "Finanças",
-   "q": "Depois de fechar a 164.796 pontos em 23/11, o Ibovespa terminará novembro (fechamento de 30/11) acima de 165 mil pontos?",
-   "outs": [
-    "Sim, acima de 165 mil",
-    "Não, 165 mil ou menos"
-   ],
-   "p": [
-    0.45,
-    0.55
-   ],
-   "close": "2026-11-30T09:30:00-03:00",
-   "crit": "Sim, se o fechamento oficial do Ibovespa em 30/11/2026, divulgado pela B3, for superior a 165.000 pontos. Não, se for igual ou inferior. Se não houver pregão em 30/11, vale o último fechamento de novembro.",
-   "src": "B3 (cotações históricas do Ibovespa)",
-   "desc": "O índice acumula quedas na semana, com o ajuste fiscal aprovado na Câmara e o plano de investimentos da Petrobras no radar. O fechamento de novembro define o resultado mensal da bolsa.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23112026/"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-24112026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261125-fin-2",
-   "cat": "Finanças",
-   "q": "Depois de tocar R$ 6,00 em 23/11 e voltar para perto de R$ 5,92, o dólar (PTAX de venda de 30/11) ficará abaixo de R$ 5,90?",
-   "outs": [
-    "Sim, abaixo de R$ 5,90",
-    "Não, R$ 5,90 ou mais"
-   ],
-   "p": [
-    0.45,
-    0.55
-   ],
-   "close": "2026-11-30T09:30:00-03:00",
-   "crit": "Sim, se a taxa PTAX de venda do dólar de 30/11/2026, divulgada pelo Banco Central, for inferior a R$ 5,90. Não, se for igual ou superior. Vale a PTAX de fechamento do dia.",
-   "src": "Banco Central do Brasil (cotações PTAX)",
-   "desc": "O dólar chegou a R$ 6 na segunda-feira (23/11) e recuou. O mercado acompanha a votação do ajuste fiscal e as decisões do Copom e do Fed.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23112026/"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ajuste-fiscal-petrobras-confianca-consumidor-24112026/"
     }
    ]
   },
@@ -6077,31 +3421,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23112026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261125-esp-1",
-   "cat": "Esporte",
-   "q": "Quem leva Atlético-MG x Corinthians, pela rodada do Brasileirão em 25/11, com o Corinthians ameaçado pelo rebaixamento?",
-   "outs": [
-    "Vitória do Atlético-MG",
-    "Empate",
-    "Vitória do Corinthians"
-   ],
-   "p": [
-    0.38,
-    0.3,
-    0.32
-   ],
-   "close": "2026-11-25T14:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado do tempo regulamentar do jogo Atlético-MG x Corinthians de 25/11/2026, conforme a súmula e a tabela da CBF. Se o jogo for adiado para depois de 30/11, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "O Corinthians briga para escapar da zona de rebaixamento e o Atlético-MG tenta reagir. A bola rola às 20h.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/atletico-mg-busca-reacao-contra-o-corinthians-ameacado-pelo-rebaixamento"
     }
    ]
   },
@@ -6237,35 +3556,6 @@
    ]
   },
   {
-   "id": "d20261125-esp-3",
-   "cat": "Esporte",
-   "q": "Quem leva Corinthians x Grêmio, em 29/11, na Neo Química Arena, no confronto direto da 37ª rodada na briga contra o rebaixamento?",
-   "outs": [
-    "Vitória do Corinthians",
-    "Empate",
-    "Vitória do Grêmio"
-   ],
-   "p": [
-    0.45,
-    0.3,
-    0.25
-   ],
-   "close": "2026-11-29T17:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado de Corinthians x Grêmio pela 37ª rodada do Brasileirão, no tempo regulamentar (90 minutos mais acréscimos), conforme a súmula oficial da CBF. Se o jogo for adiado para depois de 30/11, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "Jogo marcado para domingo, 29/11, às 18h30. O Grêmio chegou a 41 pontos e saiu da zona de rebaixamento ao vencer o Santos na 36ª rodada.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/gremio-vence-santos-por-2-x-0-e-sai-da-zona-de-rebaixamento-do-brasileirao"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/internacional-pode-cair-para-a-serie-b-na-proxima-rodada-confira-cenarios"
-    }
-   ]
-  },
-  {
    "id": "d20261125-neg-4",
    "cat": "Negócios",
    "q": "A Black Friday vai faturar R$ 13,3 bilhões ou mais no comércio eletrônico entre 26 e 29/11, como projeta a Confi Neotrust?",
@@ -6289,29 +3579,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/economia/vendas-black-friday-2026-juros-inflacao-cnc/"
-    }
-   ]
-  },
-  {
-   "id": "d20261125-esp-4",
-   "cat": "Esporte",
-   "q": "Depois de perder a ida por 1 a 0, o Fortaleza vai superar o Criciúma no Castelão em 28/11 e subir para a Série A?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.52,
-    0.48
-   ],
-   "close": "2026-11-28T17:00:00-03:00",
-   "crit": "Sim, se a CBF confirmar o Fortaleza como vencedor do playoff de acesso contra o Criciúma (jogo de volta previsto para 28/11). Não, se a vaga ficar com o Criciúma. Se o jogo não ocorrer até 5/12, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela da Série B)",
-   "desc": "Jogo marcado para sábado, 28/11, às 20h. Pelo formato do playoff, não há pênaltis: se o placar somado terminar empatado, sobe o Fortaleza, que teve a melhor campanha na primeira fase.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/serie-b-criciuma-vence-fortaleza-e-abre-vantagem-em-playoff-de-acesso"
     }
    ]
   },
@@ -6581,60 +3848,6 @@
    ]
   },
   {
-   "id": "d20261126-esp-1",
-   "cat": "Esporte",
-   "q": "Quem leva Mirassol x Athletico-PR, em 29/11, com o Mirassol com 41 pontos na briga contra o rebaixamento?",
-   "outs": [
-    "Mirassol",
-    "Empate",
-    "Athletico-PR"
-   ],
-   "p": [
-    0.4,
-    0.28,
-    0.32
-   ],
-   "close": "2026-11-29T15:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado do tempo normal, com acréscimos, de Mirassol x Athletico-PR pela 37ª rodada do Brasileirão 2026, conforme a CBF. Se a partida não for disputada até 6/12/2026, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "O Mirassol joga em casa a duas rodadas do fim. O Athletico-PR chega com 57 pontos, na parte de cima da tabela.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/campeonato-brasileiro-tera-pelo-menos-um-campeao-nacional-rebaixado"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/brasileirao-37a-rodada-pode-definir-rebaixamento-e-vagas-na-libertadores"
-    }
-   ]
-  },
-  {
-   "id": "d20261126-esp-2",
-   "cat": "Esporte",
-   "q": "Quem leva Botafogo x Bahia, em 28/11, no Nilton Santos, pela 37ª rodada do Brasileirão?",
-   "outs": [
-    "Botafogo",
-    "Empate",
-    "Bahia"
-   ],
-   "p": [
-    0.36,
-    0.28,
-    0.36
-   ],
-   "close": "2026-11-28T18:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado do tempo normal, com acréscimos, de Botafogo x Bahia pela 37ª rodada do Brasileirão 2026, conforme a CBF. Se a partida não for disputada até 6/12/2026, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "O Bahia soma 54 pontos e disputa posições na parte de cima da tabela; o Botafogo tem 43.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/brasileirao-37a-rodada-pode-definir-rebaixamento-e-vagas-na-libertadores"
-    }
-   ]
-  },
-  {
    "id": "d20261126-pol-1",
    "cat": "Política",
    "q": "A comissão mista do Congresso vai aprovar até 11/12 o relatório da medida provisória do Desenrola 3.0?",
@@ -6750,52 +3963,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/ministerio-agenda-leilao-de-baterias-e-weg-tem-oportunidade-bilionaria-pela-frente/"
-    }
-   ]
-  },
-  {
-   "id": "d20261126-eco-3",
-   "cat": "Economia",
-   "q": "Depois de outubro e novembro sem cobrança extra, a conta de luz continuará com bandeira verde em dezembro?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.88,
-    0.12
-   ],
-   "close": "2026-11-27T08:00:00-03:00",
-   "crit": "Sim, se a Aneel anunciar bandeira tarifária verde para dezembro de 2026. Não, se anunciar bandeira amarela ou vermelha (patamar 1 ou 2). Vale o comunicado oficial da agência.",
-   "src": "Aneel (anúncio oficial da bandeira tarifária)",
-   "desc": "O anúncio está marcado para 27/11. Ao manter a bandeira verde em novembro, a agência citou mais chuvas nas regiões das principais hidrelétricas.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/conta-de-luz-tera-bandeira-tarifaria-verde-em-outubro"
-    }
-   ]
-  },
-  {
-   "id": "d20261126-esp-4",
-   "cat": "Esporte",
-   "q": "Com 37 pontos de folga sobre Hamilton, Verstappen sairá do GP do Catar com mais de 25 de vantagem na luta pelo vice da F1?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.72,
-    0.28
-   ],
-   "close": "2026-11-28T08:00:00-03:00",
-   "crit": "Sim, se na classificação oficial de pilotos após o GP do Catar (corrida de 29/11) Verstappen for o 2º, mais de 25 pontos à frente do 3º. Não, se a diferença for de até 25, se ele não for o 2º ou se a corrida não ocorrer até 6/12.",
-   "src": "Fórmula 1 / FIA (classificação oficial de pilotos)",
-   "desc": "Antonelli já é o campeão. Depois de vencer em Las Vegas, Verstappen tem 304 pontos, contra 267 de Hamilton, e restam o Catar e Abu Dhabi.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/f1-max-verstappen-vence-gp-de-las-vegas-e-se-mantem-na-segunda-posicao"
     }
    ]
   },
@@ -6923,29 +4090,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/brasil/trabuco-aceita-convite-de-lula-para-comandar-o-ministerio-da-fazenda"
-    }
-   ]
-  },
-  {
-   "id": "d20261126-esp-5",
-   "cat": "Esporte",
-   "q": "Quem leva Brasil x Estados Unidos, em 27/11, no Ibirapuera, pelas Eliminatórias da Copa do Mundo de basquete de 2027?",
-   "outs": [
-    "Brasil",
-    "Estados Unidos"
-   ],
-   "p": [
-    0.45,
-    0.55
-   ],
-   "close": "2026-11-27T17:00:00-03:00",
-   "crit": "Vence a seleção masculina que ganhar o jogo de 27/11/2026, incluindo eventuais prorrogações, conforme o resultado oficial da FIBA. Se a partida não for disputada até 6/12/2026, a pergunta será retirada.",
-   "src": "FIBA (resultados das Eliminatórias da Copa do Mundo 2027)",
-   "desc": "A seleção brasileira volta ao ginásio paulistano em uma janela que pode encaminhar a vaga no Mundial. O time ocupa o 3º lugar do grupo e ainda enfrenta o México no dia 30.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/basquete-brasil-anuncia-convocados-para-jogos-decisivos-das-eliminatorias"
     }
    ]
   },
@@ -7157,79 +4301,6 @@
    ]
   },
   {
-   "id": "d20261127-esp-1",
-   "cat": "Esporte",
-   "q": "Quem leva Internacional x Red Bull Bragantino, em 29/11, com o Inter em 18º lugar e ameaçado de cair para a Série B?",
-   "outs": [
-    "Vitória do Internacional",
-    "Empate",
-    "Vitória do Bragantino"
-   ],
-   "p": [
-    0.45,
-    0.28,
-    0.27
-   ],
-   "close": "2026-11-29T16:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado após 90 minutos mais acréscimos, conforme a súmula oficial da CBF. Se o jogo for adiado, a pergunta será retirada.",
-   "src": "CBF (súmula oficial)",
-   "desc": "O Inter começou a 37ª rodada com 38 pontos e precisa vencer no Beira-Rio para seguir com boas chances.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/internacional-pode-cair-para-a-serie-b-na-proxima-rodada-confira-cenarios"
-    }
-   ]
-  },
-  {
-   "id": "d20261127-esp-2",
-   "cat": "Esporte",
-   "q": "Quem leva Vitória x Santos, em 29/11, no Barradão, pela penúltima rodada do Brasileirão?",
-   "outs": [
-    "Vitória do Vitória",
-    "Empate",
-    "Vitória do Santos"
-   ],
-   "p": [
-    0.42,
-    0.28,
-    0.3
-   ],
-   "close": "2026-11-29T13:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado após 90 minutos mais acréscimos, conforme a súmula oficial da CBF. Se o jogo for adiado, a pergunta será retirada.",
-   "src": "CBF (súmula oficial)",
-   "desc": "O Vitória chega depois de fazer 5 a 2 no Internacional.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/brasileirao-37a-rodada-pode-definir-rebaixamento-e-vagas-na-libertadores"
-    }
-   ]
-  },
-  {
-   "id": "d20261127-esp-3",
-   "cat": "Esporte",
-   "q": "A final da Libertadores entre Palmeiras e Estudiantes, neste sábado (28/11), vai terminar empatada no tempo normal?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.28,
-    0.72
-   ],
-   "close": "2026-11-28T15:00:00-03:00",
-   "crit": "Sim, se o placar estiver empatado ao fim dos 90 minutos mais acréscimos da final de 28/11/2026, conforme o registro oficial da Conmebol. Não, se um dos times vencer no tempo normal. Se o jogo for adiado, a pergunta será retirada.",
-   "src": "Conmebol (registro oficial da partida)",
-   "desc": "A decisão está marcada para as 17h de Brasília, no estádio Centenario, em Montevidéu.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/palmeiras-em-montevideu-abel-ferreira-demonstra-confianca-antes-de-final"
-    }
-   ]
-  },
-  {
    "id": "d20261127-pol-1",
    "cat": "Política",
    "q": "Com o ministro da Fazenda citando a aposentadoria de militares, o governo vai enviar até 31/12 uma proposta para mudá-la?",
@@ -7399,29 +4470,6 @@
    ]
   },
   {
-   "id": "d20261127-esp-4",
-   "cat": "Esporte",
-   "q": "Na briga por vaga na Copa do Mundo de basquete de 2027, o Brasil vai vencer o México em 30/11, no Ibirapuera?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.68,
-    0.32
-   ],
-   "close": "2026-11-30T18:00:00-03:00",
-   "crit": "Sim, se o Brasil vencer o México no jogo marcado para 30/11/2026 pelas Eliminatórias, com eventual prorrogação, conforme o resultado oficial da FIBA. Não, se o México vencer ou o jogo não ocorrer nessa data.",
-   "src": "FIBA e CBB",
-   "desc": "É o segundo jogo da seleção em São Paulo na janela de novembro, depois do duelo com os Estados Unidos em 27/11.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/basquete-brasil-anuncia-convocados-para-jogos-decisivos-das-eliminatorias"
-    }
-   ]
-  },
-  {
    "id": "d20261127-fin-3",
    "cat": "Finanças",
    "q": "Com o calote das famílias no crédito livre em 8,2%, recorde do Banco Central, a taxa vai subir de novo em novembro?",
@@ -7487,56 +4535,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/esportes/dorival-junior-comunica-saida-do-sao-paulo-ao-fim-do-brasileirao"
-    }
-   ]
-  },
-  {
-   "id": "d20261127-eco-5",
-   "cat": "Economia",
-   "q": "Com o Iraque pedindo uma cota maior, a Opep+ vai aprovar já neste domingo (29/11) as novas cotas de produção de petróleo para 2027?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.12,
-    0.88
-   ],
-   "close": "2026-11-28T18:00:00-03:00",
-   "crit": "Sim, se o comunicado oficial da reunião ministerial da Opep+ de 29/11/2026 anunciar a aprovação de novas cotas ou níveis de referência de produção por país para 2027. Não, se apenas mantiver ou prorrogar os níveis atuais, adiar a definição ou não anunciar essa aprovação até 30/11.",
-   "src": "OPEP (comunicado oficial da reunião da Opep+)",
-   "desc": "O grupo ainda avalia a capacidade de produção de cada país, base das futuras cotas. O mercado discute se a definição sai agora ou fica para 2027.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/opep-mantem-metas-de-producao-de-petroleo-para-dezembro-antes-de-decisao-sobre-2027/"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mundo/eua-pressionaram-venezuela-e-iraque-a-considerarem-saida-da-opep-dizem-fontes/"
-    }
-   ]
-  },
-  {
-   "id": "d20261127-esp-6",
-   "cat": "Esporte",
-   "q": "Mais rápido nos dois treinos livres desta sexta, Antonelli vai vencer o GP do Catar de Fórmula 1 neste domingo (29/11)?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.4,
-    0.6
-   ],
-   "close": "2026-11-28T18:00:00-03:00",
-   "crit": "Sim, se Kimi Antonelli for declarado vencedor da corrida principal do GP do Catar de 2026 no resultado oficial da FIA/Fórmula 1. Não, se outro piloto vencer ou se não houver vencedor oficial dessa corrida até 30/11.",
-   "src": "FIA e Fórmula 1 (resultado oficial)",
-   "desc": "O italiano da Mercedes liderou as duas primeiras sessões em Lusail. Na segunda, George Russell ficou logo atrás.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/f1-antonelli-e-o-mais-rapido-no-2o-treino-bortoleto-e-11o-e-camara-17o"
     }
    ]
   },
@@ -7683,29 +4681,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/colunas/dinheiro-e-negocios/bb-confirma-conversas-com-governo-sobre-regras-do-credito-rural"
-    }
-   ]
-  },
-  {
-   "id": "d20261128-tec-1",
-   "cat": "Tecnologia",
-   "q": "O foguete sul-coreano Sebit#2 vai mesmo decolar de Alcântara, no Maranhão, neste domingo (29/11)?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.65,
-    0.35
-   ],
-   "close": "2026-11-29T10:00:00-03:00",
-   "crit": "Sim, se o foguete Sebit#2, da Innospace, decolar do Centro de Lançamento de Alcântara em 29/11/2026, segundo a FAB, qualquer que seja o desfecho do voo. Não, se o lançamento não ocorrer nesse dia.",
-   "src": "Força Aérea Brasileira (fab.mil.br)",
-   "desc": "A decolagem está prevista para 14h30, e a FAB avisa que o horário depende de condições técnicas e do tempo. Em agosto, um voo da empresa foi encerrado logo após a decolagem.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/foguete-sul-coreano-sera-lancado-a-partir-de-alcantara-ma-neste-domingo"
     }
    ]
   },
@@ -8090,31 +5065,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/mundo/presidente-de-israel-escolhe-rival-de-netanyahu-para-formar-novo-governo"
-    }
-   ]
-  },
-  {
-   "id": "d20261128-esp-5",
-   "cat": "Esporte",
-   "q": "Quem leva Atlético-MG x Vasco, neste domingo (29/11), na Arena MRV, com o Galo na briga por vaga na Libertadores?",
-   "outs": [
-    "Vitória do Atlético-MG",
-    "Empate",
-    "Vitória do Vasco"
-   ],
-   "p": [
-    0.4,
-    0.3,
-    0.3
-   ],
-   "close": "2026-11-29T15:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado após 90 minutos mais acréscimos, conforme a súmula oficial da CBF. Se o jogo não for disputado em 29/11/2026, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela oficial da Série A)",
-   "desc": "Partida da 37ª rodada do Brasileirão, marcada para as 19h30 (Brasília). O resultado do Galo também mexe com quem disputa vaga na Libertadores.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/brasileirao-37a-rodada-pode-definir-rebaixamento-e-vagas-na-libertadores"
     }
    ]
   },
@@ -10389,6 +7339,338 @@
      "url": "https://www.metropoles.com/esportes/corinthians-corre-risco-de-perder-pontos-apos-seis-novos-transfer-bans"
     }
    ]
+  },
+  {
+   "id": "d20261203-eco-1",
+   "cat": "Economia",
+   "q": "Depois de os serviços puxarem o PIB para baixo, o volume de serviços de outubro vai mostrar alta sobre setembro?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-07T18:00:00-03:00",
+   "crit": "Sim, se a Pesquisa Mensal de Serviços do IBGE de outubro de 2026 mostrar variação maior que zero no volume sobre setembro, com ajuste sazonal, na primeira divulgação. Não, se for zero ou negativa. Sem divulgação até 18/12, a pergunta será retirada.",
+   "src": "IBGE (Pesquisa Mensal de Serviços)",
+   "desc": "O PIB caiu 0,4% no 3º trimestre, com o setor de serviços como principal surpresa negativa.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/pib-terceiro-trimestre-2026-ibge-021226/"
+    }
+   ]
+  },
+  {
+   "id": "d20261203-eco-2",
+   "cat": "Economia",
+   "q": "Com o PT falando em um ajuste de até R$ 1 trilhão, a PEC fiscal do governo vai propor limite ou corte nas emendas parlamentares?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2026-12-08T18:00:00-03:00",
+   "crit": "Sim, se uma PEC de ajuste fiscal enviada pelo Executivo ao Congresso até 22/12/2026 tiver dispositivo que limite, reduza ou bloqueie emendas parlamentares. Não, se o texto enviado não tiver isso ou se não houver envio até essa data.",
+   "src": "Câmara dos Deputados, Senado Federal e Diário Oficial da União",
+   "desc": "A bancada do PT na Câmara defende medidas sobre emendas, supersalários e aposentadoria militar.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/pt-prepara-pacote-de-de-ajuste-de-r-1-trilhao-com-cortes-em-privilegios-e-emendas/"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/durigan-governo-acredita-em-aprovacao-de-pacote-fiscal-ainda-neste-ano"
+    }
+   ]
+  },
+  {
+   "id": "d20261203-fin-1",
+   "cat": "Finanças",
+   "q": "O Banco do Japão vai elevar os juros para 1,50% na reunião de 17 e 18 de dezembro?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.82,
+    0.18
+   ],
+   "close": "2026-12-16T18:00:00-03:00",
+   "crit": "Sim, se o Banco do Japão anunciar, ao fim da reunião de dezembro de 2026, elevação da taxa básica para 1,50% ou mais. Não, se mantiver, cortar ou fixar nível abaixo de 1,50%.",
+   "src": "Banco do Japão (boj.or.jp)",
+   "desc": "O presidente do BoJ sinalizou que a taxa, hoje em 1,25%, pode subir neste mês.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/ueda-presidente-do-boj-sinaliza-possivel-alta-de-juros-no-japao-em-dezembro/"
+    }
+   ]
+  },
+  {
+   "id": "d20261203-fin-2",
+   "cat": "Finanças",
+   "q": "Em um mês de dólar pressionado, o fluxo cambial de novembro vai fechar negativo, com mais dólares saindo do que entrando no país?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-08T18:00:00-03:00",
+   "crit": "Sim, se o Banco Central divulgar fluxo cambial total (comercial mais financeiro) negativo para o mês fechado de novembro de 2026. Não, se for zero ou positivo. Sem divulgação até 18/12, a pergunta será retirada.",
+   "src": "Banco Central do Brasil (fluxo cambial)",
+   "desc": "O dado do mês fechado sai na divulgação semanal do Banco Central.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-desempenho-02122026-pregao-pib-e-durigan-e-trabuco-no-radar/"
+    }
+   ]
+  },
+  {
+   "id": "d20261203-fin-3",
+   "cat": "Finanças",
+   "q": "Depois de uma saída de recursos em novembro, os estrangeiros vão fechar dezembro com saldo positivo na Bolsa brasileira?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se os dados de participação dos investidores da B3 mostrarem saldo de investidores estrangeiros maior que zero no mercado secundário de ações em dezembro de 2026 (mês completo). Não, se for zero ou negativo.",
+   "src": "B3 (participação dos investidores)",
+   "desc": "O fluxo estrangeiro virou assunto após as quedas recentes do Ibovespa.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-desempenho-02122026-pregao-pib-e-durigan-e-trabuco-no-radar/"
+    }
+   ]
+  },
+  {
+   "id": "d20261203-tec-1",
+   "cat": "Tecnologia",
+   "q": "Os governos da União Europeia vão fechar até 31/12 um acordo que inclua a cobrança de 3% sobre receitas digitais das big techs?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.12,
+    0.88
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 o Conselho Europeu ou o Conselho da UE anunciar acordo sobre o orçamento 2028-2034 que inclua uma contribuição sobre receitas de serviços digitais. Não, se não houver acordo ou se a cobrança ficar de fora.",
+   "src": "Conselho Europeu e Conselho da União Europeia (consilium.europa.eu)",
+   "desc": "A minuta prevê 3% sobre publicidade online, intermediação e dados de grandes empresas.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mundo/uniao-europeia-quer-taxar-big-techs-para-financiar-orcamento/"
+    }
+   ]
+  },
+  {
+   "id": "d20261203-tec-2",
+   "cat": "Tecnologia",
+   "q": "O Dots, assistente pessoal do ChatGPT que age pelo usuário, vai chegar à União Europeia até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2027-01-15T18:00:00-03:00",
+   "crit": "Sim, se até 31/1/2027 a OpenAI informar em canal oficial que o Dots está disponível a usuários em países da União Europeia, em qualquer plano. Não, se não houver essa disponibilidade até a data (apenas previsão não conta).",
+   "src": "OpenAI (openai.com e central de ajuda)",
+   "desc": "O recurso está sendo ampliado ao plano Plus, com expansão prevista para a Europa sem data divulgada.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/consumo/assistente-pessoal-dots-chatgpt/"
+    }
+   ]
+  },
+  {
+   "id": "d20261203-neg-1",
+   "cat": "Negócios",
+   "q": "Com o contrato da Enel Rio perto do fim, o governo vai aprovar até 31/12 a renovação da concessão da distribuidora?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2026-12-07T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 o Ministério de Minas e Energia publicar no Diário Oficial da União ato que prorrogue a concessão da Enel Distribuição Rio (mesmo com condições). Não, se negar, adiar por solução apenas provisória ou não publicar.",
+   "src": "Ministério de Minas e Energia e Diário Oficial da União",
+   "desc": "O contrato vence em dezembro e o governo marcou reunião para tratar do caso.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/governo-assina-concessoes-de-14-empresas-de-energia-enel-fica-de-fora"
+    }
+   ]
+  },
+  {
+   "id": "d20261203-neg-2",
+   "cat": "Negócios",
+   "q": "A Lufthansa e o governo de Portugal vão assinar o contrato de venda de ações da TAP até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se até 31/3/2027 o governo de Portugal ou o grupo Lufthansa anunciar oficialmente a assinatura dos contratos de venda de participação na TAP à Lufthansa. Não, se não houver assinatura anunciada até essa data.",
+   "src": "Governo de Portugal e Lufthansa Group (comunicados)",
+   "desc": "O negócio pode abrir caminho para a companhia alemã chegar ao controle da aérea portuguesa.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/business/lufthansa-podera-comprar-controle-total-da-tap-e-dar-fatia-ao-governo-portugues/"
+    }
+   ]
+  },
+  {
+   "id": "d20261203-esp-1",
+   "cat": "Esporte",
+   "q": "Depois de salvar o Grêmio, Renato Gaúcho terá o futuro definido: fica no clube ou será anunciado pelo Vasco até 31/1/2027?",
+   "outs": [
+    "Fica no Grêmio",
+    "Vai para o Vasco",
+    "Outro ou sem anúncio"
+   ],
+   "p": [
+    0.45,
+    0.35,
+    0.2
+   ],
+   "close": "2026-12-12T18:00:00-03:00",
+   "crit": "Vale o primeiro anúncio oficial até 31/1/2027 sobre o técnico para a temporada 2027: Grêmio confirmando a permanência de Renato; Vasco anunciando sua contratação; ou a terceira opção, se nenhum dos dois ocorrer (inclui outro destino ou falta de anúncio).",
+   "src": "Comunicados oficiais de Grêmio e Vasco",
+   "desc": "O treinador não confirmou a permanência após o jogo que garantiu o Grêmio na Série A.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/renato-gaucho-celebra-permanencia-na-serie-a-e-fala-sobre-o-internacional"
+    }
+   ]
+  },
+  {
+   "id": "d20261203-esp-2",
+   "cat": "Esporte",
+   "q": "Rebaixado com o Botafogo, Tite será confirmado pelo clube como técnico para a Série B de 2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2026-12-12T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 o Botafogo confirmar oficialmente que Tite seguirá como técnico em 2027. Não, se o clube anunciar a saída dele ou não houver confirmação oficial até essa data.",
+   "src": "Botafogo (comunicados oficiais)",
+   "desc": "Após a queda, o treinador disse que a decisão sobre a continuidade cabe à diretoria.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/apos-rebaixamento-tite-nao-garante-permanencia-no-botafogo-em-2027"
+    }
+   ]
+  },
+  {
+   "id": "d20261203-esp-3",
+   "cat": "Esporte",
+   "q": "A final da Copa do Brasil entre Grêmio e Palmeiras, neste domingo (6/12), vai ser decidida nos pênaltis?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2026-12-06T12:00:00-03:00",
+   "crit": "Sim, se a súmula oficial da CBF registrar disputa de pênaltis para definir o campeão da final de 2026. Não, se o título for definido sem pênaltis. Se a final não for concluída até 10/12, a pergunta será retirada.",
+   "src": "CBF (súmula oficial)",
+   "desc": "A decisão é em jogo único, às 16h, no Mané Garrincha.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/renato-gaucho-celebra-permanencia-na-serie-a-e-fala-sobre-o-internacional"
+    }
+   ]
+  },
+  {
+   "id": "d20261203-pol-1",
+   "cat": "Política",
+   "q": "O nome indicado pelo Republicanos, Anderson Pomini, será anunciado oficialmente ministro de Portos e Aeroportos até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 o presidente da República, a equipe do próximo governo ou o Planalto anunciar oficialmente Anderson Pomini para o Ministério de Portos e Aeroportos no mandato de 2027. Não, se não houver anúncio ou se outro nome for anunciado.",
+   "src": "Planalto (gov.br/planalto) e Diário Oficial da União",
+   "desc": "A composição da Esplanada de 2027 segue em negociação com partidos do Centrão.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/lula-recebe-nomes-do-centrao-para-4a-gestao-boulos-e-padilha-mantem-cargos"
+    }
+   ]
+  },
+  {
+   "id": "d20261203-pol-2",
+   "cat": "Política",
+   "q": "Com Rui Costa escolhido para Minas e Energia, o atual ministro Alexandre Silveira será anunciado para outro cargo no próximo governo até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se até 31/1/2027 o presidente da República ou o Planalto anunciar oficialmente Alexandre Silveira para um cargo no mandato que começa em 2027. Não, se não houver anúncio oficial até essa data.",
+   "src": "Planalto (gov.br/planalto) e Diário Oficial da União",
+   "desc": "A troca na pasta abriu a discussão sobre o destino do atual ministro.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/milena-teixeira/rui-costa-e-escolhido-para-comandar-minas-e-energia"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/milena-teixeira/o-futuro-de-alexandre-silveira-no-lula-4"
+    }
+   ]
   }
  ],
  "resolutions": {
@@ -11475,6 +8757,82 @@
   "d20261105-pol-1": {
    "outcome": 1,
    "evidence": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/176208"
+  },
+  "d20261111-eco-3": {
+   "outcome": 0,
+   "evidence": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48823-pib-varia-0-4-no-terceiro-trimestre-de-2026"
+  },
+  "d20261112-eco-2": {
+   "outcome": 1,
+   "evidence": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48823-pib-varia-0-4-no-terceiro-trimestre-de-2026"
+  },
+  "d20261117-eco-2": {
+   "outcome": 0,
+   "evidence": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48823-pib-varia-0-4-no-terceiro-trimestre-de-2026"
+  },
+  "d20261125-eco-1": {
+   "outcome": 0,
+   "evidence": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48823-pib-varia-0-4-no-terceiro-trimestre-de-2026"
+  },
+  "d20261128-esp-1": {
+   "outcome": 2,
+   "evidence": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/remo-x-corinthians/832270"
+  },
+  "d20261128-esp-2": {
+   "outcome": 0,
+   "evidence": "https://internacional.com.br/noticias/masculino/inter-encerra-o-brasileirao-com-derrota-em-belo-horizonte"
+  },
+  "d20261202-esp-1": {
+   "outcome": 0,
+   "evidence": "https://internacional.com.br/noticias/masculino/inter-encerra-o-brasileirao-com-derrota-em-belo-horizonte"
+  },
+  "d20261128-esp-3": {
+   "outcome": 0,
+   "evidence": "https://www.fluminense.com.br/noticia/fluminense-perde-para-o-rb-bragantino-e-encerra-brasileirao-no-quarto-lugar"
+  },
+  "d20261128-esp-4": {
+   "outcome": 1,
+   "evidence": "https://www.saopaulofc.net/em-dia-de-homenagem-a-palhinha-tricolor-encerra-temporada-com-empate-em-curitiba/"
+  },
+  "d20261129-esp-1": {
+   "outcome": 0,
+   "evidence": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/gremio-x-mirassol/832267"
+  },
+  "d20261129-esp-3": {
+   "outcome": 0,
+   "evidence": "https://www.santosfc.com.br/santos-fc-da-show-goleia-botafogo-por-4-a-0-e-volta-a-libertadores-apos-seis-anos/"
+  },
+  "d20261202-esp-2": {
+   "outcome": 0,
+   "evidence": "https://www.santosfc.com.br/santos-fc-da-show-goleia-botafogo-por-4-a-0-e-volta-a-libertadores-apos-seis-anos/"
+  },
+  "d20261129-esp-5": {
+   "outcome": 0,
+   "evidence": "https://www.esporteclubebahia.com.br/deu-bahea-8/"
+  },
+  "d20261130-esp-2": {
+   "outcome": 0,
+   "evidence": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/vasco-da-gama-saf-x-vitoria/832262"
+  },
+  "d20261201-esp-1": {
+   "outcome": 1,
+   "evidence": "https://palmeiras.com.br/noticias/palmeiras-empata-com-coritiba-no-nubank-parque-e-encerra-participacao-no-campeonato-brasileiro/"
+  },
+  "d20261201-esp-3": {
+   "outcome": 1,
+   "evidence": "https://www.flamengo.com.br/noticias/futebol/e-deca-flamengo-celebra-o-10-titulo-brasileiro-com-festa-no-maracana"
+  },
+  "d20261129-esp-6": {
+   "outcome": 2,
+   "evidence": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/campeonato-brasileiro-serie-a/pedro-e-viveros-dividem-artilharia-do-brasileirao-2026"
+  },
+  "d20261126-esp-3": {
+   "outcome": 1,
+   "evidence": "https://www.corinthians.com.br/noticias/timao-vence-o-remo-em-ultimo-jogo-pelo-brasileirao-2026-e-garante-vaga-na-conmebol-sudamericana"
+  },
+  "d20261130-esp-5": {
+   "outcome": 0,
+   "evidence": "https://www.flamengo.com.br/noticias/futebol/nota-oficial-saidas-de-jose-boto-leonardo-jardim-e-sua-comissao-tecnica"
   }
  },
  "withdrawn": [
