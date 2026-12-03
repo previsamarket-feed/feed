@@ -7744,6 +7744,75 @@
      "url": "https://www.infomoney.com.br/economia/producao-industrial-no-brasil-cai-02-em-outubro-diz-ibge/"
     }
    ]
+  },
+  {
+   "id": "d20261203-eco-5",
+   "cat": "Economia",
+   "q": "Com o México limitando o frango sem tarifa a 122 mil toneladas em 2027, essa cota será ampliada até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.12,
+    0.88
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se o governo do México publicar até 31/3/2027 ato elevando a cota de frango sem tarifa acima de 122 mil toneladas ou suspendendo esse limite. Não, se não houver essa publicação até a data.",
+   "src": "Diario Oficial de la Federación e Secretaría de Economía do México",
+   "desc": "O México criou cota para frango sem tarifa em 2027. A associação brasileira do setor, a ABPA, informou que vai pedir a ampliação.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/03/mexico-limita-importacao-de-frango-sem-tarifa-e-excedente-pode-pagar-ate-75percent-pais-e-um-dos-principais-mercados-para-o-brasil.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261203-neg-3",
+   "cat": "Negócios",
+   "q": "Da nova linha de R$ 3 bilhões para socorrer as aéreas, algum empréstimo será confirmado oficialmente até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se até 31/3/2027 o Ministério de Portos e Aeroportos, o Banco do Brasil ou uma companhia aérea confirmar em comunicado a contratação de crédito dessa linha do FNAC. Não, se não houver confirmação até a data.",
+   "src": "Ministério de Portos e Aeroportos, Banco do Brasil ou fato relevante das aéreas",
+   "desc": "O pacote do governo para o setor inclui R$ 3 bilhões do Fundo Nacional de Aviação Civil para capital de giro, com operação pelo Banco do Brasil.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/03/governo-prepara-medidas-para-beneficiar-companhias-aereas.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261203-esp-5",
+   "cat": "Esporte",
+   "q": "Com pouco espaço no Real Madrid e o Milan de olho, Endrick terá a saída do clube anunciada até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se o Real Madrid ou o clube de destino anunciar oficialmente até 31/1/2027 a saída de Endrick, por empréstimo ou venda. Não, se não houver anúncio oficial até a data.",
+   "src": "Comunicados oficiais do Real Madrid ou do clube de destino",
+   "desc": "Segundo a imprensa europeia, o Milan tem interesse no atacante brasileiro, que busca mais minutos em campo.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/kaka-teria-tentado-convencer-endrick-a-jogar-pelo-milan-diz-jornal"
+    }
+   ]
   }
  ],
  "resolutions": {
