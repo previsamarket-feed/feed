@@ -7721,6 +7721,29 @@
      "url": "https://www.metropoles.com/esportes/flamengo-oficializa-saidas-do-tecnico-leonardo-jardim-e-jose-boto"
     }
    ]
+  },
+  {
+   "id": "d20261203-eco-4",
+   "cat": "Economia",
+   "q": "Depois de cair 0,2% em outubro, quando o mercado esperava alta, a indústria brasileira vai voltar a crescer em novembro?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-30T18:00:00-03:00",
+   "crit": "Sim, se a PIM-PF do IBGE mostrar variação acima de 0,0% na produção industrial de novembro de 2026 sobre outubro, com ajuste sazonal, na primeira divulgação. Não, se mostrar 0,0% ou queda.",
+   "src": "IBGE (Pesquisa Industrial Mensal, PIM-PF)",
+   "desc": "A produção industrial recuou 0,2% em outubro sobre setembro, segundo o IBGE.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/producao-industrial-no-brasil-cai-02-em-outubro-diz-ibge/"
+    }
+   ]
   }
  ],
  "resolutions": {
