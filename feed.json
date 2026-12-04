@@ -7863,6 +7863,56 @@
      "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/03/camara-do-rio-aprova-projeto-em-primeira-discussao-sobre-reforma-de-ct-e-estadio-do-fluminense.ghtml"
     }
    ]
+  },
+  {
+   "id": "d20261203-tec-4",
+   "cat": "Tecnologia",
+   "q": "Depois do alerta de criptografia que derrubou o Bitcoin, os EUA vão antecipar até 31/3/2027 algum prazo oficial contra a ameaça quântica?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.15,
+    0.85
+   ],
+   "close": "2027-01-15T18:00:00-03:00",
+   "crit": "Sim, se a Casa Branca, a NSA, a CISA ou o NIST publicar, até 31/3/2027, documento que antecipe a data de ao menos um prazo de migração para criptografia pós-quântica em vigor em 3/12/2026. Não, se não publicar.",
+   "src": "Casa Branca, NSA, CISA e NIST (publicações oficiais)",
+   "desc": "A NSA pediu em 2/12 que a migração em sistemas de segurança nacional seja acelerada. Recomendar pressa, sem mudar uma data, não conta.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/onde-investir/computacao-quantica-ameaca-o-bitcoin-entenda-o-alerta-que-derrubou-a-criptomoeda/"
+    }
+   ]
+  },
+  {
+   "id": "d20261203-eco-6",
+   "cat": "Economia",
+   "q": "Com Argentina e Uruguai pedindo liberdade para negociar sozinhos, o Mercosul vai flexibilizar até 31/3/2027 a regra de acordos em bloco?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.1,
+    0.9
+   ],
+   "close": "2026-12-04T08:00:00-03:00",
+   "crit": "Sim, se o Conselho do Mercado Comum aprovar, até 31/3/2027, decisão que permita a um país do bloco negociar sozinho preferências tarifárias com países de fora, além do já permitido em 3/12/2026. Não, se não aprovar.",
+   "src": "Mercosul (decisões do Conselho do Mercado Comum)",
+   "desc": "A cúpula é em 4/12, em Montevidéu. Brasil e Paraguai defendem negociar em conjunto. Declaração ou intenção, sem decisão aprovada, não conta.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/lula-vai-a-cupula-do-mercosul-sob-tensao-com-milei-e-impasses-para-resolver"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/mundo/mercosul-se-reune-em-meio-a-rachas-internos-e-crises-politicas"
+    }
+   ]
   }
  ],
  "resolutions": {
