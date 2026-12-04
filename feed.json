@@ -7773,6 +7773,29 @@
      "url": "https://www.metropoles.com/esportes/martinelli-desconversa-sobre-saida-do-flu-se-for-na-hora-certa-vai-ser"
     }
    ]
+  },
+  {
+   "id": "d20261204-eco-4",
+   "cat": "Economia",
+   "q": "Depois de o etanol hidratado subir 8,43% nas usinas paulistas em novembro, o preço médio nos postos do país vai estar mais alto na semana de 13 a 19/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.8,
+    0.2
+   ],
+   "close": "2026-12-11T18:00:00-03:00",
+   "crit": "Sim, se o preço médio de revenda do etanol hidratado no Brasil, no levantamento semanal da ANP de 13 a 19/12/2026, for maior que o da semana de 29/11 a 05/12/2026. Não, se for igual ou menor.",
+   "src": "ANP, Levantamento de Preços de Combustíveis (síntese semanal)",
+   "desc": "Segundo o Cepea/USP, as chuvas nas áreas de cana limitaram a oferta e puxaram o preço do etanol em São Paulo.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/04/chuvas-atrasam-colheita-de-cana-e-puxam-alta-nos-precos-do-etanol-e-do-acucar-no-mercado-paulista-aponta-usp.ghtml"
+    }
+   ]
   }
  ],
  "resolutions": {
