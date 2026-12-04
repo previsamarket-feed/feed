@@ -7842,6 +7842,60 @@
      "url": "https://www.metropoles.com/esportes/presidente-do-corinthians-confirma-pedido-de-rescisao-de-yuri-alberto"
     }
    ]
+  },
+  {
+   "id": "d20261204-eco-5",
+   "cat": "Economia",
+   "q": "Com US$ 78,5 bilhões acumulados até novembro, o superávit da balança comercial de 2026 vai chegar a US$ 88 bilhões?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-23T18:00:00-03:00",
+   "crit": "Sim, se o MDIC informar, na primeira divulgação do ano fechado (janeiro de 2027), superávit de 2026 igual ou maior que US$ 88,0 bilhões. Não, se for menor.",
+   "src": "MDIC / Secex (balança comercial)",
+   "desc": "Para chegar lá, dezembro precisa de cerca de US$ 9,5 bilhões; em dezembro de 2025 o saldo foi de US$ 9,6 bilhões.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/balanca-comercial-registra-superavit-de-us-77-bilhoes-em-novembro/"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/balanca-comercial-tem-2o-maior-superavit-para-novembro-de-us-77-bilhoes"
+    }
+   ]
+  },
+  {
+   "id": "d20261204-pol-3",
+   "cat": "Política",
+   "q": "O STF vai formar maioria até 31/12 para manter o programa de escolas cívico-militares de São Paulo?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2026-12-07T10:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 o STF concluir o julgamento e a maioria considerar o programa constitucional, mesmo com ressalvas. Não, se o derrubar ou não concluir o julgamento.",
+   "src": "Supremo Tribunal Federal (STF)",
+   "desc": "O julgamento no plenário virtual foi retomado em 4/12, com término previsto para 15/12, e começou com votos em sentidos opostos.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/sao-paulo/stf-retoma-julgamento-sobre-escolas-civico-militares-de-sp-entenda"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/sao-paulo/zanin-vota-pela-inconstitucionalidade-de-escolas-civicos-militares-em-sp"
+    }
+   ]
   }
  ],
  "resolutions": {
