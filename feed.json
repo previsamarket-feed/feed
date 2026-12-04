@@ -7796,6 +7796,52 @@
      "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/04/chuvas-atrasam-colheita-de-cana-e-puxam-alta-nos-precos-do-etanol-e-do-acucar-no-mercado-paulista-aponta-usp.ghtml"
     }
    ]
+  },
+  {
+   "id": "d20261204-tec-3",
+   "cat": "Tecnologia",
+   "q": "Com o alerta sobre a receita da OpenAI derrubando ações de IA, o índice Nasdaq Composite fechará 11/12 acima do fechamento de 4/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-07T11:00:00-03:00",
+   "crit": "Sim, se o Nasdaq Composite fechar o pregão de 11/12/2026 acima do fechamento de 4/12/2026, segundo a Nasdaq. Não, se fechar igual ou abaixo.",
+   "src": "Nasdaq (fechamento oficial do índice)",
+   "desc": "Em 4/12, a notícia de que a OpenAI ficou abaixo da própria meta de receita pesou sobre as ações ligadas à inteligência artificial.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/o-alerta-sobre-a-desaceleracao-da-openai-que-alimentou-a-venda-global-de-acoes-de-ia/"
+    }
+   ]
+  },
+  {
+   "id": "d20261204-esp-4",
+   "cat": "Esporte",
+   "q": "Depois de pedir a rescisão do contrato que vai até 2030, o atacante Yuri Alberto terá a saída do Corinthians anunciada até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-11T18:00:00-03:00",
+   "crit": "Sim, se o Corinthians anunciar oficialmente até 31/01/2027 a saída de Yuri Alberto (venda, empréstimo ou rescisão). Não, se não houver esse anúncio até a data.",
+   "src": "Comunicado oficial do Corinthians",
+   "desc": "O presidente do clube confirmou em 3/12 que o jogador pediu para encerrar o contrato.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/presidente-do-corinthians-confirma-pedido-de-rescisao-de-yuri-alberto"
+    }
+   ]
   }
  ],
  "resolutions": {
