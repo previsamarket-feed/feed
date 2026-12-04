@@ -7750,6 +7750,29 @@
      "url": "https://www.infomoney.com.br/politica/lula-alcolumbre-e-motta-fazem-acordo-para-anunciar-ajuste-fiscal-na-sexta-feira/"
     }
    ]
+  },
+  {
+   "id": "d20261204-esp-3",
+   "cat": "Esporte",
+   "q": "Especulado no Palmeiras, mas dizendo que nada concreto chegou, o volante Martinelli, do Fluminense, será anunciado pelo clube paulista até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2026-12-11T18:00:00-03:00",
+   "crit": "Sim, se o Palmeiras anunciar oficialmente a contratação de Martinelli até 31/01/2027. Não, se não houver esse anúncio até a data.",
+   "src": "Comunicado oficial do Palmeiras",
+   "desc": "Em 3/12, o jogador falou sobre o interesse atribuído ao Palmeiras e não cravou onde jogará em 2027.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/martinelli-desconversa-sobre-saida-do-flu-se-for-na-hora-certa-vai-ser"
+    }
+   ]
   }
  ],
  "resolutions": {
