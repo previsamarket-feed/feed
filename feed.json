@@ -1422,56 +1422,6 @@
    ]
   },
   {
-   "id": "d20261111-eco-3",
-   "cat": "Economia",
-   "q": "Com os serviços em queda de 0,1% em setembro e bancos como XP e ASA projetando recuo, o PIB do 3º trimestre, divulgado pelo IBGE, vai fechar no negativo?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-27T18:00:00-03:00",
-   "crit": "Sim, se o IBGE divulgar, até 15/12/2026, que o PIB do 3º trimestre de 2026 teve variação negativa frente ao 2º trimestre (série com ajuste sazonal, primeira divulgação). Não, se a variação for zero ou positiva, ou se o PIB não for divulgado até 15/12/2026.",
-   "src": "IBGE (Contas Nacionais Trimestrais)",
-   "desc": "O setor de serviços recuou 0,1% em setembro e as projeções para o PIB do 3º trimestre vão de estabilidade (Inter) a queda de cerca de 0,2% (XP e ASA), segundo o InfoMoney. Há quem veja desaceleração forte com juros altos e quem aposte em resultado próximo de zero.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/queda-setor-servicos-setembro-pib/"
-    }
-   ]
-  },
-  {
-   "id": "d20261112-eco-2",
-   "cat": "Economia",
-   "q": "Depois de crescer 0,5% no 2º trimestre, o PIB do 3º trimestre de 2026 vai crescer mais de 0,3% sobre o trimestre anterior?",
-   "outs": [
-    "Sim, mais de 0,3%",
-    "Não, 0,3% ou menos"
-   ],
-   "p": [
-    0.4,
-    0.6
-   ],
-   "close": "2026-11-30T18:00:00-03:00",
-   "crit": "Sim, se o IBGE divulgar, até 15/12/2026, variação do PIB do 3º trimestre de 2026 maior que 0,3% frente ao 2º trimestre, na série com ajuste sazonal. Não, se for 0,3% ou menos. Se o dado não sair até 15/12, a pergunta será retirada.",
-   "src": "IBGE (Contas Nacionais Trimestrais)",
-   "desc": "O PIB do 2º trimestre subiu 0,5%, acima do esperado, mas analistas apontam desaceleração com juros e endividamento altos.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/pib-brasil-segundo-tri-2026/"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/desaceleracao-pib-segundo-trimestre-2026/"
-    }
-   ]
-  },
-  {
    "id": "d20261112-eco-3",
    "cat": "Economia",
    "q": "O pacote fiscal de R$ 50 a 60 bilhões, que reduz o limite de alta das despesas de 2,5% para 2% ao ano, virará lei, com publicação no Diário Oficial, até 31/12?",
@@ -2017,33 +1967,6 @@
     {
      "name": "g1",
      "url": "https://g1.globo.com/economia/noticia/2026/11/16/apple-e-investigada-no-cade-por-barrar-pix-por-aproximacao-no-iphone-entenda-a-disputa.ghtml"
-    }
-   ]
-  },
-  {
-   "id": "d20261117-eco-2",
-   "cat": "Economia",
-   "q": "Depois de o IBC-Br cair 0,2% em setembro, o PIB do 3º trimestre terá variação negativa frente ao 2º trimestre?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.55,
-    0.45
-   ],
-   "close": "2026-11-27T18:00:00-03:00",
-   "crit": "Sim, se o IBGE divulgar até 12/12/2026 variação do PIB do 3º trimestre de 2026 menor que 0,0% na comparação com o 2º trimestre, com ajuste sazonal. Não, se for 0,0% ou positiva. Se não sair até 12/12, a pergunta será retirada.",
-   "src": "IBGE (Contas Nacionais Trimestrais)",
-   "desc": "Varejo, serviços e indústria fracos levaram analistas a projetar estagnação ou leve queda no trimestre; o IBC-Br, prévia do PIB, recuou em setembro.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/ibc-br-setembro-2026-queda-economia-pib-2027/"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/ibc-br-previa-do-pib-setembro-2026/"
     }
    ]
   },
@@ -3273,33 +3196,6 @@
    ]
   },
   {
-   "id": "d20261125-eco-1",
-   "cat": "Economia",
-   "q": "Com o IBC-Br, a \"prévia do PIB\", em queda de 0,2% em setembro, o PIB do 3º trimestre de 2026 divulgado pelo IBGE terá variação negativa sobre o 2º trimestre?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.55,
-    0.45
-   ],
-   "close": "2026-11-30T18:00:00-03:00",
-   "crit": "Sim, se o IBGE divulgar, até 15/12/2026, o PIB do 3º trimestre de 2026 com variação trimestral dessazonalizada abaixo de zero (menor que 0,0%) frente ao 2º trimestre. Não, se a variação for 0,0% ou positiva. Se não for divulgado até 15/12, a pergunta será retirada.",
-   "src": "IBGE (Contas Nacionais Trimestrais)",
-   "desc": "Indicadores de varejo, serviços e indústria vieram fracos no 3º trimestre e o Monitor do PIB da FGV aponta queda de 0,2%. O IBGE divulga o número oficial no início de dezembro.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/ibc-br-previa-do-pib-setembro-2026/"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/varejo-servicos-e-industria-fracos-podem-gerar-variacao-negativa-no-pib-do-3o-tri/"
-    }
-   ]
-  },
-  {
    "id": "d20261125-eco-2",
    "cat": "Economia",
    "q": "Com a Selic em 13,75% e o Copom falando em \"aumento significativo das incertezas\", o que o comitê decidirá na reunião de 8 e 9 de dezembro?",
@@ -3913,33 +3809,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/brasil/governo-decide-nao-convidar-milei-para-a-posse-de-lula"
-    }
-   ]
-  },
-  {
-   "id": "d20261126-esp-3",
-   "cat": "Esporte",
-   "q": "Com 41 pontos, a mesma soma do primeiro time do Z4, o Corinthians será rebaixado para a Série B ao fim do Brasileirão?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.25,
-    0.75
-   ],
-   "close": "2026-11-29T12:00:00-03:00",
-   "crit": "Sim, se, na tabela final do Brasileirão 2026 divulgada pela CBF, o Corinthians terminar entre o 17º e o 20º lugar. Não, se terminar em 16º ou acima. Se a tabela final não for fechada até 20/12/2026, a pergunta será retirada.",
-   "src": "CBF (tabela oficial do Brasileirão Série A)",
-   "desc": "Após o 1 a 1 com o Atlético-MG em 25/11, restam dois jogos: Grêmio, em casa, em 29/11, e Remo, fora, em 2/12. Cálculo da UFMG apontava risco de queda perto de 25%.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/cuello-marca-no-fim-e-atletico-mg-empata-com-corinthians-pelo-brasileirao"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/brasileirao-37a-rodada-pode-definir-rebaixamento-e-vagas-na-libertadores"
     }
    ]
   },
@@ -4754,106 +4623,6 @@
    ]
   },
   {
-   "id": "d20261128-esp-1",
-   "cat": "Esporte",
-   "q": "Quem leva Remo x Corinthians, no Mangueirão, em 2/12, pela última rodada do Brasileirão?",
-   "outs": [
-    "Vitória do Remo",
-    "Empate",
-    "Vitória do Corinthians"
-   ],
-   "p": [
-    0.22,
-    0.28,
-    0.5
-   ],
-   "close": "2026-12-02T18:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado após 90 minutos mais acréscimos, conforme a súmula oficial da CBF. Se o jogo não for disputado em 2/12/2026, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela oficial da Série A)",
-   "desc": "O Remo chega à rodada final já rebaixado. O jogo está marcado para 21h30, pelo horário de Brasília.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/com-gols-no-fim-sao-paulo-bate-remo-e-volta-a-vencer-no-brasileirao"
-    }
-   ]
-  },
-  {
-   "id": "d20261128-esp-2",
-   "cat": "Esporte",
-   "q": "Quem leva Cruzeiro x Internacional, no Mineirão, em 2/12, na rodada final do Brasileirão?",
-   "outs": [
-    "Vitória do Cruzeiro",
-    "Empate",
-    "Vitória do Internacional"
-   ],
-   "p": [
-    0.4,
-    0.28,
-    0.32
-   ],
-   "close": "2026-12-02T18:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado após 90 minutos mais acréscimos, conforme a súmula oficial da CBF. Se o jogo não for disputado em 2/12/2026, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela oficial da Série A)",
-   "desc": "O Cruzeiro está em 3º, com 69 pontos, e o Inter joga a reta final pressionado contra a queda. A bola rola às 21h30.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/cruzeiro-vence-o-fluminense-e-garante-o-terceiro-lugar-do-brasileirao"
-    }
-   ]
-  },
-  {
-   "id": "d20261128-esp-3",
-   "cat": "Esporte",
-   "q": "Quem leva Red Bull Bragantino x Fluminense, em Bragança Paulista, em 2/12, no fechamento do Brasileirão?",
-   "outs": [
-    "Vitória do Bragantino",
-    "Empate",
-    "Vitória do Fluminense"
-   ],
-   "p": [
-    0.38,
-    0.28,
-    0.34
-   ],
-   "close": "2026-12-02T18:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado após 90 minutos mais acréscimos, conforme a súmula oficial da CBF. Se o jogo não for disputado em 2/12/2026, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela oficial da Série A)",
-   "desc": "O Fluminense está em 4º, com 63 pontos, depois de perder para o Cruzeiro. O jogo está marcado para 21h30.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/cruzeiro-vence-o-fluminense-e-garante-o-terceiro-lugar-do-brasileirao"
-    }
-   ]
-  },
-  {
-   "id": "d20261128-esp-4",
-   "cat": "Esporte",
-   "q": "Quem leva Athletico-PR x São Paulo, na Arena da Baixada, em 2/12, pela 38ª rodada do Brasileirão?",
-   "outs": [
-    "Vitória do Athletico-PR",
-    "Empate",
-    "Vitória do São Paulo"
-   ],
-   "p": [
-    0.5,
-    0.27,
-    0.23
-   ],
-   "close": "2026-12-02T18:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado após 90 minutos mais acréscimos, conforme a súmula oficial da CBF. Se o jogo não for disputado em 2/12/2026, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela oficial da Série A)",
-   "desc": "O São Paulo chega à última rodada em 10º, com 48 pontos. A partida está marcada para 21h30.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/com-gols-no-fim-sao-paulo-bate-remo-e-volta-a-vencer-no-brasileirao"
-    }
-   ]
-  },
-  {
    "id": "d20261128-pol-1",
    "cat": "Política",
    "q": "Edinho Silva será anunciado até 31/12 como ministro da Secretaria de Comunicação do próximo governo?",
@@ -5326,35 +5095,6 @@
    ]
   },
   {
-   "id": "d20261129-esp-1",
-   "cat": "Esporte",
-   "q": "Quem leva Grêmio x Mirassol, em 2/12, no confronto da rodada final do Brasileirão com os dois ameaçados de queda?",
-   "outs": [
-    "Vitória do Grêmio",
-    "Empate",
-    "Vitória do Mirassol"
-   ],
-   "p": [
-    0.5,
-    0.28,
-    0.22
-   ],
-   "close": "2026-12-02T18:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado após 90 minutos mais acréscimos, conforme a súmula oficial da CBF. Se o jogo não for disputado em 2/12/2026, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela oficial da Série A)",
-   "desc": "O jogo é na Arena do Grêmio. Antes da rodada de 29/11, os dois times somavam 41 pontos cada.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/na-luta-contra-o-rebaixamento-gremio-nao-vence-o-corinthians-ha-15-jogos"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/campeonato-brasileiro-tera-pelo-menos-um-campeao-nacional-rebaixado"
-    }
-   ]
-  },
-  {
    "id": "d20261129-esp-2",
    "cat": "Esporte",
    "q": "Na última etapa da Fórmula 1 em 2026, um piloto da Mercedes vai vencer o GP de Abu Dhabi, em 6/12?",
@@ -5374,35 +5114,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/esportes/f1-russell-conquista-pole-no-gp-do-catar-bortoleto-e-13o-e-camara-18o"
-    }
-   ]
-  },
-  {
-   "id": "d20261129-esp-3",
-   "cat": "Esporte",
-   "q": "Quem leva Santos x Botafogo, em 2/12, na Vila Belmiro, no fechamento do Brasileirão?",
-   "outs": [
-    "Vitória do Santos",
-    "Empate",
-    "Vitória do Botafogo"
-   ],
-   "p": [
-    0.48,
-    0.28,
-    0.24
-   ],
-   "close": "2026-12-02T18:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado após 90 minutos mais acréscimos, conforme a súmula oficial da CBF. Se o jogo não for disputado em 2/12/2026, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela oficial da Série A)",
-   "desc": "O Botafogo perdeu para o Bahia em 28/11 e chega à rodada final ainda olhando para a parte de baixo da tabela.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/brasileirao-bahia-vence-o-botafogo-e-garante-vaga-na-libertadores"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/campeonato-brasileiro-tera-pelo-menos-um-campeao-nacional-rebaixado"
     }
    ]
   },
@@ -5655,64 +5366,6 @@
    ]
   },
   {
-   "id": "d20261129-esp-5",
-   "cat": "Esporte",
-   "q": "Quem leva Bahia x Atlético-MG, em 2/12, na Fonte Nova, com o Bahia já garantido na próxima Libertadores?",
-   "outs": [
-    "Vitória do Bahia",
-    "Empate",
-    "Vitória do Atlético-MG"
-   ],
-   "p": [
-    0.48,
-    0.27,
-    0.25
-   ],
-   "close": "2026-12-02T18:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado após 90 minutos mais acréscimos, conforme a súmula oficial da CBF. Se o jogo não for disputado em 2/12/2026, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela oficial da Série A)",
-   "desc": "O jogo está marcado para as 21h30, pela última rodada. Em 28/11, o Bahia venceu o Botafogo por 2 a 1 no Rio, chegou a 57 pontos e assegurou ao menos vaga na fase preliminar do torneio continental.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/brasileirao-bahia-vence-o-botafogo-e-garante-vaga-na-libertadores"
-    }
-   ]
-  },
-  {
-   "id": "d20261129-esp-6",
-   "cat": "Esporte",
-   "q": "Empatados com 21 gols antes da última rodada, quem termina o Brasileirão como artilheiro: Pedro ou Viveros?",
-   "outs": [
-    "Pedro, sozinho",
-    "Viveros, sozinho",
-    "Empate no topo ou outro jogador"
-   ],
-   "p": [
-    0.48,
-    0.2,
-    0.32
-   ],
-   "close": "2026-12-02T18:00:00-03:00",
-   "crit": "Vale o total de gols na Série A de 2026 ao fim da 38ª rodada, conforme as súmulas oficiais da CBF. Vence Pedro (Flamengo) ou Viveros (Athletico-PR) se um deles tiver sozinho o maior número de gols. Vence a terceira opção se houver empate na liderança ou se outro jogador terminar sozinho na frente.",
-   "src": "CBF (súmulas e tabela oficial da Série A)",
-   "desc": "Pedro marcou de pênalti em 29/11, contra o Coritiba, e alcançou Viveros. Na quarta (2/12), às 21h30, o Flamengo recebe a Chapecoense e o Athletico-PR enfrenta o São Paulo.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/brasileirao-coritiba-e-flamengo-empatam-em-2-x-2-no-couto-pereira"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/apos-titulo-do-flamengo-veja-o-que-esta-em-jogo-no-campeonato-brasileiro"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/mirassol-bate-o-athletico-pr-e-segue-na-briga-por-vaga-na-libertadores"
-    }
-   ]
-  },
-  {
    "id": "d20261130-eco-1",
    "cat": "Economia",
    "q": "Na cúpula de 3 e 4/12, o Mercosul e a Coreia do Sul vão anunciar oficialmente a retomada das negociações de livre-comércio?",
@@ -5926,35 +5579,6 @@
    ]
   },
   {
-   "id": "d20261130-esp-2",
-   "cat": "Esporte",
-   "q": "Quem leva Vasco x Vitória, em 2/12, na rodada final do Brasileirão?",
-   "outs": [
-    "Vitória do Vasco",
-    "Empate",
-    "Vitória do Vitória"
-   ],
-   "p": [
-    0.55,
-    0.25,
-    0.2
-   ],
-   "close": "2026-12-02T18:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado após 90 minutos mais acréscimos, conforme a súmula oficial da CBF. Se o jogo não for disputado em 2/12/2026, a pergunta será retirada.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "O Vasco chega de vitória por 2 a 0 sobre o Atlético-MG e ainda sonha com a Libertadores.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/semana-tem-ultima-rodada-do-brasileirao-com-definicao-dos-rebaixados"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/brasileirao-vasco-vence-atletico-mg-por-2-x-0-na-arena-mrv"
-    }
-   ]
-  },
-  {
    "id": "d20261130-esp-3",
    "cat": "Esporte",
    "q": "Depois de perder para o Corinthians e entrar no Z4, o Grêmio será rebaixado para a Série B na rodada final?",
@@ -6147,29 +5771,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/sao-paulo/plano-federal-propoe-liberar-voos-comerciais-em-sao-roque-e-guaruja-veja"
-    }
-   ]
-  },
-  {
-   "id": "d20261130-esp-5",
-   "cat": "Esporte",
-   "q": "Com contrato até o fim de 2027 e o futuro em aberto, Leonardo Jardim terá a saída do Flamengo anunciada até 31/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.7,
-    0.3
-   ],
-   "close": "2026-12-01T18:00:00-03:00",
-   "crit": "Sim, se até 31/12/2026 o Flamengo anunciar oficialmente que Leonardo Jardim deixa o cargo ou não será o técnico em 2027. Não, se não houver anúncio oficial de saída até essa data (relatos e negociações não contam).",
-   "src": "Clube de Regatas do Flamengo (flamengo.com.br)",
-   "desc": "O técnico não confirmou a permanência depois do empate com o Coritiba, em 29/11. Dias antes, o presidente do clube havia tratado a possível saída como rumor.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/presidente-do-flamengo-bap-diz-que-saida-de-leonardo-jardim-e-apenas-rumor"
     }
    ]
   },
@@ -6546,31 +6147,6 @@
    ]
   },
   {
-   "id": "d20261201-esp-1",
-   "cat": "Esporte",
-   "q": "Quem leva Palmeiras x Coritiba, em 2/12, na última rodada do Brasileirão, às vésperas da final da Copa do Brasil?",
-   "outs": [
-    "Palmeiras",
-    "Empate",
-    "Coritiba"
-   ],
-   "p": [
-    0.52,
-    0.26,
-    0.22
-   ],
-   "close": "2026-12-02T18:00:00-03:00",
-   "crit": "Vale o resultado oficial da CBF para o jogo da 38ª rodada em 02/12/2026: vitória do Palmeiras, empate ou vitória do Coritiba. Se o jogo não for concluído até 04/12/2026, a pergunta será retirada.",
-   "src": "CBF (tabela e súmulas oficiais do Brasileirão Série A)",
-   "desc": "O Palmeiras encerra a Série A dias antes de decidir a Copa do Brasil com o Grêmio.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/quem-cai-confira-os-cenarios-da-briga-contra-o-rebaixamento-no-brasileirao"
-    }
-   ]
-  },
-  {
    "id": "d20261201-esp-2",
    "cat": "Esporte",
    "q": "A última rodada do Brasileirão, em 2/12, vai ter 26 gols ou mais somando os dez jogos?",
@@ -6586,31 +6162,6 @@
    "crit": "Sim, se a soma dos gols dos 10 jogos da 38ª rodada, nas súmulas oficiais da CBF, for 26 ou mais. Não, se for 25 ou menos. Se algum jogo não for concluído até 04/12/2026, a pergunta será retirada.",
    "src": "CBF (tabela e súmulas oficiais do Brasileirão Série A)",
    "desc": "Os dez jogos estão marcados para o mesmo horário, 21h30 desta quarta, com vagas continentais e permanência em disputa.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/quem-cai-confira-os-cenarios-da-briga-contra-o-rebaixamento-no-brasileirao"
-    }
-   ]
-  },
-  {
-   "id": "d20261201-esp-3",
-   "cat": "Esporte",
-   "q": "Quem leva Flamengo x Chapecoense, em 2/12, no Maracanã, na despedida do campeão no Brasileirão?",
-   "outs": [
-    "Flamengo",
-    "Empate",
-    "Chapecoense"
-   ],
-   "p": [
-    0.74,
-    0.16,
-    0.1
-   ],
-   "close": "2026-12-02T18:00:00-03:00",
-   "crit": "Vale o resultado oficial da CBF para o jogo da 38ª rodada em 02/12/2026: vitória do Flamengo, empate ou vitória da Chapecoense. Se o jogo não for concluído até 04/12/2026, a pergunta será retirada.",
-   "src": "CBF (tabela e súmulas oficiais do Brasileirão Série A)",
-   "desc": "Já campeão, o Flamengo fecha a temporada do Brasileirão em casa.",
    "news": [
     {
      "name": "Metrópoles",
@@ -7055,44 +6606,6 @@
      "url": "https://g1.globo.com/economia/noticia/2026/11/27/raizen-avalia-venda-de-sua-divisao-de-distribuicao-de-combustiveis.ghtml"
     }
    ]
-  },
-  {
-   "id": "d20261202-esp-1",
-   "cat": "Esporte",
-   "q": "Quem leva Cruzeiro x Internacional, em 2/12, na rodada final do Brasileirão, com o Inter lutando contra o rebaixamento?",
-   "outs": [
-    "Cruzeiro",
-    "Empate",
-    "Internacional"
-   ],
-   "p": [
-    0.42,
-    0.27,
-    0.31
-   ],
-   "close": "2026-12-02T18:00:00-03:00",
-   "crit": "Vence a opção do resultado em 90 minutos (mais acréscimos) de Cruzeiro x Internacional, em 2/12/2026 às 21h30, conforme súmula e tabela da CBF.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "O Cruzeiro já é terceiro colocado, com 69 pontos e vaga na Libertadores; o Internacional abre a última rodada no Z4."
-  },
-  {
-   "id": "d20261202-esp-2",
-   "cat": "Esporte",
-   "q": "Quem leva Santos x Botafogo, em 2/12, na última rodada do Brasileirão, com o Botafogo ainda ameaçado de rebaixamento?",
-   "outs": [
-    "Santos",
-    "Empate",
-    "Botafogo"
-   ],
-   "p": [
-    0.4,
-    0.28,
-    0.32
-   ],
-   "close": "2026-12-02T18:00:00-03:00",
-   "crit": "Vence a opção do resultado em 90 minutos (mais acréscimos) de Santos x Botafogo, em 2/12/2026 às 21h30, conforme súmula e tabela da CBF.",
-   "src": "CBF (súmula e tabela do Brasileirão)",
-   "desc": "O Santos, em 7º com 53 pontos, joga por vaga na fase preliminar da Libertadores; o Botafogo pode se manter na Série A com vitória."
   },
   {
    "id": "d20261202-pol-1",
@@ -7911,6 +7424,330 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/mundo/mercosul-se-reune-em-meio-a-rachas-internos-e-crises-politicas"
+    }
+   ]
+  },
+  {
+   "id": "d20261204-eco-1",
+   "cat": "Economia",
+   "q": "Depois do Copom e com o pacote fiscal na mesa, o mercado vai elevar no Focus de 14/12 a projeção da Selic para o fim de 2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2026-12-11T18:00:00-03:00",
+   "crit": "Sim, se o Boletim Focus de 14/12/2026 trouxer mediana da Selic para o fim de 2027 maior que a do boletim de 07/12/2026. Não, se for igual ou menor.",
+   "src": "Banco Central (Boletim Focus)",
+   "desc": "O Focus reúne semanalmente as projeções de economistas para juros, inflação, câmbio e PIB.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/lula-alcolumbre-e-motta-fazem-acordo-para-anunciar-ajuste-fiscal-na-sexta-feira/"
+    }
+   ]
+  },
+  {
+   "id": "d20261204-eco-2",
+   "cat": "Economia",
+   "q": "Com a carne pesando no bolso e o El Niño no radar, o preço das carnes vai subir mais que a inflação geral em dezembro?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2027-01-07T18:00:00-03:00",
+   "crit": "Sim, se no IPCA de dezembro de 2026 a variação mensal de Carnes (subgrupo/item do IBGE) for maior que a do índice geral. Não, se for igual ou menor.",
+   "src": "IBGE (IPCA, SIDRA)",
+   "desc": "Dezembro costuma ter demanda maior por carnes, e economistas apontam o clima como risco para os alimentos.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/el-nino-deve-pesar-mais-na-inflacao-em-2027-veja-o-que-pode-ficar-mais-caro/"
+    }
+   ]
+  },
+  {
+   "id": "d20261204-fin-1",
+   "cat": "Finanças",
+   "q": "Com a Selic em 13,75% e a incerteza em alta, o Copom vai decidir os juros por unanimidade em 9/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.88,
+    0.12
+   ],
+   "close": "2026-12-09T12:00:00-03:00",
+   "crit": "Sim, se o comunicado do Copom de 09/12/2026 registrar que todos os membros votaram na mesma decisão. Não, se houver ao menos um voto divergente.",
+   "src": "Banco Central (comunicado do Copom)",
+   "desc": "O comitê se reúne em 8 e 9 de dezembro, na última decisão do ano.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/minhas-financas/calendario-copom-2026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261204-fin-2",
+   "cat": "Finanças",
+   "q": "Com as taxas do Tesouro disparando, o governo vai cancelar algum leilão tradicional de títulos entre 7 e 18/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.2,
+    0.8
+   ],
+   "close": "2026-12-07T09:00:00-03:00",
+   "crit": "Sim, se o Tesouro Nacional anunciar oficialmente o cancelamento ou a suspensão de ao menos um leilão tradicional previsto no cronograma entre 07 e 18/12/2026. Não, caso contrário.",
+   "src": "Tesouro Nacional (comunicados e cronograma de leilões)",
+   "desc": "Em momentos de forte oscilação, o Tesouro pode suspender ofertas para não sancionar taxas muito altas.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-03122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261204-tec-1",
+   "cat": "Tecnologia",
+   "q": "GTA 6, com 8 indicações, vai ser eleito o Jogo do Ano no The Game Awards, em 10/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-10T18:00:00-03:00",
+   "crit": "Sim, se Grand Theft Auto VI vencer a categoria Game of the Year no The Game Awards 2026. Não, se outro indicado vencer.",
+   "src": "The Game Awards (resultado oficial)",
+   "desc": "A premiação acontece em Los Angeles; há outros cinco concorrentes na categoria principal.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/metropoles-games/gta-6-recebe-8-indicacoes-ao-game-awards-2026-antes-mesmo-de-ser-lancado"
+    }
+   ]
+  },
+  {
+   "id": "d20261204-tec-2",
+   "cat": "Tecnologia",
+   "q": "Com o assistente Muse já no Brasil, a Meta vai anunciar a venda do aparelho Muse Charm no país até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.1,
+    0.9
+   ],
+   "close": "2027-03-15T18:00:00-03:00",
+   "crit": "Sim, se a Meta anunciar em comunicado ou site oficial, até 31/03/2027, a venda do Muse Charm no Brasil, com disponibilidade ou data. Não, caso contrário.",
+   "src": "Meta (Newsroom e site oficial)",
+   "desc": "O dispositivo de bolso estreou nos Estados Unidos por US$ 299, em lote limitado.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/muse-a-ia-da-meta-tera-acesso-a-shopee-e-magazine-luiza-para-ajudar-em-compras/"
+    }
+   ]
+  },
+  {
+   "id": "d20261204-neg-1",
+   "cat": "Negócios",
+   "q": "Para reduzir a dívida, a Cosan vai anunciar até 31/3/2027 a venda de uma fatia da Rumo, da Compass ou da Moove?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2027-03-15T18:00:00-03:00",
+   "crit": "Sim, se a Cosan informar por fato relevante ou comunicado ao mercado, até 31/03/2027, acordo assinado para vender participação na Rumo, Compass ou Moove. Não, caso contrário.",
+   "src": "Cosan (fatos relevantes na CVM)",
+   "desc": "Segundo a Reuters, as conversas com interessados ainda eram preliminares no fim de novembro.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/business/cosan-negocia-venda-de-participacoes-na-rumo-compass-e-moove-para-reduzir-divida/"
+    }
+   ]
+  },
+  {
+   "id": "d20261204-neg-2",
+   "cat": "Negócios",
+   "q": "Depois de subir 0,8% em dezembro, o querosene de aviação da Petrobras vai ficar mais barato em janeiro?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-30T18:00:00-03:00",
+   "crit": "Sim, se a Petrobras reduzir o preço médio de venda do QAV às distribuidoras no reajuste de janeiro de 2027, conforme dados oficiais da empresa. Não, se mantiver ou aumentar.",
+   "src": "Petrobras (preços do QAV)",
+   "desc": "O combustível é reajustado no início de cada mês e é um dos principais custos das companhias aéreas.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/petrobras-eleva-preco-medio-do-querosene-de-aviacao-para-distribuidoras-em-dezembro/"
+    }
+   ]
+  },
+  {
+   "id": "d20261204-esp-1",
+   "cat": "Esporte",
+   "q": "Quem leva Barcelona x Manchester City, em 8/12, pela fase de liga da Champions League?",
+   "outs": [
+    "Barcelona",
+    "Empate",
+    "Manchester City"
+   ],
+   "p": [
+    0.46,
+    0.22,
+    0.32
+   ],
+   "close": "2026-12-08T12:00:00-03:00",
+   "crit": "Vale o resultado ao fim do tempo regulamentar de Barcelona x Manchester City, em 08/12/2026, segundo a UEFA. Se o jogo não for disputado até 10/12, a pergunta será retirada.",
+   "src": "UEFA (resultado oficial da partida)",
+   "desc": "Na 6ª rodada, o time espanhol chega com 12 pontos e o inglês com 10.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/com-gol-de-gabriel-jesus-barcelona-goleia-o-sabah-pela-champions-league"
+    }
+   ]
+  },
+  {
+   "id": "d20261204-esp-2",
+   "cat": "Esporte",
+   "q": "Sem Rafael Guanaes para 2027, o Mirassol vai anunciar o novo técnico até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se o Mirassol anunciar oficialmente, até 31/12/2026, o técnico para a temporada 2027. Não, se não houver anúncio até essa data.",
+   "src": "Mirassol FC (site e canais oficiais)",
+   "desc": "O clube anunciou a saída do treinador após escapar do rebaixamento na última rodada.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/mirassol-anuncia-a-saida-do-tecnico-rafael-guanaes"
+    }
+   ]
+  },
+  {
+   "id": "d20261204-pol-1",
+   "cat": "Política",
+   "q": "Hugo Motta vai ser reeleito presidente da Câmara, em fevereiro de 2027, com 400 votos ou mais?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2027-01-29T18:00:00-03:00",
+   "crit": "Sim, se Hugo Motta for eleito presidente da Câmara na eleição da Mesa de fevereiro de 2027 com 400 votos ou mais. Não, se tiver menos votos ou não for eleito.",
+   "src": "Câmara dos Deputados (resultado da eleição da Mesa)",
+   "desc": "Partidos de campos diferentes já discutem o apoio ao atual presidente da Casa.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/centrao-recalcula-relacao-com-pl-de-olho-em-reeleicao-de-motta-e-alcolumbre"
+    }
+   ]
+  },
+  {
+   "id": "d20261204-pol-2",
+   "cat": "Política",
+   "q": "O Congresso vai concluir até 31/3/2027 a aprovação da medida provisória que cria o Ministério da Segurança Pública?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.2,
+    0.8
+   ],
+   "close": "2027-03-15T18:00:00-03:00",
+   "crit": "Sim, se a medida provisória que cria o Ministério da Segurança Pública, assinada em 03/12/2026, for aprovada pela Câmara e pelo Senado até 31/03/2027. Não, caso contrário.",
+   "src": "Congresso Nacional (tramitação da MP)",
+   "desc": "A medida foi assinada no dia da promulgação da emenda da Segurança Pública e precisa do aval do Legislativo.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/novo-ministro-da-seguranca-alckmin-defende-asfixia-do-dinheiro-do-crime"
+    }
+   ]
+  },
+  {
+   "id": "d20261204-eco-3",
+   "cat": "Economia",
+   "q": "Com o governo prometendo anunciar o novo pacote fiscal, o Congresso vai promulgar a PEC das medidas ainda em 2026?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.15,
+    0.85
+   ],
+   "close": "2026-12-18T12:00:00-03:00",
+   "crit": "Sim, se o Congresso Nacional promulgar até 31/12/2026 emenda constitucional resultante da PEC de ajuste das contas públicas apresentada em dezembro. Não, caso contrário.",
+   "src": "Congresso Nacional e Diário Oficial da União",
+   "desc": "Governo e comando do Congresso acertaram a apresentação do pacote, que inclui discussão sobre emendas e travas de gastos.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/novo-ajuste-fiscal-de-lula-pode-reduzir-emendas-e-impor-travas-a-gastos"
+    }
+   ]
+  },
+  {
+   "id": "d20261204-fin-3",
+   "cat": "Finanças",
+   "q": "Com o pacote fiscal esperado, o Ibovespa vai fechar a segunda-feira, 7/12, acima do fechamento de 4/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-07T09:00:00-03:00",
+   "crit": "Sim, se o Ibovespa fechar o pregão de 07/12/2026 acima do fechamento de 04/12/2026, segundo a B3. Não, se ficar igual ou abaixo.",
+   "src": "B3 (fechamento do Ibovespa)",
+   "desc": "A Bolsa vem de quedas enquanto os investidores aguardam as medidas para as contas públicas.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/lula-alcolumbre-e-motta-fazem-acordo-para-anunciar-ajuste-fiscal-na-sexta-feira/"
     }
    ]
   }
@@ -9075,6 +8912,38 @@
   "d20261130-esp-5": {
    "outcome": 0,
    "evidence": "https://www.flamengo.com.br/noticias/futebol/nota-oficial-saidas-de-jose-boto-leonardo-jardim-e-sua-comissao-tecnica"
+  },
+  "d20261125-esp-2": {
+   "outcome": 0,
+   "evidence": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2026?documento=Tabela+Detalhada"
+  },
+  "d20261130-esp-3": {
+   "outcome": 1,
+   "evidence": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2026?documento=Tabela+Detalhada"
+  },
+  "d20261129-eco-3": {
+   "outcome": 1,
+   "evidence": "https://biblioteca.ibge.gov.br/visualizacao/periodicos/2121/cnt_2026_3tri.pdf"
+  },
+  "d20261031-tec-2": {
+   "outcome": 0,
+   "evidence": "https://www.camara.leg.br/noticias/1325823-camara-conclui-votacao-do-projeto-que-regulamenta-concorrencia-de-mercados-digitais"
+  },
+  "d20261118-pol-3": {
+   "outcome": 0,
+   "evidence": "https://www.camara.leg.br/noticias/1325823-camara-conclui-votacao-do-projeto-que-regulamenta-concorrencia-de-mercados-digitais"
+  },
+  "d20261202-tec-1": {
+   "outcome": 0,
+   "evidence": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+  },
+  "d20261028-tec-2": {
+   "outcome": 0,
+   "evidence": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+  },
+  "d20261130-fin-1": {
+   "outcome": 0,
+   "evidence": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/indices/primeira-previa-da-carteira-do-ibovespa-b3-que-entra-em-vigor-em-janeiro-conta-com-78-ativos/"
   }
  },
  "withdrawn": [
