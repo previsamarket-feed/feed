@@ -8312,6 +8312,52 @@
      "url": "https://www.metropoles.com/colunas/igor-gadelha/alckmin-sera-ministro-da-seguranca-e-avalia-convidar-gakiya-para-secretario"
     }
    ]
+  },
+  {
+   "id": "d20261205-neg-3",
+   "cat": "Negócios",
+   "q": "Líder no varejo há três meses, o elétrico BYD Dolphin Mini vai ser de novo o carro mais vendido aos consumidores em dezembro?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-30T18:00:00-03:00",
+   "crit": "Sim, se no ranking de vendas no varejo de dezembro de 2026, com dados da Fenabrave, o BYD Dolphin Mini ficar em 1º lugar. Não, se outro modelo liderar.",
+   "src": "Fenabrave (emplacamentos de veículos)",
+   "desc": "Em novembro, o modelo liderou o varejo pelo terceiro mês seguido. O ranking de dezembro sai no começo de janeiro.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/carros/noticia/2026/12/05/byd-dolphin-mini-e-o-carro-mais-vendido-no-varejo-em-novembro.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261205-pol-6",
+   "cat": "Política",
+   "q": "Com o novo ministério em montagem, Lula vai receber o presidente do MDB, Baleia Rossi, até 11/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.8,
+    0.2
+   ],
+   "close": "2026-12-07T08:00:00-03:00",
+   "crit": "Sim, se a reunião entre Lula e Baleia Rossi ocorrer até 11/12/2026 e constar da agenda oficial ou for confirmada pela Presidência ou pelo MDB. Não, caso contrário.",
+   "src": "Agenda oficial da Presidência da República e comunicados do MDB",
+   "desc": "O presidente do MDB disse que se reunirá com Lula na próxima semana.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/04/presidente-do-mdb-diz-que-se-reunira-com-lula-na-proxima-semana.ghtml"
+    }
+   ]
   }
  ],
  "resolutions": {
