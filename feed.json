@@ -7896,6 +7896,52 @@
      "url": "https://www.metropoles.com/sao-paulo/zanin-vota-pela-inconstitucionalidade-de-escolas-civicos-militares-em-sp"
     }
    ]
+  },
+  {
+   "id": "d20261204-eco-6",
+   "cat": "Economia",
+   "q": "A pedido de entidades do agro, do comércio e dos transportes, o STF vai adiar o início da cobrança da CBS, o novo imposto da reforma tributária marcado para 2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.1,
+    0.9
+   ],
+   "close": "2026-12-09T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 houver decisão do STF que adie, no todo ou em parte, o início da cobrança da CBS previsto para 1º/1/2027. Não, se o pedido for negado ou não houver decisão nesse sentido até essa data.",
+   "src": "Supremo Tribunal Federal (STF)",
+   "desc": "CNA, CNC e CNT pediram o adiamento, e o ministro Dias Toffoli deu prazo para governo e Congresso se manifestarem.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/toffoli-pede-manifestacao-de-governo-e-congresso-sobre-adiamento-da-tributaria/"
+    }
+   ]
+  },
+  {
+   "id": "d20261204-esp-5",
+   "cat": "Esporte",
+   "q": "Depois de marcar 26 gols em 2026 e publicar uma despedida, Gabigol vai acertar a volta ao Santos para a temporada 2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2026-12-11T18:00:00-03:00",
+   "crit": "Sim, se até 31/1/2027 o Santos anunciar oficialmente que Gabigol jogará pelo clube em 2027, por empréstimo ou em definitivo. Não, se não houver esse anúncio até essa data.",
+   "src": "Comunicados oficiais do Santos e do Cruzeiro e BID da CBF",
+   "desc": "O empréstimo termina em dezembro e o atacante tem contrato com o Cruzeiro até o fim de 2028.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/em-fim-de-emprestimo-gabigol-faz-publicacao-em-tom-de-despedida-do-santos"
+    }
+   ]
   }
  ],
  "resolutions": {
