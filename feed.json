@@ -8358,6 +8358,56 @@
      "url": "https://g1.globo.com/politica/noticia/2026/12/04/presidente-do-mdb-diz-que-se-reunira-com-lula-na-proxima-semana.ghtml"
     }
    ]
+  },
+  {
+   "id": "d20261205-neg-4",
+   "cat": "Negócios",
+   "q": "Com o órgão ambiental do RJ exigindo a parada de três equipamentos, a licença para a usina da CSN em Volta Redonda seguir operando será aprovada até 11/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-07T18:00:00-03:00",
+   "crit": "Sim, se a Comissão Estadual de Controle Ambiental (CECA) do RJ aprovar até 11/12/2026, com ou sem condições, a licença ambiental da Usina Presidente Vargas. Não, se a votação for adiada para depois dessa data ou a licença for negada.",
+   "src": "CECA, Inea e Diário Oficial do Estado do Rio de Janeiro",
+   "desc": "A votação está prevista para 8/12; o acordo ambiental atual vence em 19/12.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/05/inea-descarta-fechamento-da-csn-mas-mantem-exigencia-de-parada-de-tres-equipamentos.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261205-esp-4",
+   "cat": "Esporte",
+   "q": "Na primeira pole da temporada, Isack Hadjar vai vencer o GP de Abu Dhabi neste domingo (6/12)?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2026-12-06T07:00:00-03:00",
+   "crit": "Sim, se Isack Hadjar for o vencedor da corrida principal do GP de Abu Dhabi de 2026 no resultado oficial da FIA/Fórmula 1. Não, se outro piloto vencer. Se a corrida não ocorrer até 13/12, a pergunta será retirada.",
+   "src": "FIA e Fórmula 1 (resultado oficial)",
+   "desc": "Desde 2015, quem larga na pole em Abu Dhabi tem vencido a prova.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/f1-isack-hadjar-conquista-a-pole-position-no-gp-de-abu-dabi-ultimo-do-ano"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/f1-pole-position-venceu-nas-ultimas-11-edicoes-do-gp-de-abu-dhabi"
+    }
+   ]
   }
  ],
  "resolutions": {
