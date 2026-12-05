@@ -8243,6 +8243,52 @@
      "url": "https://www.metropoles.com/colunas/milena-teixeira/liderancas-do-psb-devem-se-reunir-com-lula-na-semana-que-vem"
     }
    ]
+  },
+  {
+   "id": "d20261205-pol-4",
+   "cat": "Política",
+   "q": "Apontado como o nome mais forte, Bruno Funchal será anunciado até 31/12 para a equipe de Trabuco na Fazenda?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2026-12-06T12:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 Trabuco, o Ministério da Fazenda ou o governo anunciar oficialmente Bruno Funchal para um cargo na equipe do ministério. Não, caso contrário.",
+   "src": "Ministério da Fazenda, Presidência da República e Diário Oficial da União",
+   "desc": "O futuro ministro monta a equipe econômica que assume em janeiro.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/matheus-leitao/trabuco-define-equipe-no-fim-de-semana-e-funchal-segue-favorito"
+    }
+   ]
+  },
+  {
+   "id": "d20261205-esp-3",
+   "cat": "Esporte",
+   "q": "Rebaixado e com eleição no clube em 12/12, o Internacional vai anunciar o novo técnico até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.8,
+    0.2
+   ],
+   "close": "2026-12-11T20:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 o Internacional anunciar oficialmente um novo técnico do time principal masculino para 2027. Não, caso contrário.",
+   "src": "Sport Club Internacional (comunicado oficial)",
+   "desc": "Eduardo Baptista não segue no comando em 2027.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/eduardo-baptista-e-fabinho-soldado-nao-seguem-no-inter-apos-rebaixamento"
+    }
+   ]
   }
  ],
  "resolutions": {
