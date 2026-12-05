@@ -8289,6 +8289,29 @@
      "url": "https://www.metropoles.com/esportes/eduardo-baptista-e-fabinho-soldado-nao-seguem-no-inter-apos-rebaixamento"
     }
    ]
+  },
+  {
+   "id": "d20261205-pol-5",
+   "cat": "Política",
+   "q": "Cotado para o número 2 da Segurança Pública, o promotor Lincoln Gakiya será anunciado para um cargo no novo ministério até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se até 31/1/2027 o governo federal ou o futuro titular da pasta anunciar oficialmente, ou o Diário Oficial publicar, a escolha de Lincoln Gakiya para um cargo no Ministério da Segurança Pública. Não, caso contrário, inclusive se ele recusar.",
+   "src": "Diário Oficial da União e comunicados oficiais do governo federal",
+   "desc": "O nome é avaliado para a equipe de Geraldo Alckmin na nova pasta, e há relatos de resistência à escolha.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/igor-gadelha/alckmin-sera-ministro-da-seguranca-e-avalia-convidar-gakiya-para-secretario"
+    }
+   ]
   }
  ],
  "resolutions": {
