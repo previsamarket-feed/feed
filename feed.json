@@ -2,29 +2,6 @@
  "version": 1,
  "markets": [
   {
-   "id": "d20261020-tec-2",
-   "cat": "Tecnologia",
-   "q": "A Anatel aprovará o edital do leilão de 6G até 4 de dezembro de 2026?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.1,
-    0.9
-   ],
-   "close": "2026-12-04T18:00:00-03:00",
-   "crit": "Sim, se o conselho diretor da Anatel aprovar o edital do leilão de 6G até 04/12/2026, conforme ata, site ou Diário Oficial da União. Não, caso contrário.",
-   "src": "Anatel e Diário Oficial da União",
-   "desc": "O edital ainda não foi aprovado e não há data definida; a consulta pública vai até 23/10 e a Anatel prevê duas audiências antes da decisão final.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/colunas/neila-guimaraes/anatel-atropela-governo-e-tenta-desenhar-sozinha-leilao-bilionario-do-6g"
-    }
-   ]
-  },
-  {
    "id": "d20261020-pol-1",
    "cat": "Política",
    "q": "O Congresso Nacional aprovará o Orçamento de 2027 (PLOA) até 22/12/2026?",
@@ -7942,6 +7919,330 @@
      "url": "https://www.metropoles.com/esportes/em-fim-de-emprestimo-gabigol-faz-publicacao-em-tom-de-despedida-do-santos"
     }
    ]
+  },
+  {
+   "id": "d20261205-eco-1",
+   "cat": "Economia",
+   "q": "Com o Fed prestes a decidir os juros, a inflação ao consumidor nos EUA em 12 meses vai acelerar em novembro?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-07T23:00:00-03:00",
+   "crit": "Sim, se o CPI-U (sem ajuste sazonal) em 12 meses até novembro de 2026, divulgado pelo BLS, for maior que o de 12 meses até outubro. Não, se for igual ou menor. Sem divulgação até 31/12, a pergunta será retirada.",
+   "src": "U.S. Bureau of Labor Statistics (Consumer Price Index)",
+   "desc": "O índice de novembro sai neste mês e pesa nas expectativas sobre o rumo dos juros americanos.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/payroll-dos-eua-estagnacao-juros-fed/"
+    }
+   ]
+  },
+  {
+   "id": "d20261205-eco-2",
+   "cat": "Economia",
+   "q": "Depois de bandeira verde em dezembro, a conta de luz vai começar 2027 também sem cobrança extra em janeiro?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.88,
+    0.12
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se a Aneel anunciar bandeira tarifária verde para janeiro de 2027. Não, se anunciar bandeira amarela ou vermelha (patamar 1 ou 2).",
+   "src": "Aneel (bandeiras tarifárias)",
+   "desc": "A Aneel define mês a mês se há cobrança adicional na conta de luz.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/aneel-mantem-bandeira-verde-na-conta-de-luz-de-dezembro-sem-custo-extra"
+    }
+   ]
+  },
+  {
+   "id": "d20261205-fin-1",
+   "cat": "Finanças",
+   "q": "Com o dólar de volta aos R$ 5,70 e alta de 3,5% na semana, o Banco Central vai anunciar leilão de dólares até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-11T18:00:00-03:00",
+   "crit": "Sim, se entre 12/12 e 31/12/2026 o Banco Central anunciar leilão de venda de dólares à vista ou de linha (venda com compromisso de recompra). Rolagem de swaps cambiais não conta. Não, se não anunciar.",
+   "src": "Banco Central do Brasil (comunicados de câmbio)",
+   "desc": "Fim de ano costuma ter mais remessas ao exterior, e o câmbio está pressionado pela dúvida fiscal.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261205-fin-2",
+   "cat": "Finanças",
+   "q": "Com novo aumento de juros esperado, o Fed vai projetar que a taxa suba ainda mais em 2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-08T18:00:00-03:00",
+   "crit": "Sim, se nas projeções (SEP) da reunião de dezembro de 2026 a mediana da taxa de juros para o fim de 2027 for maior que a mediana para o fim de 2026. Não, se for igual ou menor, ou se não houver projeções.",
+   "src": "Federal Reserve (Summary of Economic Projections)",
+   "desc": "O banco central americano decide em 9/12 e publica as projeções dos dirigentes para os próximos anos.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/payroll-dos-eua-estagnacao-juros-fed/"
+    }
+   ]
+  },
+  {
+   "id": "d20261205-fin-3",
+   "cat": "Finanças",
+   "q": "Depois de cair para perto de US$ 50 mil com o temor sobre criptografia, o Bitcoin fechará 11/12 acima de US$ 50 mil?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-10T18:00:00-03:00",
+   "crit": "Sim, se o fechamento diário (23h59 UTC) do Bitcoin em 11/12/2026 for superior a US$ 50.000, conforme o histórico do CoinMarketCap ou, na falta dele, do CoinGecko. Não, se for igual ou inferior.",
+   "src": "CoinMarketCap ou CoinGecko (dados históricos)",
+   "desc": "A moeda perdeu força após alerta nos EUA sobre os riscos da IA e da computação quântica.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/bitcoin-estende-queda-com-temores-sobre-ia-e-computacao-quantica-abalando-mercados/"
+    }
+   ]
+  },
+  {
+   "id": "d20261205-tec-1",
+   "cat": "Tecnologia",
+   "q": "A TSMC, maior fabricante de chips do mundo, vai faturar mais em novembro do que em outubro, apesar das dúvidas sobre a IA?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2026-12-08T18:00:00-03:00",
+   "crit": "Sim, se a receita mensal consolidada da TSMC de novembro de 2026 for maior que a de outubro de 2026, em dólares de Taiwan, conforme o relatório mensal da empresa. Não, se for igual ou menor.",
+   "src": "TSMC (relatório mensal de receita, investor.tsmc.com)",
+   "desc": "A receita mensal da empresa é um termômetro da demanda por chips de inteligência artificial.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/business/trump-promove-fabrica-da-tsmc-enquanto-escandalo-da-nvidia-ofusca-aposta-em-ia/"
+    }
+   ]
+  },
+  {
+   "id": "d20261205-tec-2",
+   "cat": "Tecnologia",
+   "q": "Com o alerta sobre sua receita sacudindo as bolsas, a OpenAI vai tornar público o pedido de abertura de capital até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.12,
+    0.88
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se até 31/3/2027 um formulário S-1 (ou F-1) da OpenAI ficar disponível publicamente na SEC. Não, caso contrário; pedido confidencial ou declaração de intenção não contam.",
+   "src": "SEC (EDGAR) e comunicados da OpenAI",
+   "desc": "A dona do ChatGPT é uma das aberturas de capital mais aguardadas do setor de tecnologia.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/o-alerta-sobre-a-desaceleracao-da-openai-que-alimentou-a-venda-global-de-acoes-de-ia/"
+    }
+   ]
+  },
+  {
+   "id": "d20261205-neg-1",
+   "cat": "Negócios",
+   "q": "Depois de adiar duas vezes, a Casas Bahia vai publicar o balanço do 3º trimestre até 18/12, a nova data?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.88,
+    0.12
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se o Grupo Casas Bahia divulgar os resultados do 3º trimestre de 2026 na CVM ou no site de Relações com Investidores até 18/12/2026. Não, se não divulgar ou adiar para depois dessa data.",
+   "src": "CVM e Relações com Investidores do Grupo Casas Bahia",
+   "desc": "A empresa, em recuperação judicial, remarcou a divulgação de 10 para 18 de dezembro.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/casas-bahia-bhia3-adia-novamente-divulgacao-de-resultados-do-3o-trimestre/"
+    }
+   ]
+  },
+  {
+   "id": "d20261205-neg-2",
+   "cat": "Negócios",
+   "q": "Depois de queda de 1,7% em novembro, a produção de petróleo da PRIO vai voltar a subir em dezembro?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2026-12-30T18:00:00-03:00",
+   "crit": "Sim, se a produção média diária total da PRIO em dezembro de 2026, no relatório mensal da companhia, for maior que a de novembro de 2026. Não, se for igual ou menor.",
+   "src": "PRIO (dados operacionais mensais, RI e CVM)",
+   "desc": "A petroleira informa a produção no início de cada mês.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/prio-prio3-tem-baixa-de-17-na-producao-de-novembro/"
+    }
+   ]
+  },
+  {
+   "id": "d20261205-esp-1",
+   "cat": "Esporte",
+   "q": "Na estreia no Intercontinental, quem leva Palmeiras x Toluca, em 9/12, no tempo normal?",
+   "outs": [
+    "Palmeiras",
+    "Empate",
+    "Toluca"
+   ],
+   "p": [
+    0.58,
+    0.25,
+    0.17
+   ],
+   "close": "2026-12-08T23:00:00-03:00",
+   "crit": "Vale o resultado de Palmeiras x Toluca em 09/12/2026 após 90 minutos mais acréscimos (sem prorrogação e pênaltis), conforme a súmula da Fifa. Se o jogo não for disputado até 11/12, a pergunta será retirada.",
+   "src": "Fifa (Copa Intercontinental)",
+   "desc": "O campeão da Libertadores enfrenta o time mexicano em Doha.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/palmeiras-enfrenta-toluca-no-intercontinental-apos-titulo-da-libertadores"
+    }
+   ]
+  },
+  {
+   "id": "d20261205-esp-2",
+   "cat": "Esporte",
+   "q": "Rebaixado e sem Tite, o Botafogo vai anunciar o novo técnico até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2026-12-11T18:00:00-03:00",
+   "crit": "Sim, se o Botafogo anunciar oficialmente, até 31/12/2026, um novo técnico efetivo para o time principal masculino. Não, se não houver anúncio ou se houver apenas interino.",
+   "src": "Botafogo (comunicados oficiais)",
+   "desc": "O clube vai disputar a Série B em 2027 e trocou o comando após a queda.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/tite-e-demitido-do-botafogo-apos-rebaixamento-para-a-serie-b-do-brasileirao"
+    }
+   ]
+  },
+  {
+   "id": "d20261205-pol-1",
+   "cat": "Política",
+   "q": "Aprovada na Câmara, a PEC que leva a primeira infância para a Constituição passará no Senado até 22/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.12,
+    0.88
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se o Plenário do Senado aprovar em dois turnos, até 22/12/2026, a PEC sobre políticas para a primeira infância aprovada pela Câmara em dezembro. Não, caso contrário.",
+   "src": "Senado Federal (tramitação e Agência Senado)",
+   "desc": "O texto obriga o poder público a manter políticas para crianças de até seis anos.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/camara-aprova-pec-que-inclui-politicas-para-1a-infancia-na-constituicao"
+    }
+   ]
+  },
+  {
+   "id": "d20261205-pol-2",
+   "cat": "Política",
+   "q": "Indicado pelo PSD no lugar de André de Paula, Domingos Neto será anunciado ministro da Agricultura até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 o presidente da República ou o governo anunciar oficialmente Domingos Neto como ministro da Agricultura. Não, se outro nome for anunciado ou se não houver anúncio até a data.",
+   "src": "Presidência da República (Planalto) e Diário Oficial da União",
+   "desc": "A montagem do ministério do próximo mandato segue em negociação com os partidos.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/gustavo-zucchi/psd-olhou-para-camara-e-casa-civil-ao-decidir-trocar-indicado-a-agricultura"
+    }
+   ]
+  },
+  {
+   "id": "d20261205-pol-3",
+   "cat": "Política",
+   "q": "Na montagem do novo ministério, Lula vai receber o presidente do PSB, João Campos, até 11/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2026-12-07T08:00:00-03:00",
+   "crit": "Sim, se entre 7 e 11/12/2026 houver reunião presencial do presidente da República com João Campos, registrada na agenda oficial ou confirmada pela Presidência ou pelo PSB. Não, caso contrário.",
+   "src": "Presidência da República (agenda oficial) e PSB",
+   "desc": "O partido quer definir os espaços que terá no próximo governo.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/milena-teixeira/liderancas-do-psb-devem-se-reunir-com-lula-na-semana-que-vem"
+    }
+   ]
   }
  ],
  "resolutions": {
@@ -9136,6 +9437,62 @@
   "d20261130-fin-1": {
    "outcome": 0,
    "evidence": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/indices/primeira-previa-da-carteira-do-ibovespa-b3-que-entra-em-vigor-em-janeiro-conta-com-78-ativos/"
+  },
+  "d20261028-fin-2": {
+   "outcome": 0,
+   "evidence": "https://sisweb.tesouro.gov.br/apex/cosis/rleiloes/arquivos/todos/desc/historico-leiloes-todos.xls"
+  },
+  "d20261106-eco-4": {
+   "outcome": 1,
+   "evidence": "https://agenciagov.ebc.com.br/noticias/202612/superavit-brasileiro-ultrapassa-os-us-7-bilhoes-no-mes-de-novembro"
+  },
+  "d20261117-fin-2": {
+   "outcome": 1,
+   "evidence": "https://olinda.bcb.gov.br/olinda/servico/SPI/versao/v1/odata/PixLiquidadosAtual?$format=json&$top=30&$orderby=Data%20desc"
+  },
+  "d20261121-eco-2": {
+   "outcome": 0,
+   "evidence": "https://www.eia.gov/dnav/pet/hist/rbrted.htm"
+  },
+  "d20261126-neg-3": {
+   "outcome": 1,
+   "evidence": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/leilao-de-baterias-realizado-hoje-contrata-824-mw-em-baterias-e-preve-r-5-51-bilhoes-em-investimentos"
+  },
+  "d20261127-eco-1": {
+   "outcome": 1,
+   "evidence": "https://apisidra.ibge.gov.br/values/t/8888/n1/all/v/11601/p/last%203/c544/129314"
+  },
+  "d20261127-fin-1": {
+   "outcome": 0,
+   "evidence": "https://ptax.bcb.gov.br/ptax_internet/consultarUltimaCotacaoDolar.do"
+  },
+  "d20261127-fin-2": {
+   "outcome": 0,
+   "evidence": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+  },
+  "d20261129-pol-1": {
+   "outcome": 0,
+   "evidence": "https://www.argentina.gob.ar/noticias/el-presidente-milei-arribo-al-edificio-mercosur-y-fue-recibido-por-su-par-de-uruguay"
+  },
+  "d20261129-esp-4": {
+   "outcome": 0,
+   "evidence": "https://www.jfa.jp/nadeshikojapan/20261205/match_page.html"
+  },
+  "d20261130-tec-1": {
+   "outcome": 1,
+   "evidence": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+  },
+  "d20261201-esp-2": {
+   "outcome": 0,
+   "evidence": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/santos-fc-x-botafogo/832263"
+  },
+  "d20261201-pol-1": {
+   "outcome": 0,
+   "evidence": "https://www12.senado.leg.br/noticias/audios/2026/12/congresso-promulga-novas-regras-para-a-seguranca-publica"
+  },
+  "d20261202-pol-2": {
+   "outcome": 0,
+   "evidence": "https://www.argentina.gob.ar/noticias/el-presidente-milei-arribo-al-edificio-mercosur-y-fue-recibido-por-su-par-de-uruguay"
   }
  },
  "withdrawn": [
@@ -9183,6 +9540,7 @@
   "d20261105-eco-9",
   "d20261105-esp-9",
   "d20261116-tec-1",
-  "d20261126-pol-4"
+  "d20261126-pol-4",
+  "d20261020-tec-2"
  ]
 }
