@@ -8408,6 +8408,29 @@
      "url": "https://www.metropoles.com/esportes/f1-pole-position-venceu-nas-ultimas-11-edicoes-do-gp-de-abu-dhabi"
     }
    ]
+  },
+  {
+   "id": "d20261205-esp-5",
+   "cat": "Esporte",
+   "q": "Com Renato Gaúcho dizendo que quer o volante de volta, Arthur, hoje no Santos, será anunciado pelo Grêmio para 2027 até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se o Grêmio anunciar oficialmente, até 31/1/2027, a contratação de Arthur (por empréstimo ou em definitivo) para a temporada 2027. Não, se não houver anúncio oficial do clube até essa data.",
+   "src": "Grêmio (comunicado oficial) e BID da CBF",
+   "desc": "O volante saiu do Grêmio em junho de 2026 e acertou com o Santos em agosto. O técnico gremista declarou que gostaria de contar com ele em 2027; não há acordo anunciado.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/renato-gaucho-revela-que-deseja-contar-com-cebolinha-e-arthur-em-2027"
+    }
+   ]
   }
  ],
  "resolutions": {
