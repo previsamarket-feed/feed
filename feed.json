@@ -8431,6 +8431,198 @@
      "url": "https://www.metropoles.com/esportes/renato-gaucho-revela-que-deseja-contar-com-cebolinha-e-arthur-em-2027"
     }
    ]
+  },
+  {
+   "id": "d20261206-eco-1",
+   "cat": "Economia",
+   "q": "O IPCA de novembro, que o IBGE divulga nesta semana, ficará abaixo de 0,30%, depois de a prévia ter marcado 0,22%?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2026-12-08T18:00:00-03:00",
+   "crit": "Sim, se o IBGE divulgar, até 18/12/2026, IPCA de novembro de 2026 abaixo de 0,30% no mês. Não, se o resultado for de 0,30% ou mais.",
+   "src": "IBGE (SIDRA, IPCA)",
+   "desc": "A prévia da inflação de novembro (IPCA-15) ficou em 0,22%, abaixo do esperado, e o acumulado em 12 meses em 4,64%.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/ipca-15-previa-inflacao-ibge-novembro-2026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261206-eco-2",
+   "cat": "Economia",
+   "q": "Depois de o PIB encolher 0,4% no 3º trimestre, a projeção do Focus para o PIB de 2026 cairá no boletim de 14/12 em relação ao de 7/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-07T06:00:00-03:00",
+   "crit": "Sim, se a mediana do Focus para o PIB de 2026 no boletim divulgado em 14/12/2026 for menor que a do boletim de 7/12/2026. Não, se for igual ou maior.",
+   "src": "Banco Central do Brasil (Boletim Focus)",
+   "desc": "O PIB do 3º trimestre recuou 0,4%, e o Focus de 23/11 trazia alta de 1,70% para 2026.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/pib-terceiro-trimestre-2026-ibge-021226/"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-23112026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261206-fin-1",
+   "cat": "Finanças",
+   "q": "Com o Bitcoin em US$ 43,9 mil após cair 14% em 24 horas, ele fechará 18/12 acima de US$ 45 mil?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2026-12-07T10:00:00-03:00",
+   "crit": "Sim, se o fechamento diário (UTC) do Bitcoin em 18/12/2026 for acima de US$ 45.000 no CoinMarketCap. Não, se for igual ou abaixo.",
+   "src": "CoinMarketCap (histórico diário do Bitcoin)",
+   "desc": "O Bitcoin estava em US$ 43.926 em 5/12, longe da máxima histórica de US$ 126 mil.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/slug-bitcoin-cai-14-por-cento-24-horas-maxima-historica/"
+    }
+   ]
+  },
+  {
+   "id": "d20261206-fin-2",
+   "cat": "Finanças",
+   "q": "O petróleo Brent, que fechou a US$ 91,63 em 4/12, terminará 18/12 acima de US$ 90?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-07T10:00:00-03:00",
+   "crit": "Sim, se o contrato Brent de maior volume fechar em 18/12/2026 acima de US$ 90,00 o barril. Não, se fechar em US$ 90,00 ou menos.",
+   "src": "ICE Futures / EIA (preço spot do Brent)",
+   "desc": "O Brent recuou cerca de 1,4% na sexta, mas segue perto de US$ 92.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-04122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261206-tec-1",
+   "cat": "Tecnologia",
+   "q": "Depois de cair 7,8% com notícia de atraso no relatório trimestral, a Nvidia vai entregar o 10-Q à SEC até 18/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-07T12:00:00-03:00",
+   "crit": "Sim, se o 10-Q do trimestre mais recente da Nvidia constar no EDGAR da SEC até 18/12/2026. Não, caso contrário.",
+   "src": "SEC (EDGAR)",
+   "desc": "As ações caíram 7,81% em 4/12 após relato de que a empresa atrasaria o formulário.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/nasdaq-e-sp-500-caem-com-nvidia-apos-noticia-de-atraso-de-relatorio-trimestral/"
+    }
+   ]
+  },
+  {
+   "id": "d20261206-tec-2",
+   "cat": "Tecnologia",
+   "q": "Em meio à notícia de que a OpenAI ficou abaixo das metas de receita, ela terá pedido de IPO (formulário S-1) público na SEC até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.1,
+    0.9
+   ],
+   "close": "2026-12-14T18:00:00-03:00",
+   "crit": "Sim, se um S-1 da OpenAI constar publicamente no EDGAR da SEC até 31/12/2026. Não, caso contrário.",
+   "src": "SEC (EDGAR)",
+   "desc": "Segundo o WSJ, a empresa não bateu as metas internas do 4º trimestre; um IPO está em discussão.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/nasdaq-e-sp-500-caem-com-nvidia-apos-noticia-de-atraso-de-relatorio-trimestral/"
+    }
+   ]
+  },
+  {
+   "id": "d20261206-neg-1",
+   "cat": "Negócios",
+   "q": "Com a Meta lançando a IA Muse no Brasil, o Mercado Livre confirmará o bloqueio do acesso dela à plataforma até 18/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2026-12-09T12:00:00-03:00",
+   "crit": "Sim, se o Mercado Livre comunicar oficialmente, até 18/12/2026, que bloqueou ou bloqueia o acesso da IA Muse da Meta ao seu site. Não, caso contrário.",
+   "src": "Mercado Livre (comunicado ou posicionamento oficial)",
+   "desc": "A Amazon já bloqueia o acesso; o Mercado Livre disse que vai bloquear, e anúncios são cerca de 2/3 do EBIT estimado em 2026.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/como-a-ia-da-meta-pode-mexer-com-o-negocio-de-anuncios-do-mercado-livre/"
+    }
+   ]
+  },
+  {
+   "id": "d20261206-pol-1",
+   "cat": "Política",
+   "q": "A PEC do ajuste fiscal, que o governo prevê protocolar na segunda (7/12) com corte de até 30% em emendas impositivas, será protocolada no Senado até 11/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-06T22:00:00-03:00",
+   "crit": "Sim, se a PEC constar como protocolada no Senado Federal até 11/12/2026. Não, caso contrário.",
+   "src": "Senado Federal (tramitação de matérias)",
+   "desc": "O texto prevê gatilhos de contenção de despesas e revisão de fundos; a estimativa é de R$ 50 bi a R$ 80 bi.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/lula-aprova-pec-do-ajuste-fiscal-e-texto-deve-ser-protocolado-nesta-segunda"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/anuncio-de-novo-pacote-fiscal-do-governo-deve-acontecer-na-proxima-semana/"
+    }
+   ]
   }
  ],
  "resolutions": {
@@ -9681,6 +9873,110 @@
   "d20261202-pol-2": {
    "outcome": 0,
    "evidence": "https://www.argentina.gob.ar/noticias/el-presidente-milei-arribo-al-edificio-mercosur-y-fue-recibido-por-su-par-de-uruguay"
+  },
+  "d20261114-neg-2": {
+   "outcome": 1,
+   "evidence": "https://query1.finance.yahoo.com/v8/finance/chart/PETR4.SA?period1=1793000000&period2=1796600000&interval=1d"
+  },
+  "d20261118-neg-2": {
+   "outcome": 1,
+   "evidence": "https://query1.finance.yahoo.com/v8/finance/chart/VIVT3.SA?period1=1793000000&period2=1796600000&interval=1d"
+  },
+  "d20261119-neg-2": {
+   "outcome": 0,
+   "evidence": "https://query1.finance.yahoo.com/v8/finance/chart/VALE3.SA?period1=1793000000&period2=1796600000&interval=1d"
+  },
+  "d20261121-tec-1": {
+   "outcome": 0,
+   "evidence": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1793000000&period2=1796600000&interval=1d"
+  },
+  "d20261123-neg-4": {
+   "outcome": 1,
+   "evidence": "https://query1.finance.yahoo.com/v8/finance/chart/BRKM5.SA?period1=1793000000&period2=1796600000&interval=1d"
+  },
+  "d20261124-neg-2": {
+   "outcome": 0,
+   "evidence": "https://query1.finance.yahoo.com/v8/finance/chart/VALE3.SA?period1=1793000000&period2=1796600000&interval=1d"
+  },
+  "d20261130-neg-4": {
+   "outcome": 1,
+   "evidence": "https://query1.finance.yahoo.com/v8/finance/chart/MGLU3.SA?period1=1793000000&period2=1796600000&interval=1d"
+  },
+  "d20261115-tec-2": {
+   "outcome": 1,
+   "evidence": "https://www.heygotrade.com/en/news/tesla-tsla-stock-news-november-23-2026/"
+  },
+  "d20261117-tec-2": {
+   "outcome": 1,
+   "evidence": "https://www.heygotrade.com/id/news/saham-google-googl-naik-30-november-2026/"
+  },
+  "d20261118-fin-2": {
+   "outcome": 1,
+   "evidence": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-11272026-nid27112026/"
+  },
+  "d20261126-tec-1": {
+   "outcome": 0,
+   "evidence": "https://fool.com/investing/2026/12/04/why-spacex-stock-is-down-today"
+  },
+  "d20261127-pol-4": {
+   "outcome": 0,
+   "evidence": "https://www.periodicodeibiza.es/elecciones/2026/29n.html"
+  },
+  "d20261108-pol-1": {
+   "outcome": 1,
+   "evidence": "https://fenacon.org.br/noticias/escala-6x1-stf-mantem-cronograma-define-regras-transicao-acordos-convencoes/"
+  },
+  "d20261117-neg-1": {
+   "outcome": 1,
+   "evidence": "https://query1.finance.yahoo.com/v8/finance/chart/EMBJ3.SA?period1=1793000000&period2=1796600000&interval=1d"
+  },
+  "d20261118-tec-2": {
+   "outcome": 1,
+   "evidence": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1793000000&period2=1796600000&interval=1d"
+  },
+  "d20261119-tec-2": {
+   "outcome": 0,
+   "evidence": "https://query1.finance.yahoo.com/v8/finance/chart/META?period1=1793000000&period2=1796600000&interval=1d"
+  },
+  "d20261120-fin-2": {
+   "outcome": 0,
+   "evidence": "https://www.ibtimes.com.au/oil-prices-brent-weekly-gain-middle-east-attacks-opec-1879508"
+  },
+  "d20261121-neg-2": {
+   "outcome": 0,
+   "evidence": "https://query1.finance.yahoo.com/v8/finance/chart/BBDC4.SA?period1=1793000000&period2=1796600000&interval=1d"
+  },
+  "d20261124-tec-2": {
+   "outcome": 0,
+   "evidence": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1793000000&period2=1796600000&interval=1d"
+  },
+  "d20261116-fin-1": {
+   "outcome": 1,
+   "evidence": "https://www.dgabc.com.br/Noticia/4371162/ouro-fecha-dia-em-alta-robusta-e-avanca-na-semana-com-melhora-no-sentimento-e-fed-no-radar"
+  },
+  "d20261117-tec-1": {
+   "outcome": 0,
+   "evidence": "https://www.fool.com/investing/2026/11/27/anthropic-gets-a-blockbuster-ipo-take-two-gets-a-blockbuster-gta-vi-release/"
+  },
+  "d20261121-tec-2": {
+   "outcome": 0,
+   "evidence": "https://www.fool.com/investing/2026/11/28/here-s-why-the-real-bull-case-for-take-two-interactive-comes-after-the-launch-of-grand-theft-auto-vi-gta-6/"
+  },
+  "d20261123-tec-3": {
+   "outcome": 0,
+   "evidence": "https://www.fool.com/investing/2026/11/28/nvidia-is-headed-for-its-worst-month-since-april-2022-history-says-what-the-stock-usually-did-next/"
+  },
+  "d20261125-tec-1": {
+   "outcome": 1,
+   "evidence": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
+  },
+  "d20261119-fin-3": {
+   "outcome": 0,
+   "evidence": "https://timesbrasil.com.br/brasil/tesouro-direto-aciona-circuit-breaker-pela-4a-vez-na-semana-apos-anuncio-de-trabuco-na-fazenda/"
+  },
+  "d20261126-fin-4": {
+   "outcome": 1,
+   "evidence": "https://www.guairanews.com/2026/12/05/ibovespa-fechamento-4-dezembro-2026-queda-semana/"
   }
  },
  "withdrawn": [
