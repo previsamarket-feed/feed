@@ -8623,6 +8623,52 @@
      "url": "https://www.infomoney.com.br/politica/anuncio-de-novo-pacote-fiscal-do-governo-deve-acontecer-na-proxima-semana/"
     }
    ]
+  },
+  {
+   "id": "d20261206-pol-2",
+   "cat": "Política",
+   "q": "Com auditores cobrando nome da carreira, o governo vai anunciar um auditor fiscal de carreira como secretário da Receita Federal até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2026-12-12T12:00:00-03:00",
+   "crit": "Sim, se até 31/1/2027 o governo anunciar oficialmente como secretário especial da Receita Federal um auditor fiscal de carreira da Receita, conforme Diário Oficial ou comunicado do Ministério da Fazenda. Não, caso contrário.",
+   "src": "Diário Oficial da União e Ministério da Fazenda",
+   "desc": "O Sindifisco aprovou lista com três nomes de dentro do órgão; a escolha cabe ao próximo ministro e ao presidente.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/receita-federal-auditores-preparam-lista-triplice-para-levar-a-trabuco"
+    }
+   ]
+  },
+  {
+   "id": "d20261206-pol-3",
+   "cat": "Política",
+   "q": "Depois de defender no Conselhão, em 2023, juros menores e crédito mais barato, o futuro ministro da Fazenda, Luiz Carlos Trabuco, vai participar da reunião do Conselhão de quinta-feira (10/12)?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2026-12-10T08:00:00-03:00",
+   "crit": "Sim, se Luiz Carlos Trabuco constar como presente na reunião do Conselhão de 10/12/2026, segundo a Secretaria-Geral da Presidência ou o Planalto. Não, caso contrário.",
+   "src": "Secretaria-Geral da Presidência da República (Conselhão)",
+   "desc": "A presença foi confirmada pela secretária-executiva do colegiado antes da reunião.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/06/no-conselhao-de-lula-trabuco-defendeu-transformar-pobres-em-consumidores-e-criticou-custo-do-credito.ghtml"
+    }
+   ]
   }
  ],
  "resolutions": {
