@@ -8669,6 +8669,29 @@
      "url": "https://g1.globo.com/politica/noticia/2026/12/06/no-conselhao-de-lula-trabuco-defendeu-transformar-pobres-em-consumidores-e-criticou-custo-do-credito.ghtml"
     }
    ]
+  },
+  {
+   "id": "d20261206-pol-4",
+   "cat": "Política",
+   "q": "Depois de anunciar ao presidente Herzog que formou um governo minoritário de emergência, o opositor Eisenkot vai ter o voto de confiança aprovado pelo Parlamento de Israel até 13/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-07T09:00:00-03:00",
+   "crit": "Sim, se o Knesset (Parlamento de Israel) aprovar, em votação realizada entre 7 e 13/12/2026, o voto de confiança ao governo de Eisenkot, conforme o site oficial do Knesset. Não, se a votação não ocorrer nesse período ou o governo não obtiver a aprovação.",
+   "src": "Knesset (Parlamento de Israel), site oficial",
+   "desc": "O prazo legal para a sessão de confiança é de até 7 dias após a apresentação do governo ao plenário; o bloco de Eisenkot não tem maioria própria.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/mundo/rival-de-netanyahu-diz-ter-conseguido-formar-novo-governo-em-israel"
+    }
+   ]
   }
  ],
  "resolutions": {
