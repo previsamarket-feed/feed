@@ -8752,6 +8752,52 @@
      "url": "https://www.infomoney.com.br/mercados/fundo-do-mubadala-eleva-a-r8-por-acao-oferta-para-aumentar-fatia-na-kepler-weber/"
     }
    ]
+  },
+  {
+   "id": "d20261207-eco-3",
+   "cat": "Economia",
+   "q": "Depois de em 11 meses já vender mais frango ao exterior do que em todo 2025, o Brasil vai exportar em dezembro mais do que exportou em dezembro de 2025?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-30T18:00:00-03:00",
+   "crit": "Sim, se o balanço da ABPA mostrar volume exportado de carne de frango em dezembro de 2026 maior que o de dezembro de 2025. Não, se for igual ou menor. Vale o primeiro número divulgado pela entidade em janeiro de 2027.",
+   "src": "ABPA (Associação Brasileira de Proteína Animal)",
+   "desc": "O acumulado de janeiro a novembro já superou o ano de 2025 inteiro.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/07/frango-brasileiro-bate-recorde-de-exportacao.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261207-neg-4",
+   "cat": "Negócios",
+   "q": "Tesla e SpaceX encerraram as conversas de fusão: as duas empresas vão anunciar um acordo para se unir até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.1,
+    0.9
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se Tesla e SpaceX anunciarem oficialmente, até 31/3/2027, um acordo de fusão ou de compra de uma pela outra. Não, se não houver esse anúncio até a data.",
+   "src": "Comunicados da Tesla e da SpaceX e documentos entregues à SEC",
+   "desc": "As negociações terminaram sem acordo, segundo notícia de 7/12.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/negocios/noticia/2026/12/07/tesla-spacex-fusao.ghtml"
+    }
+   ]
   }
  ],
  "resolutions": {
