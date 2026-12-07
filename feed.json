@@ -8798,6 +8798,56 @@
      "url": "https://g1.globo.com/economia/negocios/noticia/2026/12/07/tesla-spacex-fusao.ghtml"
     }
    ]
+  },
+  {
+   "id": "d20261207-fin-4",
+   "cat": "Finanças",
+   "q": "O decreto que passa a cobrar IOF de aplicações hoje isentas, como LCI e LCA, anunciado no pacote fiscal, vai sair no Diário Oficial até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2026-12-09T12:00:00-03:00",
+   "crit": "Sim, se for publicado no Diário Oficial da União, até 31/12/2026, decreto que fixe alíquota de IOF acima de zero para LCI ou LCA. Não, se não houver essa publicação até a data.",
+   "src": "Diário Oficial da União",
+   "desc": "O governo confirmou a medida em 7/12, sem informar alíquota nem data do decreto.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/onde-investir/governo-confirma-iof-sobre-titulos-isentos-de-imposto-de-renda-como-lci-e-lca/"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/governo-iof-lci-lca"
+    }
+   ]
+  },
+  {
+   "id": "d20261207-neg-5",
+   "cat": "Negócios",
+   "q": "Em recuperação extrajudicial, com dívidas de quase US$ 11 bilhões, a Braskem vai entregar à Justiça o plano atualizado até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.87,
+    0.13
+   ],
+   "close": "2026-12-11T18:00:00-03:00",
+   "crit": "Sim, se a Braskem informar, em comunicado oficial, que protocolou em juízo até 31/12/2026 o plano atualizado de recuperação extrajudicial. Não, se não protocolar até a data.",
+   "src": "Fatos relevantes da Braskem (CVM e relações com investidores)",
+   "desc": "Em novembro, a empresa anunciou acordo preliminar com credores e pediu mais 20 dias úteis para apresentar o plano.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/braskem-anuncia-acordo-preliminar-com-credores-sobre-plano-de-reestruturacao/"
+    }
+   ]
   }
  ],
  "resolutions": {
