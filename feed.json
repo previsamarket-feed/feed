@@ -8702,6 +8702,56 @@
      "url": "https://www.metropoles.com/esportes/apos-copa-do-brasil-palmeiras-busca-titulo-inedito-do-intercontinental"
     }
    ]
+  },
+  {
+   "id": "d20261207-fin-3",
+   "cat": "Finanças",
+   "q": "Depois do recorde de 330,5 milhões de transações em 4/12, o Pix vai superar essa marca em 18/12, prazo da 2ª parcela do 13º salário?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-17T18:00:00-03:00",
+   "crit": "Sim, se as estatísticas do Banco Central mostrarem mais de 330,5 milhões de transações Pix em 18/12/2026. Não, se o total do dia for igual ou menor.",
+   "src": "Banco Central do Brasil (estatísticas do Pix)",
+   "desc": "O recorde anterior, de 319,7 milhões em 6/11, durou cerca de um mês.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/07/pix-bate-novo-recorde-e-registra-3305-milhoes-de-transacoes-em-um-dia.ghtml"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/banco-central-pix-bate-recorde-diario-com-3305-milhoes-de-operacoes"
+    }
+   ]
+  },
+  {
+   "id": "d20261207-neg-3",
+   "cat": "Negócios",
+   "q": "Com a oferta elevada para R$ 8 por ação, o fundo do Mubadala vai alcançar ao menos 20% da Kepler Weber (KEPL3) no leilão de 17/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-16T18:00:00-03:00",
+   "crit": "Sim, se comunicado oficial da Kepler Weber ou da B3 confirmar que a oferta teve adesão suficiente para o fundo chegar a pelo menos 20% do capital. Não, se o mínimo não for atingido, ou se a oferta for cancelada ou não tiver resultado até 31/12/2026.",
+   "src": "Kepler Weber (comunicados à CVM) e B3",
+   "desc": "Sem o mínimo de 20%, nenhuma ação é comprada. O preço anterior era de R$ 7,50.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/fundo-do-mubadala-eleva-a-r8-por-acao-oferta-para-aumentar-fatia-na-kepler-weber/"
+    }
+   ]
   }
  ],
  "resolutions": {
