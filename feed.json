@@ -163,33 +163,6 @@
    ]
   },
   {
-   "id": "d20261028-fin-2",
-   "cat": "Finanças",
-   "q": "O Tesouro vai voltar a fazer leilão de títulos prefixados até 6/11, depois de cancelar os da semana passada?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.55,
-    0.45
-   ],
-   "close": "2026-11-02T18:00:00-03:00",
-   "crit": "Sim, se o Tesouro Nacional realizar até 06/11/2026 ao menos um leilão ordinário de títulos prefixados (LTN ou NTN-F), conforme o Tesouro Transparente. Não, caso contrário.",
-   "src": "Tesouro Nacional (Tesouro Transparente, resultado dos leilões)",
-   "desc": "Na segunda de forte queda dos mercados, o Tesouro recomprou R$ 7,1 bilhões em prefixados e cancelou os leilões de prefixados e IPCA+ previstos para terça e quinta.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-26102026/"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-26102026/"
-    }
-   ]
-  },
-  {
    "id": "d20261028-tec-1",
    "cat": "Tecnologia",
    "q": "A Apple vai liberar o Apple Intelligence na China continental até 31/12/2026?",
@@ -1215,29 +1188,6 @@
    ]
   },
   {
-   "id": "d20261108-pol-1",
-   "cat": "Política",
-   "q": "Com empresários pedindo ao STF mais prazo para o fim da escala 6x1 e audiência de conciliação em 10/11, o Supremo concederá liminar para adiar a mudança até 30/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.15,
-    0.85
-   ],
-   "close": "2026-11-09T18:00:00-03:00",
-   "crit": "Sim, se até 30/11/2026 o STF (relator ou Plenário) conceder liminar que suspenda ou adie o calendário de implementação do fim da escala 6x1, conforme a consulta processual do STF. Não, caso contrário.",
-   "src": "Portal do STF (consulta processual e notícias do STF)",
-   "desc": "CNC e CNI questionaram o prazo da emenda no STF em 4/11; houve audiência marcada para 10/11.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/motta-pauta-projeto-de-lei-da-escala-6x1-para-semana-que-vem/"
-    }
-   ]
-  },
-  {
    "id": "d20261108-pol-2",
    "cat": "Política",
    "q": "O Congresso vai aprovar o Orçamento de 2027, com superávit primário previsto de R$ 73,2 bilhões, em sessão conjunta até 22/12?",
@@ -1714,29 +1664,6 @@
    ]
   },
   {
-   "id": "d20261115-tec-2",
-   "cat": "Tecnologia",
-   "q": "Em meio ao vaivém das big techs de Wall Street, a Tesla fechará 20/11 acima do fechamento de 13/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-18T18:00:00-03:00",
-   "crit": "Sim, se o preço de fechamento da ação TSLA na Nasdaq em 20/11/2026 for maior que o de 13/11/2026. Não, se for igual ou menor. Fonte: Nasdaq.",
-   "src": "Nasdaq (cotação de fechamento de TSLA)",
-   "desc": "A Nasdaq caiu 0,91% em 13/11 e as ações de tecnologia seguem oscilando.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-13112026/"
-    }
-   ]
-  },
-  {
    "id": "d20261115-fin-3",
    "cat": "Finanças",
    "q": "Com Bradesco e Itaú já com juros maiores no crédito imobiliário, a Caixa, dona de 68% do mercado, vai anunciar aumento da taxa do financiamento até 31/12?",
@@ -1948,102 +1875,6 @@
    ]
   },
   {
-   "id": "d20261117-fin-2",
-   "cat": "Finanças",
-   "q": "O Pix, que fez 6 anos com recorde de 319,7 milhões de transações em um dia, vai bater esse recorde de novo até 30/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.4,
-    0.6
-   ],
-   "close": "2026-11-18T18:00:00-03:00",
-   "crit": "Sim, se o Banco Central registrar, entre 19/11/2026 e 30/11/2026, um dia com mais de 319,7 milhões de transações Pix. Não, se nenhum dia do período superar esse número.",
-   "src": "Banco Central do Brasil (estatísticas do Pix)",
-   "desc": "O recorde anterior foi em 6/11/2026. A Black Friday (27/11) e a virada do mês costumam concentrar pagamentos.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/pix-completa-6-anos-com-1-bilhao-de-chaves-e-recorde-de-transacoes"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/minhas-financas/pix-faz-6-anos-e-ja-responde-por-mais-da-metade-dos-pagamentos-no-brasil/"
-    }
-   ]
-  },
-  {
-   "id": "d20261117-tec-1",
-   "cat": "Tecnologia",
-   "q": "Com GTA 6 chegando em 19/11, a Take-Two (TTWO) fechará 27/11 acima do fechamento de 18/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-18T12:00:00-03:00",
-   "crit": "Sim, se o fechamento da ação TTWO na Nasdaq em 27/11/2026 for maior que o fechamento de 18/11/2026. Não, se for igual ou menor. Se 27/11 não tiver pregão, vale o último fechamento disponível até essa data.",
-   "src": "Nasdaq (cotações históricas de TTWO)",
-   "desc": "O lançamento do jogo mais esperado da década está marcado para 19/11; a pergunta compara o papel da dona do jogo antes e depois da estreia.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/business/global/treze-anos-de-espera-por-que-gta-6-virou-um-fenomeno-que-une-tres-geracoes/"
-    }
-   ]
-  },
-  {
-   "id": "d20261117-tec-2",
-   "cat": "Tecnologia",
-   "q": "Com a Câmara votando a regulação das big techs, a Alphabet (GOOGL) fechará 27/11 acima do fechamento de 16/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.52,
-    0.48
-   ],
-   "close": "2026-11-18T12:00:00-03:00",
-   "crit": "Sim, se o fechamento da ação GOOGL na Nasdaq em 27/11/2026 for maior que o fechamento de 16/11/2026. Não, se for igual ou menor. Se 27/11 não tiver pregão, vale o último fechamento disponível até essa data.",
-   "src": "Nasdaq (cotações históricas de GOOGL)",
-   "desc": "O projeto que regula economicamente as grandes plataformas digitais estava na pauta da Câmara em 17/11.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/camara-relator-pressiona-oposicao-para-votar-pl-das-big-techs-hoje-17-11"
-    }
-   ]
-  },
-  {
-   "id": "d20261117-neg-1",
-   "cat": "Negócios",
-   "q": "Depois de saltar 9,3% com o balanço do 3º tri e bater recorde, a Embraer (EMBJ3) fechará 27/11 acima do fechamento de 16/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-18T12:00:00-03:00",
-   "crit": "Sim, se o fechamento de EMBJ3 na B3 em 27/11/2026 for maior que o fechamento de 16/11/2026. Não, se for igual ou menor.",
-   "src": "B3 (cotações históricas de EMBJ3)",
-   "desc": "A fabricante de aviões divulgou resultado acima do previsto e projeções positivas, e a ação renovou máximas.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/embraer-embj3-analise-resultados-terceiro-trimestre-2026/"
-    }
-   ]
-  },
-  {
    "id": "d20261117-neg-2",
    "cat": "Negócios",
    "q": "Depois de saltar 15% mesmo com lucro ajustado 68% menor, a Hapvida (HAPV3) fechará 27/11 acima do fechamento de 16/11?",
@@ -2113,29 +1944,6 @@
    ]
   },
   {
-   "id": "d20261118-fin-2",
-   "cat": "Finanças",
-   "q": "Com as dúvidas sobre o ritmo da IA em Wall Street, o S&P 500 fechará 27/11 acima do fechamento de 18/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.55,
-    0.45
-   ],
-   "close": "2026-11-18T12:00:00-03:00",
-   "crit": "Sim, se o fechamento do índice S&P 500 em 27/11/2026 for maior que o fechamento de 18/11/2026. Não, se for igual ou menor.",
-   "src": "S&P Dow Jones Indices (fechamento diário do S&P 500)",
-   "desc": "A Nvidia divulgou balanço na noite de 17/11 com receita de US$ 115,8 bilhões, num momento de dúvidas dos investidores sobre os gastos com IA.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/nvidia-divulga-balanco-cercada-por-duvidas-sobre-expansao-da-ia-e-sucessao-de-ceo/"
-    }
-   ]
-  },
-  {
    "id": "d20261118-tec-1",
    "cat": "Tecnologia",
    "q": "Com 8 indicações ao The Game Awards 2026, GTA VI será eleito o Jogo do Ano na cerimônia de 10/12?",
@@ -2159,29 +1967,6 @@
    ]
   },
   {
-   "id": "d20261118-tec-2",
-   "cat": "Tecnologia",
-   "q": "Depois de a Nvidia projetar receita de US$ 130 bilhões para o próximo trimestre, a ação NVDA fechará 27/11 acima do fechamento de 18/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-18T12:00:00-03:00",
-   "crit": "Sim, se o fechamento de NVDA na Nasdaq em 27/11/2026 for maior que o fechamento de 18/11/2026. Não, se for igual ou menor.",
-   "src": "Nasdaq (cotações históricas de NVDA)",
-   "desc": "No balanço de 17/11 a Nvidia informou receita de US$ 115,8 bilhões no trimestre e projetou cerca de US$ 130 bilhões para o seguinte.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/nvidia-apresenta-projecao-otimista-em-seu-primeiro-balanco-desde-a-saida-de-huang/"
-    }
-   ]
-  },
-  {
    "id": "d20261118-neg-1",
    "cat": "Negócios",
    "q": "Depois de lucrar R$ 246 milhões no 3º trimestre e cancelar a projeção de receita, a Renner (LREN3) fechará 27/11 acima do fechamento de 18/11?",
@@ -2201,29 +1986,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/lojas-renner-lren3-resultados-terceiro-trimestre-2026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261118-neg-2",
-   "cat": "Negócios",
-   "q": "Depois de lucrar R$ 2,46 bilhões no 3º trimestre, alta de 30%, a Vivo (VIVT3) fechará 27/11 acima do fechamento de 18/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-18T12:00:00-03:00",
-   "crit": "Sim, se o fechamento de VIVT3 na B3 em 27/11/2026 for maior que o fechamento de 18/11/2026. Não, se for igual ou menor.",
-   "src": "B3 (cotações históricas de VIVT3)",
-   "desc": "A Telefônica Brasil, dona da Vivo, teve lucro de R$ 2,46 bilhões no 3º trimestre de 2026, alta anual de 30%.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/telefonica-brasil-vivt3-dona-da-vivo-resultados-terceiro-trimestre-2026/"
     }
    ]
   },
@@ -2393,29 +2155,6 @@
    ]
   },
   {
-   "id": "d20261119-tec-2",
-   "cat": "Tecnologia",
-   "q": "Com Google, Amazon, Meta e Microsoft prometendo cerca de US$ 650 bilhões em IA, a Meta (META) fechará 27/11 acima do fechamento de 18/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-20T10:00:00-03:00",
-   "crit": "Sim, se o fechamento de META na Nasdaq em 27/11/2026 for superior ao de 18/11/2026. Não, se for igual ou inferior.",
-   "src": "Nasdaq (cotações históricas de META)",
-   "desc": "As big techs aceleram investimentos em IA e o mercado oscila com dúvidas sobre o retorno.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/google-amazon-meta-e-microsoft-investirao-us-650-bi-com-corrida-intensa-por-ia/"
-    }
-   ]
-  },
-  {
    "id": "d20261119-neg-1",
    "cat": "Negócios",
    "q": "Depois de uma semana de pressão sobre os bancos, o Itaú (ITUB4) fechará 27/11 acima do fechamento de 18/11?",
@@ -2435,52 +2174,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/bbas3-afunda-petr4-tenta-reacao-e-o-que-esperar-de-itub4-e-vale3/"
-    }
-   ]
-  },
-  {
-   "id": "d20261119-neg-2",
-   "cat": "Negócios",
-   "q": "Com a Vale superando a Petrobras em novembro, a VALE3 terá alta maior que a PETR4 entre 30/10 e 27/11?",
-   "outs": [
-    "Sim, VALE3 sobe mais (ou cai menos)",
-    "Não, PETR4 sobe mais (ou cai menos)"
-   ],
-   "p": [
-    0.6,
-    0.4
-   ],
-   "close": "2026-11-20T10:00:00-03:00",
-   "crit": "Sim, se a variação do fechamento de VALE3 entre 30/10 e 27/11/2026 (cotação sem ajuste de proventos) for maior que a de PETR4. Não, se for igual ou menor.",
-   "src": "B3 (cotações históricas de VALE3 e PETR4)",
-   "desc": "As duas maiores empresas da Bolsa seguem caminhos opostos: minério em recuperação e petróleo em queda.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/vale-vale3-supera-petrobras-petr4-novembro-2026-jogo-virou-gigantes-da-bolsa-brasileira/"
-    }
-   ]
-  },
-  {
-   "id": "d20261119-fin-3",
-   "cat": "Finanças",
-   "q": "Depois de suspender os prefixados e o IPCA+ em 19/11 com os juros disparando, o Tesouro Direto vai interromper de novo a negociação desses títulos em algum pregão até 27/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.55,
-    0.45
-   ],
-   "close": "2026-11-20T08:00:00-03:00",
-   "crit": "Sim, se, em qualquer dia útil entre 20/11/2026 e 27/11/2026, o Tesouro Nacional suspender a negociação dos títulos prefixados e/ou IPCA+ no Tesouro Direto por volatilidade, conforme aviso na plataforma ou comunicado do Tesouro. Não, se nesse período não houver nova suspensão.",
-   "src": "Tesouro Nacional (comunicados do Tesouro Direto)",
-   "desc": "Na quinta (19), só o Tesouro Reserva e o Tesouro Selic ficaram disponíveis depois de uma disparada das taxas, com o Prefixado 2029 acima de 15% ao ano.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/onde-investir/juros-disparam-e-tesouro-direto-suspende-negociacao-de-prefixados-e-ipca/"
     }
    ]
   },
@@ -8692,6 +8385,323 @@
      "url": "https://www.metropoles.com/mundo/rival-de-netanyahu-diz-ter-conseguido-formar-novo-governo-em-israel"
     }
    ]
+  },
+  {
+   "id": "d20261207-eco-1",
+   "cat": "Economia",
+   "q": "O IBGE vai mostrar queda nas vendas do comércio varejista de outubro, na Pesquisa Mensal de Comércio desta terça (8/12), como o mercado projeta (-0,5%)?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.68,
+    0.32
+   ],
+   "close": "2026-12-08T07:00:00-03:00",
+   "crit": "Sim, se a variação mensal do volume de vendas do comércio varejista em outubro/2026 (série com ajuste sazonal), divulgada pelo IBGE em 8/12/2026, for negativa. Não, se for 0,0% ou positiva.",
+   "src": "IBGE (Pesquisa Mensal de Comércio, outubro/2026)",
+   "desc": "O mercado projeta recuo de 0,5% sobre setembro, num cenário de juros altos e atividade mais fraca; o PIB do 3º trimestre encolheu 0,4%.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/calendario-economico-decisao-de-juros-no-brasil-e-nos-eua-e-destaque-da-semana/"
+    }
+   ]
+  },
+  {
+   "id": "d20261207-eco-2",
+   "cat": "Economia",
+   "q": "O IBC-Br, prévia do PIB do Banco Central, vai crescer 0,5% ou mais em outubro, no dado de sexta (11/12), depois da queda do PIB no 3º trimestre?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-11T07:00:00-03:00",
+   "crit": "Sim, se o IBC-Br com ajuste sazonal de outubro/2026, na primeira divulgação do Banco Central em 11/12/2026, mostrar variação mensal igual ou superior a +0,5%. Não, se for inferior.",
+   "src": "Banco Central do Brasil (IBC-Br, outubro/2026)",
+   "desc": "A projeção de mercado é de alta de 0,5% sobre setembro; o indicador costuma divergir do PIB oficial do IBGE.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/calendario-economico-decisao-de-juros-no-brasil-e-nos-eua-e-destaque-da-semana/"
+    }
+   ]
+  },
+  {
+   "id": "d20261207-fin-1",
+   "cat": "Finanças",
+   "q": "O Fed vai elevar os juros dos EUA na decisão de quarta (9/12), mesmo com a Casa Branca pedindo publicamente um corte?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.82,
+    0.18
+   ],
+   "close": "2026-12-09T12:00:00-03:00",
+   "crit": "Sim, se o comunicado do FOMC de 9/12/2026 anunciar aumento da meta da taxa de juros dos fundos federais. Não, se a taxa for mantida ou reduzida.",
+   "src": "Federal Reserve (comunicado do FOMC)",
+   "desc": "Ampla maioria do mercado espera alta de 0,25 ponto percentual, em meio a pressão política por juros menores.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-no-inicio-de-semana-marcada-por-decisao-do-fed/"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/calendario-economico-decisao-de-juros-no-brasil-e-nos-eua-e-destaque-da-semana/"
+    }
+   ]
+  },
+  {
+   "id": "d20261207-fin-2",
+   "cat": "Finanças",
+   "q": "Depois de quatro quedas seguidas, com fechamento perto de 170,3 mil pontos em 4/12, o Ibovespa fechará 18/12 acima de 175 mil pontos?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2026-12-18T09:00:00-03:00",
+   "crit": "Sim, se o fechamento oficial do Ibovespa em 18/12/2026 for superior a 175.000 pontos. Não, se for igual ou inferior, ou se não houver pregão.",
+   "src": "B3 (fechamento oficial do Ibovespa)",
+   "desc": "O índice caiu de cerca de 178,3 mil para 170,3 mil pontos em quatro pregões, com o mercado de olho no pacote fiscal e nas decisões de juros.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/novo-pacote-fiscal-focus-pib-europa-071222026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261207-tec-1",
+   "cat": "Tecnologia",
+   "q": "Na semana de balanços das empresas de IA, a Broadcom vai divulgar lucro por ação ajustado acima de US$ 3,45 no 4º trimestre fiscal, na quarta (9/12)?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.68,
+    0.32
+   ],
+   "close": "2026-12-09T12:00:00-03:00",
+   "crit": "Sim, se o lucro por ação ajustado (non-GAAP) do 4º trimestre fiscal de 2026, no comunicado de resultados da Broadcom de 9/12/2026, for superior a US$ 3,45. Não, se for igual ou inferior.",
+   "src": "Broadcom (comunicado de resultados, relações com investidores)",
+   "desc": "US$ 3,45 é a estimativa média de analistas; o resultado sai após o fechamento do mercado americano.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-no-inicio-de-semana-marcada-por-decisao-do-fed/"
+    }
+   ]
+  },
+  {
+   "id": "d20261207-tec-2",
+   "cat": "Tecnologia",
+   "q": "Depois de cair 7,8% e fechar a US$ 138,81 em 4/12, com a notícia sobre atraso no relatório trimestral, a Nvidia (NVDA) fechará 18/12 acima desse valor?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-18T10:00:00-03:00",
+   "crit": "Sim, se o fechamento oficial de NVDA em 18/12/2026 for superior a US$ 138,81 (fechamento de 4/12/2026). Não, se for igual ou inferior.",
+   "src": "Nasdaq (cotação histórica de NVDA)",
+   "desc": "A queda de 4/12 veio após a notícia de que a empresa deve atrasar o formulário 10-Q à SEC.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/nasdaq-e-sp-500-caem-com-nvidia-apos-noticia-de-atraso-de-relatorio-trimestral/"
+    }
+   ]
+  },
+  {
+   "id": "d20261207-neg-1",
+   "cat": "Negócios",
+   "q": "Os Correios, em crise financeira, vão assinar até 31/1/2027 o contrato de R$ 538,3 milhões para comprar até 63 mil computadores da Daten Tecnologia?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2027-01-15T18:00:00-03:00",
+   "crit": "Sim, se o contrato com a Daten Tecnologia para a compra dos computadores for assinado até 31/1/2027, conforme extrato publicado no Diário Oficial da União ou comunicado dos Correios. Não, se não houver assinatura até essa data ou se a licitação for cancelada.",
+   "src": "Diário Oficial da União e comunicados dos Correios",
+   "desc": "A compra, estimada em mais de meio bilhão de reais, vem de licitação aberta em junho; a estatal renegocia o valor com a vencedora.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/manoela-alcantara/em-crise-correios-negociam-compra-de-ate-63-mil-pcs-por-r-538-milhoes"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/manoela-alcantara/correios-insistiram-em-negocio-de-r-538-milhoes-apos-firma-pedir-para-sair"
+    }
+   ]
+  },
+  {
+   "id": "d20261207-neg-2",
+   "cat": "Negócios",
+   "q": "O Costco vai divulgar lucro por ação acima de US$ 4,88 no 1º trimestre fiscal, em resultado previsto para quinta (10/12)?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2026-12-10T12:00:00-03:00",
+   "crit": "Sim, se o lucro por ação diluído do 1º trimestre fiscal de 2027 divulgado no comunicado de resultados do Costco em 10/12/2026 for superior a US$ 4,88. Não, se for igual ou inferior. Se a divulgação ocorrer depois de 11/12/2026, a pergunta será retirada.",
+   "src": "Costco Wholesale (comunicado de resultados, relações com investidores)",
+   "desc": "US$ 4,88 é a estimativa média de analistas; o varejista aparece entre os balanços da semana nos EUA.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-no-inicio-de-semana-marcada-por-decisao-do-fed/"
+    }
+   ]
+  },
+  {
+   "id": "d20261207-esp-1",
+   "cat": "Esporte",
+   "q": "Quem leva Arsenal x Real Madrid, em 9/12, pela fase de liga da Champions, com o Real líder (15 pontos) e o Arsenal em 7º (11)?",
+   "outs": [
+    "Arsenal",
+    "Empate",
+    "Real Madrid"
+   ],
+   "p": [
+    0.37,
+    0.27,
+    0.36
+   ],
+   "close": "2026-12-09T16:00:00-03:00",
+   "crit": "Vence a opção do resultado no tempo regulamentar (90 minutos mais acréscimos), conforme a súmula oficial da UEFA. Se o jogo não for realizado até 11/12/2026, a pergunta será retirada.",
+   "src": "UEFA (resultado oficial da partida)",
+   "desc": "Jogo da 6ª rodada, no Emirates, às 17h de Brasília; o Real chega com cinco vitórias em cinco jogos.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/rodada-da-champions-league-termina-com-real-madrid-lider-veja-resultados"
+    }
+   ]
+  },
+  {
+   "id": "d20261207-esp-2",
+   "cat": "Esporte",
+   "q": "Flamengo, campeão brasileiro, ou Palmeiras, campeão da Libertadores e da Copa do Brasil: quem leva a Supercopa Rei de 24/1/2027?",
+   "outs": [
+    "Flamengo",
+    "Palmeiras"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2027-01-23T12:00:00-03:00",
+   "crit": "Vence a opção do time declarado campeão da Supercopa Rei 2027 pela CBF, incluindo prorrogação e pênaltis, se houver. Se a final não for disputada até 31/1/2027, a pergunta será retirada.",
+   "src": "CBF (súmula e resultado oficial da Supercopa Rei)",
+   "desc": "A Supercopa Rei é jogo único; o Palmeiras garantiu a vaga ao vencer o Grêmio por 2 a 1 na final da Copa do Brasil.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/campeao-da-copa-do-brasil-palmeiras-enfrentara-o-flamengo-na-supercopa-rei"
+    }
+   ]
+  },
+  {
+   "id": "d20261207-pol-1",
+   "cat": "Política",
+   "q": "A PEC do ajuste fiscal, que liga o gasto à evolução da dívida e tem impacto de até R$ 80 bilhões, terá votação em plenário (Senado ou Câmara) até 22/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.22,
+    0.78
+   ],
+   "close": "2026-12-14T18:00:00-03:00",
+   "crit": "Sim, se o plenário do Senado ou da Câmara votar (aprovando ou rejeitando), em primeiro turno, a PEC do ajuste fiscal do governo até 22/12/2026, conforme os sites do Senado ou da Câmara. Não, se não houver votação em plenário até essa data, inclusive se a PEC não for protocolada.",
+   "src": "Senado Federal e Câmara dos Deputados (tramitação da PEC)",
+   "desc": "O governo apresentou o pacote em 7/12, com previsão de envio ao Senado; o Congresso tem outras pendências antes do recesso.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/congresso-tem-ao-menos-17-pendencias-proximo-ao-recesso-veja-as-principais"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/novo-pacote-fiscal-focus-pib-europa-071222026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261207-pol-2",
+   "cat": "Política",
+   "q": "A Lei de Resgate Econômico da Colômbia, que sobe de 35% para 40% o Imposto de Renda das maiores empresas, será aprovada nos plenários do Senado e da Câmara até 20/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-14T18:00:00-03:00",
+   "crit": "Sim, se os plenários do Senado e da Câmara dos Representantes da Colômbia aprovarem o texto final da Lei de Resgate Econômico até 20/12/2026, conforme o site do Congresso colombiano. Não, se algum plenário não aprovar até essa data.",
+   "src": "Congreso de la República de Colombia (tramitação do projeto)",
+   "desc": "O projeto passou em 4/12 pelas comissões econômicas conjuntas e ainda precisa dos plenários das duas Casas antes da sanção.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mundo/colombia-governo-espriella-avanca-com-imposto-de-40-sobre-lucro-de-grandes-empresas/"
+    }
+   ]
+  },
+  {
+   "id": "d20261207-esp-3",
+   "cat": "Esporte",
+   "q": "Depois de levar a Copa do Brasil, o Palmeiras vai chegar à final da Copa Intercontinental, de 16/12, contra o PSG?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2026-12-09T12:00:00-03:00",
+   "crit": "Sim, se o Palmeiras vencer o Toluca (9/12) e o Mamelodi Sundowns (12/12) e for confirmado como finalista da Copa Intercontinental da Fifa 2026, conforme a Fifa. Não, se for eliminado em alguma fase.",
+   "src": "Fifa (resultados oficiais da Copa Intercontinental)",
+   "desc": "O time brasileiro entra na fase Derbi das Américas, contra o Toluca, e o PSG já está na decisão.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/palmeiras-enfrenta-toluca-no-intercontinental-apos-titulo-da-libertadores"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/apos-copa-do-brasil-palmeiras-busca-titulo-inedito-do-intercontinental"
+    }
+   ]
   }
  ],
  "resolutions": {
@@ -10046,6 +10056,30 @@
   "d20261126-fin-4": {
    "outcome": 1,
    "evidence": "https://www.guairanews.com/2026/12/05/ibovespa-fechamento-4-dezembro-2026-queda-semana/"
+  },
+  "d20261108-esp-6": {
+   "outcome": 0,
+   "evidence": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/palmeiras-e-penta-da-copa-do-brasil"
+  },
+  "d20261111-esp-2": {
+   "outcome": 0,
+   "evidence": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/palmeiras-e-penta-da-copa-do-brasil"
+  },
+  "d20261121-esp-3": {
+   "outcome": 0,
+   "evidence": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/palmeiras-e-penta-da-copa-do-brasil"
+  },
+  "d20261203-esp-3": {
+   "outcome": 1,
+   "evidence": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/palmeiras-e-penta-da-copa-do-brasil"
+  },
+  "d20261129-esp-2": {
+   "outcome": 1,
+   "evidence": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+  },
+  "d20261205-esp-4": {
+   "outcome": 1,
+   "evidence": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
   }
  },
  "withdrawn": [
