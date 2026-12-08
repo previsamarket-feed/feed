@@ -8270,6 +8270,79 @@
      "url": "https://g1.globo.com/mundo/noticia/2026/12/07/eua-preparam-suspensao-de-ajuda-a-ucrania-e-retirada-de-tropas-da-europa-em-caso-de-shutdown-diz-jornal.ghtml"
     }
    ]
+  },
+  {
+   "id": "d20261208-pol-4",
+   "cat": "Política",
+   "q": "O Senado vai aprovar até 22/12 o projeto que impõe regras aos bancos para recusar conta ou crédito a políticos?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2026-12-08T13:00:00-03:00",
+   "crit": "Sim, se o plenário do Senado aprovar o PL 2.720/2023, com ou sem mudanças, até 22/12/2026. Não, se o projeto for rejeitado, adiado ou não for aprovado pelo plenário até essa data.",
+   "src": "Senado Federal (senado.leg.br)",
+   "desc": "O projeto, já aprovado pela Câmara, está na pauta do plenário do Senado desta terça.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/senado-analisa-nesta-3a-punicao-a-bancos-por-discriminacao-contra-politicos"
+    },
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/07/entidades-alertam-que-projeto-criminaliza-fechamento-de-contas-de-qualquer-pessoa-investigada-nao-so-de-politicos.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261208-esp-4",
+   "cat": "Esporte",
+   "q": "Na decisão em Pipeline, no Havaí, com outros brasileiros na briga, Gabriel Medina vai ser o campeão mundial de surfe de 2026?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-08T14:00:00-03:00",
+   "crit": "Sim, se a World Surf League declarar Gabriel Medina campeão mundial masculino de 2026 ao fim da etapa de Pipeline. Não, se o título for de outro surfista.",
+   "src": "World Surf League (worldsurfleague.com)",
+   "desc": "A última etapa do circuito tem janela de 8 a 20/12 e define o título.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/wsl-gabriel-medina-vence-italo-ferreira-e-vai-a-final-em-peniche"
+    }
+   ]
+  },
+  {
+   "id": "d20261208-esp-5",
+   "cat": "Esporte",
+   "q": "Com o presidente do Peñarol reforçando o desejo de contratá-lo, De La Cruz vai trocar o Flamengo pelo clube uruguaio até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.15,
+    0.85
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se o Peñarol ou o Flamengo anunciar oficialmente, até 31/3/2027, a ida de De La Cruz para o Peñarol, em definitivo ou por empréstimo. Não, se não houver esse anúncio até a data.",
+   "src": "Comunicados oficiais do Peñarol e do Flamengo",
+   "desc": "O interesse foi manifestado publicamente pelo clube uruguaio.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/presidente-do-penarol-reforca-desejo-de-contratar-de-la-cruz-do-flamengo"
+    }
+   ]
   }
  ],
  "resolutions": {
