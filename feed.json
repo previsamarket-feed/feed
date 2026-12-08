@@ -8343,6 +8343,29 @@
      "url": "https://www.metropoles.com/esportes/presidente-do-penarol-reforca-desejo-de-contratar-de-la-cruz-do-flamengo"
     }
    ]
+  },
+  {
+   "id": "d20261208-fin-3",
+   "cat": "Finanças",
+   "q": "Na estreia do Brasil nos \"panda bonds\", o Tesouro vai captar o teto de 5 bilhões de iuanes na China?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.8,
+    0.2
+   ],
+   "close": "2026-12-09T18:00:00-03:00",
+   "crit": "Sim, se o Tesouro Nacional informar, no resultado oficial da emissão, volume total de 5 bilhões de iuanes ou mais, somadas as parcelas de 3 e de 5 anos. Não, se o total for menor ou se a emissão não for concluída até 18/12/2026.",
+   "src": "Tesouro Nacional (comunicado do resultado da emissão)",
+   "desc": "É o primeiro título soberano brasileiro em moeda chinesa. A coleta de ordens está prevista para 10/12 e a liquidação para 17/12.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/tesouro-anuncia-emissao-de-primeiro-titulo-soberano-em-iuanes/"
+    }
+   ]
   }
  ],
  "resolutions": {
