@@ -8389,6 +8389,52 @@
      "url": "https://www.metropoles.com/brasil/lula-escolhe-o-economista-rossano-maranhao-para-presidir-o-banco-do-brasil"
     }
    ]
+  },
+  {
+   "id": "d20261208-fin-5",
+   "cat": "Finanças",
+   "q": "A Câmara Legislativa do DF vai aprovar até 31/12 a autorização para federalizar ou privatizar o BRB?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2026-12-09T18:00:00-03:00",
+   "crit": "Sim, se o plenário da Câmara Legislativa do DF aprovar em definitivo, até 31/12/2026, projeto que autorize transferir o controle do BRB a estatal ou empresa privada. Não, caso contrário.",
+   "src": "Câmara Legislativa do DF e Diário Oficial do DF",
+   "desc": "O governo do DF quer a autorização para passar suas ações no banco a uma estatal, de preferência, ou a uma instituição privada. A presidência da Câmara Legislativa fala em analisar o texto em 10/12.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/grande-angular/presidente-da-cldf-quer-analisar-federalizacao-do-brb-na-quinta-10-12"
+    }
+   ]
+  },
+  {
+   "id": "d20261208-esp-6",
+   "cat": "Esporte",
+   "q": "Depois da saída de Paulo Bracks, o Atlético-MG vai anunciar o novo chefe do futebol até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2026-12-11T18:00:00-03:00",
+   "crit": "Sim, se o Atlético-MG anunciar oficialmente, até 31/12/2026, um novo vice-presidente, diretor ou executivo para comandar o futebol (interino não conta). Não, caso contrário.",
+   "src": "Comunicados oficiais do Atlético-MG",
+   "desc": "O clube comunicou em 8/12 a saída de Paulo Bracks, que comandava o futebol desde janeiro de 2025, e ainda não indicou substituto.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/atletico-mg-anuncia-saida-do-vice-presidente-paulo-bracks"
+    }
+   ]
   }
  ],
  "resolutions": {
