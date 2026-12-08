@@ -8366,6 +8366,29 @@
      "url": "https://www.infomoney.com.br/mercados/tesouro-anuncia-emissao-de-primeiro-titulo-soberano-em-iuanes/"
     }
    ]
+  },
+  {
+   "id": "d20261208-fin-4",
+   "cat": "Finanças",
+   "q": "Escolhido para comandar o Banco do Brasil, Rossano Maranhão terá a nomeação publicada no Diário Oficial até 18/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-09T18:00:00-03:00",
+   "crit": "Sim, se o Diário Oficial da União publicar até 18/12/2026 o ato que nomeia Rossano Maranhão presidente do Banco do Brasil. Não, se o ato não for publicado até essa data ou se outro nome for nomeado.",
+   "src": "Diário Oficial da União e comunicados do Banco do Brasil",
+   "desc": "Segundo o Metrópoles, o presidente Lula escolheu o economista, que já dirigiu o banco nos anos 2000, para suceder Tarciana Medeiros. A expectativa de bastidor é de nomeação até o fim da próxima semana.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/lula-escolhe-o-economista-rossano-maranhao-para-presidir-o-banco-do-brasil"
+    }
+   ]
   }
  ],
  "resolutions": {
