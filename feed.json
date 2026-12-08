@@ -8848,6 +8848,56 @@
      "url": "https://www.infomoney.com.br/mercados/braskem-anuncia-acordo-preliminar-com-credores-sobre-plano-de-reestruturacao/"
     }
    ]
+  },
+  {
+   "id": "d20261207-eco-4",
+   "cat": "Economia",
+   "q": "Com duas cadeiras vagas na diretoria do Banco Central desde o começo do ano, o governo vai enviar ao Senado os dois nomes até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 as mensagens de indicação para as duas vagas abertas na diretoria do Banco Central forem publicadas no Diário Oficial da União ou registradas como recebidas pelo Senado. Não, se até essa data houver só uma indicação ou nenhuma.",
+   "src": "Diário Oficial da União e Senado Federal",
+   "desc": "O ministro da Fazenda disse em 7/12 que seria importante aproveitar a disposição do Congresso para avançar nas indicações. A escolha cabe ao presidente da República.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/07/seria-importante-aproveitar-a-disposicao-do-congresso-para-avancar-nas-indicacoes-ao-bc-diz-durigan.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261207-fin-5",
+   "cat": "Finanças",
+   "q": "O pacote fiscal quer subir de 20% para 25% a CSLL dos bancos: o Congresso vai aprovar um aumento dessa alíquota ainda em 2026?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2026-12-14T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 a Câmara e o Senado concluírem a aprovação de texto que eleve a alíquota da CSLL dos bancos acima de 20%, mesmo que o percentual final seja diferente de 25%. Não, se até essa data a aprovação nas duas Casas não for concluída.",
+   "src": "Câmara dos Deputados e Senado Federal",
+   "desc": "O aumento foi proposto pelo governo em 7/12, dentro do novo pacote de ajuste fiscal. O recesso do Congresso está previsto para começar em 23/12.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/07/governo-apresenta-propostas-para-limitar-gastos-cortar-emendas-e-aumentar-impostos-entenda.ghtml"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/itau-bradesco-bb-acoes-de-bancos-caem-com-proposta-para-elevar-csll-para-25/"
+    }
+   ]
   }
  ],
  "resolutions": {
