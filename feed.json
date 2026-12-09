@@ -8466,6 +8466,217 @@
      "url": "https://www.metropoles.com/brasil/pec-do-ajuste-fiscal-chega-ao-senado-com-cortes-atrelados-a-divida-publica"
     }
    ]
+  },
+  {
+   "id": "d20261209-eco-1",
+   "cat": "Economia",
+   "q": "O PL do ajuste fiscal, que cria Cide-Digital de 5% sobre big techs e eleva a CSLL dos bancos de 20% para 25%, será aprovado no mérito pela Câmara até 11/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-09T09:30:00-03:00",
+   "crit": "Sim, se o plenário da Câmara dos Deputados aprovar o mérito do projeto de lei do ajuste fiscal (que trata da Cide-Digital e da CSLL dos bancos) até 11/12/2026, mesmo com alterações no texto. Não, se a votação do mérito não for concluída até essa data ou o projeto for rejeitado.",
+   "src": "Câmara dos Deputados (camara.leg.br, resultado de votação em plenário)",
+   "desc": "A Câmara aprovou a urgência por 318 votos a 153 e o presidente da Casa quer concluir o ajuste até sexta.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/camara-aprova-urgencia-de-pl-do-ajuste-fiscal-que-taxa-big-techs-e-bancos"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/congresso-tem-dia-d-sobre-medidas-de-ajuste-fiscal-do-governo-lula"
+    }
+   ]
+  },
+  {
+   "id": "d20261209-eco-2",
+   "cat": "Economia",
+   "q": "O Tesouro vai concluir a emissão de títulos em iuanes, de até 5 bilhões de iuanes em duas tranches (3 e 5 anos), com liquidação até 17/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.8,
+    0.2
+   ],
+   "close": "2026-12-10T07:00:00-03:00",
+   "crit": "Sim, se o Tesouro Nacional ou o Ministério da Fazenda informar, até 17/12/2026, a conclusão da emissão dos títulos soberanos em iuanes, com as duas tranches precificadas. Não, se a operação for adiada, cancelada ou concluída com apenas uma tranche.",
+   "src": "Tesouro Nacional e Ministério da Fazenda (comunicado oficial)",
+   "desc": "Bookbuilding marcado para 10/12 e liquidação para 17/12, segundo a cobertura do mercado.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-08122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261209-fin-1",
+   "cat": "Finanças",
+   "q": "Depois de cair 0,83% em 7/12 e fechar a 168.867 pontos, o Ibovespa vai encerrar o pregão de 11/12 acima desse nível?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-11T09:00:00-03:00",
+   "crit": "Sim, se o fechamento oficial do Ibovespa em 11/12/2026 for superior a 168.866,78 pontos (fechamento de 7/12). Não, se for igual ou inferior.",
+   "src": "B3 (fechamento oficial do Ibovespa)",
+   "desc": "O índice acumula queda de 5,3% em dezembro, pressionado pelo pacote fiscal.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-08122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261209-fin-2",
+   "cat": "Finanças",
+   "q": "Com o dólar subindo a R$ 5,72 em 8/12, a moeda vai fechar o pregão de 10/12 acima de R$ 5,72?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-10T09:00:00-03:00",
+   "crit": "Sim, se o dólar comercial fechar 10/12/2026 acima de R$ 5,72 no fechamento divulgado pelo Banco Central ou pela B3. Não, se fechar em R$ 5,72 ou abaixo.",
+   "src": "Banco Central do Brasil e B3 (cotação de fechamento do dólar comercial)",
+   "desc": "O dólar fechou a R$ 5,691 em 7/12 e subiu no dia seguinte, com o mercado de olho no pacote fiscal e no Fed.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-08122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261209-tec-1",
+   "cat": "Tecnologia",
+   "q": "O Senado vai aprovar até 22/12 o PL 4.675/2025, que reforça o Cade contra big techs e foi aprovado na Câmara por 311 votos a 160?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.2,
+    0.8
+   ],
+   "close": "2026-12-11T18:00:00-03:00",
+   "crit": "Sim, se o plenário do Senado aprovar o PL 4.675/2025 até 22/12/2026. Não, se não houver aprovação em plenário até essa data.",
+   "src": "Senado Federal (senado.leg.br, resultado de votação em plenário)",
+   "desc": "O projeto foi aprovado na Câmara em 3/12 e segue para o Senado, que tem o recesso marcado para 22/12.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/congresso-tem-ao-menos-17-pendencias-proximo-ao-recesso-veja-as-principais"
+    }
+   ]
+  },
+  {
+   "id": "d20261209-tec-2",
+   "cat": "Tecnologia",
+   "q": "A Câmara vai aprovar até 22/12 o marco legal da inteligência artificial (PL 2.338/2023), que já passou pelo Senado?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.12,
+    0.88
+   ],
+   "close": "2026-12-11T18:00:00-03:00",
+   "crit": "Sim, se o plenário da Câmara dos Deputados aprovar o PL 2.338/2023 até 22/12/2026. Não, se não houver aprovação em plenário até essa data.",
+   "src": "Câmara dos Deputados (camara.leg.br, resultado de votação em plenário)",
+   "desc": "O texto está entre as pendências do Congresso antes do recesso.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/congresso-tem-ao-menos-17-pendencias-proximo-ao-recesso-veja-as-principais"
+    }
+   ]
+  },
+  {
+   "id": "d20261209-neg-1",
+   "cat": "Negócios",
+   "q": "Depois de adiar duas vezes, a Casas Bahia vai divulgar o balanço do 3º trimestre de 2026 até 18/12, a nova data prometida?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2026-12-14T18:00:00-03:00",
+   "crit": "Sim, se a Casas Bahia (BHIA3) divulgar as demonstrações financeiras do 3º trimestre de 2026 até 18/12/2026, conforme a CVM ou o site de relações com investidores. Não, se houver novo adiamento além dessa data.",
+   "src": "CVM e site de relações com investidores da Casas Bahia",
+   "desc": "A empresa, em recuperação judicial, moveu a divulgação de 11/11 para 10/12 e depois para 18/12.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/casas-bahia-bhia3-adia-novamente-divulgacao-de-resultados-do-3o-trimestre/"
+    }
+   ]
+  },
+  {
+   "id": "d20261209-esp-1",
+   "cat": "Esporte",
+   "q": "O Palmeiras vai se classificar para a final da Copa Intercontinental, em 16/12, contra o PSG?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2026-12-09T11:00:00-03:00",
+   "crit": "Sim, se o Palmeiras vencer Toluca (9/12) e Mamelodi Sundowns (12/12) e entrar em campo na final de 16/12 contra o PSG, conforme a Fifa. Não, se for eliminado em qualquer fase.",
+   "src": "Fifa (fifa.com, resultados oficiais da Copa Intercontinental)",
+   "desc": "O Palmeiras estreia contra o Toluca em Doha; quem vencer pega o Sundowns no sábado.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/palmeiras-inicia-busca-pelo-titulo-mundial-contra-o-toluca-do-mexico"
+    }
+   ]
+  },
+  {
+   "id": "d20261209-pol-1",
+   "cat": "Política",
+   "q": "A PEC de contenção de despesas do ajuste fiscal será aprovada pelo Senado em primeiro turno, com ao menos 49 votos, até 11/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2026-12-09T09:30:00-03:00",
+   "crit": "Sim, se o plenário do Senado aprovar a PEC em primeiro turno com ao menos 49 votos favoráveis até 11/12/2026. Não, se a votação não ocorrer ou não atingir 49 votos até essa data.",
+   "src": "Senado Federal (senado.leg.br, resultado de votação em plenário)",
+   "desc": "O calendário negociado prevê a PEC no Senado nesta quarta e na Câmara na quinta; o pacote soma R$ 100,4 bi em 2027.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/congresso-tem-dia-d-sobre-medidas-de-ajuste-fiscal-do-governo-lula"
+    }
+   ]
   }
  ],
  "resolutions": {
@@ -9928,6 +10139,30 @@
   "d20261128-pol-5": {
    "outcome": 0,
    "evidence": "https://www.president.gov.il/en/gadi-eisenkot-mk-informs-president-herzog-he-has-succeeded-in-forming-a-government/"
+  },
+  "d20261125-neg-4": {
+   "outcome": 1,
+   "evidence": "https://sbtnews.sbt.com.br/noticia/brasil/black-friday-gerou-r-11-7-bilhoes-no-e-commerce-em-4-dias"
+  },
+  "d20261204-esp-1": {
+   "outcome": 0,
+   "evidence": "https://www.metropoles.com/esportes/com-gol-de-raphinha-barcelona-bate-city-e-assume-lideranca-da-champions"
+  },
+  "d20261207-eco-1": {
+   "outcome": 1,
+   "evidence": "https://www.metropoles.com/brasil/vendas-no-varejo-variam-01-em-outubro-e-17-em-12-meses-diz-ibge"
+  },
+  "d20261028-fin-4": {
+   "outcome": 1,
+   "evidence": "https://www.jornaldocomercio.com/economia/2026/12/1273130-novo-pacote-de-ajuste-do-governo-inclui-cobranca-de-iof-sobre-titulos-como-lca-e-lci.html"
+  },
+  "d20261129-pol-3": {
+   "outcome": 0,
+   "evidence": "https://www.folhape.com.br/politica/lula-decide-deixar-indicacao-ao-stf-para-proximo-ano/527475/"
+  },
+  "d20261208-esp-3": {
+   "outcome": 1,
+   "evidence": "https://www.espn.com/soccer/match/_/gameId/401915286"
   }
  },
  "withdrawn": [
