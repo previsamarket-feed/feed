@@ -8750,6 +8750,79 @@
      "url": "https://www.infomoney.com.br/mercados/cosan-csan3-vende-fatia-da-rumo-rail3-por-r-34-bi-e-acoes-caem-vibra-e-ultrapar-sobem-na-bolsa-o-que-explica/"
     }
    ]
+  },
+  {
+   "id": "d20261209-esp-3",
+   "cat": "Esporte",
+   "q": "Depois de derrubar a dupla número 1 do ranking, Hugo Calderano e Bruna Takahashi vão vencer os campeões olímpicos Wang Chuqin e Sun Yingsha na semifinal de duplas mistas do WTT Finals, em 11/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.2,
+    0.8
+   ],
+   "close": "2026-12-10T12:00:00-03:00",
+   "crit": "Sim, se Calderano e Bruna Takahashi vencerem a semifinal de duplas mistas do WTT Finals de Hong Kong contra Wang Chuqin e Sun Yingsha, conforme o resultado oficial publicado pela WTT. Não, se perderem a partida ou se ela não for disputada pelos brasileiros (W.O. ou desistência dos brasileiros); se a dupla chinesa não entrar em quadra e os brasileiros avançarem por W.O., vale Sim.",
+   "src": "World Table Tennis (worldtabletennis.com), resultados oficiais do WTT Finals 2026",
+   "desc": "Em 9/12, em Hong Kong, os brasileiros venceram os sul-coreanos Lim Jonghoon e Shin Yubin por 3 a 1. Em junho, a dupla chinesa os derrotou por 3 a 0 na semifinal do Smash dos EUA.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/wtt-finals-calderano-e-bruna-takahashi-batem-dupla-numero-1-e-vao-a-semi"
+    }
+   ]
+  },
+  {
+   "id": "d20261209-fin-3",
+   "cat": "Finanças",
+   "q": "Depois de saques líquidos de R$ 14,7 bilhões em novembro, a poupança vai ter mais depósitos do que saques em dezembro, mês do 13º salário?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2027-01-04T12:00:00-03:00",
+   "crit": "Sim, se o Banco Central informar captação líquida positiva (depósitos maiores que saques) na caderneta de poupança, somando SBPE e rural, em dezembro de 2026. Não, se o saldo do mês for zero ou negativo. Vale o primeiro dado divulgado pelo BC.",
+   "src": "Banco Central do Brasil, relatório mensal da caderneta de poupança (bcb.gov.br)",
+   "desc": "Em novembro de 2026 os saques superaram os depósitos em R$ 14,74 bilhões, a segunda maior saída do ano. Em dezembro de 2025, a poupança teve entrada líquida de R$ 4,9 bilhões.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/brasileiros-sacaram-r-147-bilhoes-da-poupanca-em-novembro-diz-bc"
+    }
+   ]
+  },
+  {
+   "id": "d20261209-neg-3",
+   "cat": "Negócios",
+   "q": "Com as vendas barradas desde setembro e a votação adiada de novo, a União Europeia vai liberar a volta da carne de frango do Brasil até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2026-12-31T18:00:00-03:00",
+   "crit": "Sim, se até 31/1/2027 o Comitê de Recurso da UE der parecer favorável ou a Comissão Europeia adotar o ato que devolve o Brasil à lista de países autorizados a exportar carne de aves para o bloco, conforme a Comissão Europeia ou o Ministério da Agricultura. Não, se isso não ocorrer até essa data.",
+   "src": "Comissão Europeia (food.ec.europa.eu) e Ministério da Agricultura e Pecuária (gov.br/agricultura)",
+   "desc": "O comitê Scopaff não formou maioria qualificada em 9/12, e a proposta seguiu para o Comitê de Recurso, com parecer previsto para janeiro de 2027. A suspensão vale desde 3/9.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/ue-adia-de-novo-decisao-sobre-retomar-compras-de-carne-de-aves-do-brasil-diz-abpa/"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/mundo/ue-adia-votacao-sobre-retomada-de-importacoes-de-frango-e-mel-do-brasil"
+    }
+   ]
   }
  ],
  "resolutions": {
