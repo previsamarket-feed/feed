@@ -8435,6 +8435,37 @@
      "url": "https://www.metropoles.com/esportes/atletico-mg-anuncia-saida-do-vice-presidente-paulo-bracks"
     }
    ]
+  },
+  {
+   "id": "d20261208-pol-5",
+   "cat": "Política",
+   "q": "Com líderes falando em cortar R$ 11 bilhões das emendas, e não os R$ 17 bilhões previstos pelo governo, a PEC fiscal vai manter a redução de 30% no primeiro plenário que a aprovar?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.15,
+    0.85
+   ],
+   "close": "2026-12-09T10:00:00-03:00",
+   "crit": "Sim, se o primeiro plenário (Senado ou Câmara) a aprovar a PEC do ajuste fiscal em dois turnos, até 31/12/2026, mantiver no texto a redução de 30% sobre o conjunto das emendas parlamentares. Não, se o percentual ou o alcance do corte for reduzido ou retirado, ou se nenhum plenário aprovar a PEC até essa data.",
+   "src": "Senado Federal (senado.leg.br) e Câmara dos Deputados (camara.leg.br)",
+   "desc": "A PEC prevê corte de 30% quando a dívida crescer em relação ao PIB; na Câmara, o relator falou em um corte menor.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/ajuste-fiscal-tera-corte-de-r-11-bilhoes-em-emendas-diz-relator"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/durigan-diz-que-congresso-decidira-quais-emendas-parlamentares-terao-cortes"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/pec-do-ajuste-fiscal-chega-ao-senado-com-cortes-atrelados-a-divida-publica"
+    }
+   ]
   }
  ],
  "resolutions": {
