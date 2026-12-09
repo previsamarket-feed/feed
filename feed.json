@@ -8677,6 +8677,52 @@
      "url": "https://www.metropoles.com/brasil/congresso-tem-dia-d-sobre-medidas-de-ajuste-fiscal-do-governo-lula"
     }
    ]
+  },
+  {
+   "id": "d20261209-pol-3",
+   "cat": "Política",
+   "q": "Com a redução da jornada para 42 horas marcada para 16/12 e seis ações ainda pendentes, o STF vai começar a julgar no plenário o fim da escala 6x1 até 18/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-11T18:00:00-03:00",
+   "crit": "Sim, se o plenário do STF (físico ou virtual) iniciar o julgamento das ações sobre a reforma da jornada de trabalho até 18/12/2026, conforme pauta ou andamento no portal do STF. Não, se não houver início de julgamento em plenário até essa data.",
+   "src": "Supremo Tribunal Federal (portal.stf.jus.br, pauta e andamento processual)",
+   "desc": "A jornada máxima cai de 44 para 42 horas semanais em 16/12. O relator deve enviar as ações ao plenário nesta semana, e a data do julgamento ainda depende da presidência do tribunal.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/fim-da-escala-6x1-comeca-em-sete-dias-mas-stf-ainda-precisa-resolver-impasses/"
+    }
+   ]
+  },
+  {
+   "id": "d20261209-eco-3",
+   "cat": "Economia",
+   "q": "Com o TCU calculando a alíquota da CBS em 11,3% e o relator defendendo cerca de 10%, o Senado vai aprovar em plenário, até 22/12, uma alíquota de referência abaixo de 11,3%?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-09T11:30:00-03:00",
+   "crit": "Sim, se o plenário do Senado aprovar até 22/12/2026 o projeto de resolução com alíquota de referência da CBS inferior a 11,3%. Não, se for aprovada alíquota de 11,3% ou mais, ou se não houver aprovação em plenário até essa data.",
+   "src": "Senado Federal (senado.leg.br, resultado de votação em plenário)",
+   "desc": "A CBS substitui PIS e Cofins a partir de 1º/1. A comissão de assuntos econômicos do Senado adiou a votação para hoje por falta de acordo sobre o cálculo da alíquota com o governo.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/reforma-tributaria-comissao-do-senado-deve-analisar-hoje-aliquota-da-cbs/"
+    }
+   ]
   }
  ],
  "resolutions": {
