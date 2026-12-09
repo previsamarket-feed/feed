@@ -8723,6 +8723,33 @@
      "url": "https://www.infomoney.com.br/politica/reforma-tributaria-comissao-do-senado-deve-analisar-hoje-aliquota-da-cbs/"
     }
    ]
+  },
+  {
+   "id": "d20261209-neg-2",
+   "cat": "Negócios",
+   "q": "Depois de a Cosan fechar a venda de 10% da Rumo à COFCO por R$ 3,4 bilhões, o Cade vai aprovar a operação até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se até 31/3/2027 o Cade aprovar, com ou sem restrições, a entrada da COFCO no capital da Rumo, conforme decisão publicada pelo órgão ou fato relevante da Cosan ou da Rumo. Não, se não houver aprovação do Cade até essa data ou se a operação for rejeitada.",
+   "src": "Cade (cade.gov.br) e comunicados de fato relevante da Cosan e da Rumo na CVM",
+   "desc": "A Cosan vende 10% da Rumo em duas etapas, a R$ 18,00 e R$ 18,79 por ação; a segunda etapa depende da aprovação do Cade e de novo acordo de acionistas.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/cosan-fecha-acordo-para-vender-10-da-rumo-para-cofco-por-r-342-bi/"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/cosan-csan3-vende-fatia-da-rumo-rail3-por-r-34-bi-e-acoes-caem-vibra-e-ultrapar-sobem-na-bolsa-o-que-explica/"
+    }
+   ]
   }
  ],
  "resolutions": {
