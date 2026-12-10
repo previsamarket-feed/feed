@@ -9037,6 +9037,83 @@
      "url": "https://www.metropoles.com/colunas/bruno-luiz/erika-hilton-se-filia-ao-pt-no-dia-18-em-ato-com-boulos-e-lula-e-esperado"
     }
    ]
+  },
+  {
+   "id": "d20261210-eco-4",
+   "cat": "Economia",
+   "q": "A isenção de R$ 0,89 por litro em tributos federais sobre a gasolina vence em 31/12: o governo vai estendê-la, mesmo que parcialmente, para 2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-28T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 for publicado no Diário Oficial da União decreto, medida provisória ou outro ato que mantenha, em 1/1/2027, qualquer redução de PIS/Cofins ou Cide sobre a gasolina (integral ou menor que a atual). Não, se nenhum ato desse tipo for publicado até essa data e a redução acabar em 31/12/2026.",
+   "src": "Diário Oficial da União / Portal da Legislação do Planalto",
+   "desc": "O Decreto 13.200, publicado em 10/12, estendeu até 31/12 a isenção de PIS/Cofins e Cide na gasolina e o desconto no etanol hidratado. O governo fala em retirar o subsídio de forma gradual, sem data definida.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/governo-prorroga-isencao-de-tributos-federais-sobre-a-gasolina-ate-o-fim-do-ano/"
+    }
+   ]
+  },
+  {
+   "id": "d20261210-neg-3",
+   "cat": "Negócios",
+   "q": "A taxa de até R$ 20 por diária para turistas estrangeiros (e R$ 10 para brasileiros de outros estados) nas hospedagens do Rio vai virar lei até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-14T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 a lei que cria a taxa de visitação sobre hospedagens no município do Rio de Janeiro (Taxa VIA Sustentável) for sancionada e publicada no Diário Oficial do Município. Não, se o projeto for rejeitado ou vetado, ou se a lei não for publicada até essa data.",
+   "src": "Diário Oficial do Município do Rio de Janeiro / Câmara Municipal do Rio de Janeiro",
+   "desc": "O projeto passou em 1ª discussão na Câmara do Rio em 9/12, com 2ª votação marcada para 10/12. Cariocas e menores de 18 anos ficam isentos; a cobrança vale por até 7 dias seguidos e a receita vai para o Fundo Municipal de Turismo.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/camara-do-rio-aprova-em-1a-discussao-taxa-de-ate-r-20-para-turistas"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/matheus-leitao/nova-taxa-para-turistas-no-rio-de-janeiro-pode-afastar-visitantes"
+    }
+   ]
+  },
+  {
+   "id": "d20261210-pol-5",
+   "cat": "Política",
+   "q": "Na montagem do novo ministério, Gleisi Hoffmann será anunciada até 31/12 como ministra do Desenvolvimento Social, pasta que cuida do Bolsa Família?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 a Presidência da República anunciar oficialmente (nota, publicação no Diário Oficial ou anúncio do próprio presidente) Gleisi Hoffmann como titular do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome no governo que começa em 2027. Não, se ela for anunciada para outra pasta ou se não houver anúncio oficial até essa data.",
+   "src": "Planalto (gov.br/planalto) / Diário Oficial da União",
+   "desc": "Aliados dizem que ela vai para a pasta do Bolsa Família; outra versão a coloca na Secom. Lula recebeu ministros e cotados no Alvorada em 9/12 para fechar a equipe do novo mandato.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/igor-gadelha/gleisi-e-cotada-para-assumir-ministerio-que-cuida-do-bolsa-familia"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/milena-teixeira/lula-chama-fonteles-rui-camilo-benedita-e-gleisi-para-fechar-ministerios"
+    }
+   ]
   }
  ],
  "resolutions": {
