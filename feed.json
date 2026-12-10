@@ -9114,6 +9114,60 @@
      "url": "https://www.metropoles.com/colunas/milena-teixeira/lula-chama-fonteles-rui-camilo-benedita-e-gleisi-para-fechar-ministerios"
     }
    ]
+  },
+  {
+   "id": "d20261210-esp-3",
+   "cat": "Esporte",
+   "q": "Campeão brasileiro e sem técnico desde a saída de Leonardo Jardim em 2/12, o Flamengo vai anunciar o novo treinador até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2026-12-11T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 o Flamengo anunciar oficialmente, em seu site ou redes sociais, o novo técnico do time principal para 2027. Não, se não houver esse anúncio até essa data (técnico interino não conta).",
+   "src": "Flamengo, site oficial (flamengo.com.br) e redes sociais do clube",
+   "desc": "Jardim deixou o clube por motivos pessoais depois do título brasileiro; Ceni, Diniz e Sérgio Conceição estão entre os nomes citados.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/veja-os-treinadores-que-podem-substituir-leonardo-jardim-no-flamengo"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/leonardo-jardim-se-despede-do-flamengo-e-relembra-titulos-pelo-clube"
+    }
+   ]
+  },
+  {
+   "id": "d20261210-eco-5",
+   "cat": "Economia",
+   "q": "Depois do recuo inesperado de 0,3% em outubro, com risco de recessão técnica no radar, o volume de serviços vai voltar a subir em novembro?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2027-01-08T18:00:00-03:00",
+   "crit": "Sim, se a Pesquisa Mensal de Serviços do IBGE de novembro de 2026 mostrar variação maior que zero no volume sobre outubro, com ajuste sazonal, na primeira divulgação. Não, se for zero ou negativa. Sem divulgação até 31/1/2027, a pergunta será retirada.",
+   "src": "IBGE (Pesquisa Mensal de Serviços)",
+   "desc": "O setor de serviços caiu 0,3% em outubro sobre setembro, quando se esperava leve alta; no ano, a queda foi de 1,3%.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/setor-de-servicos-recua-03-em-outubro-e-frustra-projecoes-do-mercado/"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/ibge-setor-de-servicos-recua-03-em-outubro"
+    }
+   ]
   }
  ],
  "resolutions": {
