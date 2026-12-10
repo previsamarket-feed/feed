@@ -8823,6 +8823,60 @@
      "url": "https://www.metropoles.com/mundo/ue-adia-votacao-sobre-retomada-de-importacoes-de-frango-e-mel-do-brasil"
     }
    ]
+  },
+  {
+   "id": "d20261209-fin-4",
+   "cat": "Finanças",
+   "q": "Depois de manter a Selic em 13,75% pela segunda reunião seguida, o Copom vai voltar a cortar os juros na primeira reunião de 2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2027-01-20T18:00:00-03:00",
+   "crit": "Sim, se na primeira reunião do Copom de 2027 a meta da Selic for fixada abaixo de 13,75% ao ano, conforme o comunicado do Banco Central. Não, se a taxa for mantida em 13,75% ou elevada.",
+   "src": "Banco Central do Brasil, comunicados do Copom (bcb.gov.br/controleinflacao/copom)",
+   "desc": "Em 9/12 o Copom manteve a Selic em 13,75%, segunda pausa depois de cinco cortes de 0,25 ponto. O Focus subiu a inflação esperada para 2027 a 5,19%, e o Fed elevou os juros dos EUA no mesmo dia.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/juros-copom-mantem-selic-em-1375-ao-ano"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/banco-central-copom-decisao-selic-09122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261209-esp-4",
+   "cat": "Esporte",
+   "q": "Depois de deixar o Mirassol, Rafael Guanaes será anunciado oficialmente pelo São Paulo como técnico para 2027 até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-10T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 o São Paulo anunciar oficialmente, em seu site ou redes sociais, Rafael Guanaes como técnico do time principal. Não, se não houver esse anúncio até essa data.",
+   "src": "São Paulo FC, site oficial (saopaulofc.net) e redes sociais do clube",
+   "desc": "O Mirassol anunciou em 3/12 que Guanaes não segue em 2027. O São Paulo, que teve Dorival Júnior até o fim do Brasileirão, está perto de contratá-lo, mas ainda sem anúncio.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/sao-paulo-encaminha-contratacao-de-rafael-guanaes-ex-tecnico-do-mirassol"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/mirassol-anuncia-a-saida-do-tecnico-rafael-guanaes"
+    }
+   ]
   }
  ],
  "resolutions": {
