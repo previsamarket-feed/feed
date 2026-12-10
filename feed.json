@@ -9168,6 +9168,56 @@
      "url": "https://www.metropoles.com/brasil/ibge-setor-de-servicos-recua-03-em-outubro"
     }
    ]
+  },
+  {
+   "id": "d20261210-eco-6",
+   "cat": "Economia",
+   "q": "Aprovado no Senado por 47 a 25, o projeto do ajuste fiscal que cria a Cide-Digital de 5% sobre big techs e sobe a CSLL dos bancos para 25% vai ser sancionado até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 a lei resultante do projeto do ajuste fiscal que cria a Cide-Digital e eleva a CSLL dos bancos for sancionada, total ou parcialmente, e publicada no Diário Oficial da União. Não, se não houver sanção publicada até essa data.",
+   "src": "Diário Oficial da União e Congresso Nacional (Câmara dos Deputados)",
+   "desc": "O Senado aprovou o texto-base em 10/12; com as mudanças feitas pelos senadores, o projeto volta à Câmara antes de seguir para a sanção.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/senado-taxa-big-techs-e-eleva-imposto-sobre-bancos"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/big-techs-criticam-taxacao-aprovada-no-senado-e-alertam-para-alta-de-precos"
+    }
+   ]
+  },
+  {
+   "id": "d20261210-esp-4",
+   "cat": "Esporte",
+   "q": "Reserva na vitória por 4 a 2 sobre o Arsenal e avaliado em 130 milhões de euros, Vinícius Júnior terá a saída do Real Madrid anunciada até 2/2/2027, fim da janela de janeiro?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.2,
+    0.8
+   ],
+   "close": "2027-01-15T18:00:00-03:00",
+   "crit": "Sim, se até 2/2/2027 o Real Madrid ou o clube comprador anunciar oficialmente a transferência (venda ou empréstimo) de Vinícius Júnior. Não, se não houver anúncio oficial até essa data.",
+   "src": "Real Madrid, site oficial (realmadrid.com), e site oficial do clube comprador",
+   "desc": "Segundo a rádio espanhola COPE, o clube estaria disposto a negociar o atacante em janeiro; não há manifestação oficial do Real Madrid.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/real-madrid-esta-disposto-a-vender-vini-jr-por-130-milhoes-de-euros"
+    }
+   ]
   }
  ],
  "resolutions": {
