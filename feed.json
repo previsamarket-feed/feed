@@ -8987,6 +8987,56 @@
      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/09/brasil-data-centers.ghtml"
     }
    ]
+  },
+  {
+   "id": "d20261210-eco-3",
+   "cat": "Economia",
+   "q": "Com a revisão do PIB de 2025 empurrando a conta para cima, o decreto do salário mínimo de 2027 vai fixar o valor em R$ 1.744 ou mais, acima dos R$ 1.741 previstos no Orçamento?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-11T08:00:00-03:00",
+   "crit": "Sim, se o decreto do salário mínimo de 2027 publicado no Diário Oficial da União até 31/12/2026 fixar valor mensal igual ou superior a R$ 1.744. Não, se fixar valor menor ou se nenhum decreto for publicado até essa data.",
+   "src": "Diário Oficial da União / Portal da Legislação do Planalto",
+   "desc": "O mínimo é hoje de R$ 1.621. A conta soma o INPC de 12 meses até novembro, que o IBGE divulga em 11/12, ao crescimento do PIB de 2025, revisado para 2,5% (teto do ganho real).",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/minhas-financas/valor-salario-minimo-pago-nesta-segunda/"
+    }
+   ]
+  },
+  {
+   "id": "d20261210-pol-4",
+   "cat": "Política",
+   "q": "Depois de a corrente de Boulos anunciar a saída do PSOL, a deputada Erika Hilton vai se filiar oficialmente ao PT até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-17T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 o PT ou a própria deputada confirmar oficialmente a filiação de Erika Hilton ao partido (ato de filiação ou registro no sistema de filiação do TSE). Não, caso contrário.",
+   "src": "Comunicado oficial do PT (pt.org.br) / Filiaweb do TSE",
+   "desc": "A corrente Revolução Solidária anunciou em 9/12 a saída do PSOL rumo ao PT; o ato de filiação de cerca de 25 parlamentares está previsto para 18/12, em São Paulo.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/sao-paulo/corrente-de-boulos-e-erika-hilton-anuncia-saida-do-psol-e-filiacao-ao-pt"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/bruno-luiz/erika-hilton-se-filia-ao-pt-no-dia-18-em-ato-com-boulos-e-lula-e-esperado"
+    }
+   ]
   }
  ],
  "resolutions": {
