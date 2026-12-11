@@ -9683,6 +9683,56 @@
      "url": "https://www.metropoles.com/brasil/ajuste-fiscal-entenda-o-que-diz-pl-que-taxa-big-techs-aprovado-na-camara"
     }
    ]
+  },
+  {
+   "id": "d20261211-pol-5",
+   "cat": "Política",
+   "q": "Com Trump anunciando um \"cessar-fogo festivo\" de 31/12 a 2/1 e de 6 a 8/1, Rússia e Ucrânia vão confirmar oficialmente a adesão à trégua até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2026-12-20T18:00:00-03:00",
+   "crit": "Sim, se, até 31/12/2026, o governo russo (Kremlin) e o governo ucraniano confirmarem publicamente, em comunicado ou declaração oficial, que aderem ao cessar-fogo festivo anunciado em 11/12. Não, se algum dos dois não tiver confirmado a adesão até essa data.",
+   "src": "Kremlin (kremlin.ru) e Presidência da Ucrânia (president.gov.ua), comunicados oficiais",
+   "desc": "Trump disse ter conversado com Putin e anunciou duas pausas nos combates, de 31/12 a 2/1 e de 6 a 8/1, e pediu extensão para 24 a 26/12. Até a publicação da matéria, a Ucrânia não havia se pronunciado e o Kremlin só falava de troca de prisioneiros.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/mundo/trump-conversa-com-putin-e-anuncia-cessar-fogo-festivo-na-ucrania"
+    }
+   ]
+  },
+  {
+   "id": "d20261211-pol-6",
+   "cat": "Política",
+   "q": "Depois de a Câmara tirar o teto de 30% para doações de empresas a campanhas na PEC do ajuste fiscal, esse trecho vai constar da emenda promulgada até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-14T12:00:00-03:00",
+   "crit": "Sim, se, até 31/12/2026, o Congresso promulgar a emenda constitucional do ajuste fiscal e o texto publicado no Diário Oficial da União permitir doações empresariais a campanhas sem o limite de 30% do fundo eleitoral. Não, se o trecho for retirado do texto promulgado ou se a emenda não for promulgada até essa data.",
+   "src": "Diário Oficial da União e site do Congresso Nacional (texto da emenda promulgada)",
+   "desc": "Em 11/12, a Câmara aprovou por 212 a 174 mudança que remove o teto de 30% do fundo eleitoral para doações empresariais. A PEC tinha passado em 1º turno por 356 a 116 e o Senado havia aprovado versão com o teto.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/camara-retoma-financiamento-privado-ilimitado-nas-campanhas-em-pec-fiscal"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/ajuste-fiscal-veja-as-medidas-previstas-na-pec-e-o-que-mudou-no-texto"
+    }
+   ]
   }
  ],
  "resolutions": {
