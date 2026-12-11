@@ -9583,6 +9583,79 @@
      "url": "https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-com-cautela-sobre-ia-e-petroleo-desaba-4/"
     }
    ]
+  },
+  {
+   "id": "d20261211-pol-3",
+   "cat": "Política",
+   "q": "Com placar de 4 a 0 antes de o caso ser interrompido, o STF vai formar maioria no plenário virtual de 14 e 15/12 para confirmar as regras de transição da jornada de 42 horas?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2026-12-14T08:00:00-03:00",
+   "crit": "Sim, se, até as 23h55 de 15/12/2026, ao menos 6 ministros do STF votarem no plenário virtual para referendar a decisão provisória do relator sobre as regras de transição da escala 6x1 para a 5x2, conforme o andamento das ações no portal do STF. Não, se não houver essa maioria até esse horário (inclusive por pedido de vista ou de destaque).",
+   "src": "Supremo Tribunal Federal (portal.stf.jus.br, andamento processual e resultado do plenário virtual)",
+   "desc": "A sessão virtual vai de 14/12, às 9h, a 15/12, às 23h55, e todos os ministros terão de votar de novo; a primeira etapa da redução da jornada começa em 16/12.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/11/fachin-marca-julgamento-da-escala-5x2.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261211-pol-4",
+   "cat": "Política",
+   "q": "Depois de a Câmara derrubar as restrições por 174 a 212 (eram precisos 308 votos para mantê-las), a PEC do ajuste fiscal será promulgada até 31/12 permitindo doações de empresas a campanhas?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-11T16:00:00-03:00",
+   "crit": "Sim, se, até 31/12/2026, o Congresso promulgar a emenda constitucional do ajuste fiscal e o texto publicado no Diário Oficial da União permitir doações de pessoas jurídicas a campanhas eleitorais. Não, se a emenda não for promulgada até essa data ou se o texto promulgado não trouxer essa permissão.",
+   "src": "Congresso Nacional e Diário Oficial da União (texto da emenda constitucional promulgada)",
+   "desc": "As doações de empresas estão proibidas desde 2015. A PEC ainda precisa passar em 2º turno na Câmara; por ser supressiva, a mudança não obriga a volta ao Senado.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/11/financiamento-privado-de-campanha-sem-limites-e-aprovado-em-vitoria-para-o-centrao.ghtml"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/camara-retoma-financiamento-privado-ilimitado-nas-campanhas-em-pec-fiscal"
+    }
+   ]
+  },
+  {
+   "id": "d20261211-neg-3",
+   "cat": "Negócios",
+   "q": "Depois do aval do FDIC em 10/12, o Itaú vai obter até 31/3/2027 a autorização do Federal Reserve que falta para o seu banco nos EUA começar a operar?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2027-03-10T18:00:00-03:00",
+   "crit": "Sim, se, até 31/3/2027, o Federal Reserve divulgar a aprovação do pedido relacionado ao Itaú Bank nos EUA ou o Itaú informar, em comunicado ou fato relevante, que recebeu essa autorização. Não, se não houver essa aprovação divulgada até essa data.",
+   "src": "Federal Reserve (comunicados e ordens de aprovação) e Itaú Unibanco (site de RI e CVM)",
+   "desc": "O banco já tinha aprovação preliminar condicionada do OCC, desde agosto, e recebeu em 10/12 a do FDIC; não há prazo público para a decisão do Fed.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/10/itau-recebe-aval-nos-eua-para-abrir-banco-e-aguarda-ultima-autorizacao-para-operar-no-pais.ghtml"
+    }
+   ]
   }
  ],
  "resolutions": {
