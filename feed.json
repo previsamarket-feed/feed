@@ -9245,6 +9245,294 @@
      "url": "https://www.metropoles.com/brasil/ajuste-fiscal-governo-enviara-projeto-de-lei-para-combater-supersalarios"
     }
    ]
+  },
+  {
+   "id": "d20261211-eco-1",
+   "cat": "Economia",
+   "q": "Com o futuro presidente do BCE admitindo que a guerra pode exigir juros mais altos, o Banco Central Europeu vai subir os juros na reunião de 17/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2026-12-17T06:00:00-03:00",
+   "crit": "Sim, se o Banco Central Europeu anunciar em 17/12/2026 aumento da taxa de depósito (deposit facility rate), conforme o comunicado oficial do BCE. Não, se mantiver ou reduzir a taxa. Se a reunião não ocorrer até 18/12/2026, a pergunta será retirada.",
+   "src": "Banco Central Europeu (ecb.europa.eu, decisões de política monetária)",
+   "desc": "O indicado para presidir o BCE defendeu o aperto moderado feito até aqui e disse que um choque persistente pode pedir resposta mais firme.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/futuro-presidente-do-bce-alerta-que-guerra-pode-exigir-juros-mais-altos-na-europa/"
+    }
+   ]
+  },
+  {
+   "id": "d20261211-eco-2",
+   "cat": "Economia",
+   "q": "Com a inflação em 12 meses rodando perto de 4,6%, o IPCA de 2026 vai estourar o teto da meta, de 4,50%?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2027-01-07T18:00:00-03:00",
+   "crit": "Sim, se o IPCA acumulado de janeiro a dezembro de 2026, divulgado pelo IBGE, for superior a 4,50%. Não, se for igual ou inferior a 4,50%. Vale a primeira divulgação, com duas casas decimais.",
+   "src": "IBGE (SIDRA, IPCA)",
+   "desc": "A meta de inflação é de 3%, com tolerância até 4,50%. A prévia de novembro (IPCA-15) subiu 0,22%, com alimentos em alta.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/?p=3594767"
+    }
+   ]
+  },
+  {
+   "id": "d20261211-fin-1",
+   "cat": "Finanças",
+   "q": "Depois de perder mais de 1% com o pacote fiscal desidratado, o Ibovespa vai terminar 2026 com alta no ano?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-29T18:00:00-03:00",
+   "crit": "Sim, se o fechamento do Ibovespa no último pregão de 2026 for superior ao fechamento do último pregão de 2025, conforme a B3. Não, se for igual ou inferior.",
+   "src": "B3 (Ibovespa, fechamento diário)",
+   "desc": "Até 9/12 o índice acumulava alta de cerca de 4% em 2026, mas caía quase 6% em dezembro.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026/"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-queda-101226-bc-cauteloso-e-ajustes-em-medidas-fiscais-inflacao-eua/"
+    }
+   ]
+  },
+  {
+   "id": "d20261211-fin-2",
+   "cat": "Finanças",
+   "q": "Com o dólar saltando para R$ 5,78 após o Senado mexer no pacote fiscal, a PTAX do último dia útil de 2026 ficará acima de R$ 5,80?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2026-12-29T18:00:00-03:00",
+   "crit": "Sim, se a PTAX de venda do dólar do último dia útil de 2026, divulgada pelo Banco Central, for superior a R$ 5,8000. Não, se for igual ou inferior.",
+   "src": "Banco Central do Brasil (PTAX)",
+   "desc": "A PTAX de venda de 10/12 foi de R$ 5,7344; no mercado, a moeda fechou o dia a R$ 5,78.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/dolar-nesta-quinta-10-12"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261211-tec-1",
+   "cat": "Tecnologia",
+   "q": "O Senado criou desconto de até 75% na Cide-Digital de 5% para big techs com muito emprego formal: a Câmara vai manter esse desconto?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-11T12:00:00-03:00",
+   "crit": "Sim, se o texto final aprovado pela Câmara e enviado à sanção até 22/12/2026 mantiver a redução de até 75% da Cide-Digital para empresas com emprego formal intensivo, conforme o site da Câmara. Não, se a Câmara retirar a redução ou não concluir a votação até 22/12/2026.",
+   "src": "Câmara dos Deputados (tramitação e redação final do projeto)",
+   "desc": "O Senado aprovou o projeto por 47 a 25 com mudanças; o texto voltou à Câmara, que só vota as alterações dos senadores.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/senado-taxa-big-techs-e-eleva-imposto-sobre-bancos"
+    }
+   ]
+  },
+  {
+   "id": "d20261211-tec-2",
+   "cat": "Tecnologia",
+   "q": "Depois de anunciar o fim do Cartola FC após 21 anos, a Globo vai lançar outro jogo de fantasy de futebol até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2026-12-31T18:00:00-03:00",
+   "crit": "Sim, se o Grupo Globo (ou o ge) lançar oficialmente, aberto ao público, um novo jogo de fantasy de futebol até 31/3/2027, conforme comunicado ou página oficial da empresa. Não, se não houver lançamento até essa data.",
+   "src": "Grupo Globo (comunicados oficiais e ge.globo)",
+   "desc": "A Globo encerra o Cartola FC no fim de 2026, dentro de uma revisão do portfólio, e corta cerca de 30 vagas da operação.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/entretenimento/televisao/globo-encerra-cartola-fc-e-demite-cerca-de-30-funcionarios"
+    }
+   ]
+  },
+  {
+   "id": "d20261211-neg-1",
+   "cat": "Negócios",
+   "q": "A Unipar, que abriu processo para vender a Unipar Indupa, sua controlada argentina, vai anunciar um acordo de venda até 30/6/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2027-01-31T18:00:00-03:00",
+   "crit": "Sim, se a Unipar divulgar, até 30/6/2027, fato relevante ou comunicado informando a assinatura de contrato de venda de participação de controle na Unipar Indupa. Não, se não houver acordo assinado e divulgado até essa data.",
+   "src": "Unipar (fatos relevantes no site de RI e na CVM)",
+   "desc": "A empresa contratou assessores financeiros para avaliar a venda da operação na Argentina; compradores e prazos não foram divulgados.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/klabin-petroreconcavo-tupy-romi-hypera-e-mais-acoes-para-acompanhar-hoje/"
+    }
+   ]
+  },
+  {
+   "id": "d20261211-neg-2",
+   "cat": "Negócios",
+   "q": "Com a produção de novembro caindo 4,7%, para 21,5 mil barris/dia, por parada em Bahia, a PetroRecôncavo vai voltar a passar de 22 mil em dezembro?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2027-01-04T18:00:00-03:00",
+   "crit": "Sim, se a produção média diária de dezembro de 2026 divulgada pela PetroRecôncavo for superior a 22,0 mil barris de óleo equivalente por dia (boe/d). Não, se for igual ou inferior. Se o dado não for divulgado até 31/1/2027, a pergunta será retirada.",
+   "src": "PetroRecôncavo (comunicados de produção no site de RI e na CVM)",
+   "desc": "A queda de novembro foi atribuída a uma parada programada de manutenção numa unidade de processamento de gás de parceiros.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/klabin-petroreconcavo-tupy-romi-hypera-e-mais-acoes-para-acompanhar-hoje/"
+    }
+   ]
+  },
+  {
+   "id": "d20261211-esp-1",
+   "cat": "Esporte",
+   "q": "Rebaixado e sem Eduardo Baptista para 2027, o Internacional vai anunciar oficialmente o novo técnico até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2026-12-12T08:00:00-03:00",
+   "crit": "Sim, se o Sport Club Internacional anunciar oficialmente, até 31/12/2026, o técnico do time principal para 2027 (site ou redes oficiais do clube). Não, se não houver anúncio até essa data. Interino não conta.",
+   "src": "Sport Club Internacional (site e redes oficiais)",
+   "desc": "O clube escolhe o novo presidente neste sábado (12/12); os dois concorrentes já disseram que técnico e executivo não seguem.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/eduardo-baptista-e-fabinho-soldado-nao-seguem-no-inter-apos-rebaixamento"
+    }
+   ]
+  },
+  {
+   "id": "d20261211-esp-2",
+   "cat": "Esporte",
+   "q": "No sorteio da Copa do Mundo Feminina de 2027, nesta sexta, o Brasil vai cair no grupo com uma seleção europeia do pote 2?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.72,
+    0.28
+   ],
+   "close": "2026-12-11T12:00:00-03:00",
+   "crit": "Sim, se a seleção do pote 2 sorteada para o grupo do Brasil (A) for Holanda, Suécia, Dinamarca, Noruega, Itália ou Islândia, conforme o resultado oficial do sorteio da Fifa. Não, se for Coreia do Norte ou Austrália. Se o sorteio não ocorrer até 14/12/2026, a pergunta será retirada.",
+   "src": "Fifa (resultado oficial do sorteio da Copa do Mundo Feminina 2027)",
+   "desc": "O sorteio é às 13h30 no MAM, no Rio. Seis das oito seleções do pote 2 são europeias. O torneio será de 24/6 a 25/7/2027.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/copa-do-mundo-feminina-sorteio-dos-grupos-acontece-nesta-sexta-feira"
+    }
+   ]
+  },
+  {
+   "id": "d20261211-pol-1",
+   "cat": "Política",
+   "q": "Aprovada em 1º turno por 356 a 116, a PEC do ajuste fiscal vai ter mais de 356 votos a favor no 2º turno na Câmara?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2026-12-11T12:00:00-03:00",
+   "crit": "Sim, se, até 18/12/2026, a Câmara aprovar a PEC do ajuste fiscal em segundo turno com mais de 356 votos favoráveis, conforme o painel de votação no site da Câmara. Não, se tiver 356 votos ou menos, se for rejeitada ou se o 2º turno não ocorrer até essa data.",
+   "src": "Câmara dos Deputados (resultado da votação nominal)",
+   "desc": "São necessários 308 votos em cada turno. O relator manteve o texto do Senado para a PEC não precisar voltar àquela Casa.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/camara-aprova-pec-do-ajuste-fiscal-de-lula-em-primeiro-turno"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/camara-aprova-pec-do-ajuste-fiscal-proposta-pelo-governo-lula/"
+    }
+   ]
+  },
+  {
+   "id": "d20261211-pol-2",
+   "cat": "Política",
+   "q": "Aprovada na comissão com meta de superávit de R$ 73,2 bilhões, a LDO de 2027 vai passar no plenário do Congresso até 22/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.78,
+    0.22
+   ],
+   "close": "2026-12-14T18:00:00-03:00",
+   "crit": "Sim, se o projeto da LDO de 2027 for aprovado em sessão conjunta do Congresso Nacional até 22/12/2026, conforme o site do Congresso Nacional. Não, caso contrário.",
+   "src": "Congresso Nacional (congressonacional.leg.br)",
+   "desc": "A Comissão Mista de Orçamento aprovou o texto-base em 9/12, com meta de 0,5% do PIB; o recesso começa depois de 22/12.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/cmo-aprova-texto-base-da-ldo-de-2027-e-deixa-destaques-para-quinta"
+    }
+   ]
   }
  ],
  "resolutions": {
@@ -10875,6 +11163,14 @@
   "d20261209-eco-3": {
    "outcome": 0,
    "evidence": "https://g1.globo.com/economia/noticia/2026/12/09/senado-federal-aprova-aliquota-de-105percent-para-novo-tributo-do-governo-sobre-consumo-em-2027.ghtml"
+  },
+  "d20261207-neg-2": {
+   "outcome": 0,
+   "evidence": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx"
+  },
+  "d20261209-fin-2": {
+   "outcome": 0,
+   "evidence": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=10/12/2026&dataFinal=10/12/2026"
   }
  },
  "withdrawn": [
