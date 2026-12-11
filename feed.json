@@ -9218,6 +9218,33 @@
      "url": "https://www.metropoles.com/esportes/real-madrid-esta-disposto-a-vender-vini-jr-por-130-milhoes-de-euros"
     }
    ]
+  },
+  {
+   "id": "d20261210-pol-6",
+   "cat": "Política",
+   "q": "Lula promete mandar ainda nesta semana o projeto contra os supersalários: a Câmara vai aprová-lo antes do recesso, até 18/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.15,
+    0.85
+   ],
+   "close": "2026-12-14T12:00:00-03:00",
+   "crit": "Sim, se até 18/12/2026 o Plenário da Câmara dos Deputados aprovar (texto-base votado) o projeto de lei enviado pelo Poder Executivo para limitar pagamentos acima do teto do funcionalismo (supersalários), conforme a página de tramitação no site da Câmara. Não, se o projeto não for enviado, não for votado ou for rejeitado no Plenário até essa data.",
+   "src": "Câmara dos Deputados (camara.leg.br), página de tramitação da proposição",
+   "desc": "Em 10/12, Lula disse que enviará nesta semana um projeto para restringir verbas que permitem salários acima do teto de R$ 46.366,19. O Congresso deve encerrar os trabalhos do ano em 18/12.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/lula-diz-que-enviara-ao-congresso-nesta-semana-projeto-sobre-supersalarios"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/ajuste-fiscal-governo-enviara-projeto-de-lei-para-combater-supersalarios"
+    }
+   ]
   }
  ],
  "resolutions": {
