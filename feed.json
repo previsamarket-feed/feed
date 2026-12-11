@@ -9533,6 +9533,56 @@
      "url": "https://www.metropoles.com/brasil/cmo-aprova-texto-base-da-ldo-de-2027-e-deixa-destaques-para-quinta"
     }
    ]
+  },
+  {
+   "id": "d20261211-fin-3",
+   "cat": "Finanças",
+   "q": "Aprovado na Câmara Legislativa por 17 a 7, o projeto que autoriza o DF a vender o controle do BRB, de preferência ao governo federal, vai virar lei publicada no Diário Oficial do DF até 18/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2026-12-11T15:00:00-03:00",
+   "crit": "Sim, se até 18/12/2026 a lei resultante do PL 2.551/2026, que autoriza a venda das ações do DF no BRB (federalização ou privatização), for sancionada, total ou parcialmente, e publicada no Diário Oficial do Distrito Federal. Não, se não houver essa publicação até a data.",
+   "src": "Diário Oficial do Distrito Federal (dodf.df.gov.br)",
+   "desc": "A CLDF aprovou o projeto na madrugada de 10/12 e enviou a redação final à governadora; a expectativa é de sanção nos próximos dias.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/grande-angular/presidente-da-cldf-envia-a-celina-projeto-aprovado-para-venda-do-brb"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/grande-angular/cldf-aprova-venda-brb"
+    }
+   ]
+  },
+  {
+   "id": "d20261211-fin-4",
+   "cat": "Finanças",
+   "q": "Com sinais de alívio no conflito com o Irã, o Brent desabou quase 5%, para US$ 85,81. O barril vai terminar 2026 abaixo de US$ 80?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.28,
+    0.72
+   ],
+   "close": "2026-12-14T18:00:00-03:00",
+   "crit": "Sim, se o preço de ajuste (settlement) do contrato futuro de petróleo Brent de primeiro vencimento na ICE, no último pregão de 2026, ficar abaixo de US$ 80,00 por barril. Não, se ficar em US$ 80,00 ou acima.",
+   "src": "ICE Futures Europe (ice.com) / EIA (eia.gov)",
+   "desc": "Em 11/12, o Brent caía 4,82%, a US$ 85,81, com a votação na Câmara dos EUA para limitar a guerra e a troca de governo em Israel.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-com-cautela-sobre-ia-e-petroleo-desaba-4/"
+    }
+   ]
   }
  ],
  "resolutions": {
