@@ -9656,6 +9656,33 @@
      "url": "https://g1.globo.com/economia/noticia/2026/12/10/itau-recebe-aval-nos-eua-para-abrir-banco-e-aguarda-ultima-autorizacao-para-operar-no-pais.ghtml"
     }
    ]
+  },
+  {
+   "id": "d20261211-tec-3",
+   "cat": "Tecnologia",
+   "q": "Com a Cide-Digital de 5% sobre big techs a caminho da sanção, Lula vai vetar o desconto de até 75% para empresas com muito emprego formal?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.2,
+    0.8
+   ],
+   "close": "2026-12-11T21:00:00-03:00",
+   "crit": "Sim, se, até 31/12/2026, a lei do ajuste fiscal for sancionada e publicada no Diário Oficial da União com veto ao dispositivo que permite reduzir em até 75% a Cide-Digital para empresas de uso intensivo de mão de obra formal. Não, se a lei for sancionada com esse desconto mantido ou se não houver sanção publicada até essa data.",
+   "src": "Diário Oficial da União e Palácio do Planalto (mensagem de veto e texto da lei sancionada)",
+   "desc": "A Câmara aprovou o projeto na madrugada de 11/12, rejeitou 3 das 9 emendas do Senado e o enviou à sanção. A alíquota de 5% pode cair a 1,25% para quem emprega muito no país; a vigência está prevista para abril de 2027.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/camara-aprova-pl-que-taxa-big-techs-e-bancos"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/ajuste-fiscal-entenda-o-que-diz-pl-que-taxa-big-techs-aprovado-na-camara"
+    }
+   ]
   }
  ],
  "resolutions": {
