@@ -163,29 +163,6 @@
    ]
   },
   {
-   "id": "d20261028-fin-4",
-   "cat": "Finanças",
-   "q": "O governo vai oficializar IOF sobre LCI, LCA e outros títulos isentos até 30/11/2026?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.25,
-    0.75
-   ],
-   "close": "2026-11-27T18:00:00-03:00",
-   "crit": "Sim, se até 30/11/2026 for publicado no Diário Oficial da União decreto, medida provisória ou lei que fixe alíquota de IOF acima de zero para LCI, LCA, CRI, CRA ou debêntures incentivadas. Não, caso contrário.",
-   "src": "Diário Oficial da União",
-   "desc": "Com o Ibovespa em queda de quase 3% em 28/10, o mercado reage a relatos de que o governo estuda cobrar IOF sobre títulos hoje com alíquota zero.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-estresse-continua-por-que-indice-cai-forte-apos-terca-mais-tranquila-no-mercado-28102026/"
-    }
-   ]
-  },
-  {
    "id": "d20261028-pol-3",
    "cat": "Política",
    "q": "Flávio Bolsonaro, que chegou aos EUA em 28/10, voltará ao Brasil até 12/12/2026?",
@@ -244,33 +221,6 @@
    ]
   },
   {
-   "id": "d20261028-pol-6",
-   "cat": "Política",
-   "q": "O Senado vai fixar a alíquota de referência da CBS de 2027 em 11% ou mais, depois de o TCU propor 11,3%?",
-   "outs": [
-    "Sim, 11% ou mais",
-    "Não, abaixo de 11% ou sem definição"
-   ],
-   "p": [
-    0.6,
-    0.4
-   ],
-   "close": "2026-11-09T12:00:00-03:00",
-   "crit": "Sim, se, até 15/12/2026, o Senado Federal publicar a resolução com a alíquota de referência da CBS para 2027 em 11,0% ou mais. Não, se fixar um percentual abaixo de 11,0% ou se não houver resolução publicada até 15/12/2026. Fonte: site do Senado e Diário Oficial da União.",
-   "src": "Senado Federal e Diário Oficial da União (resolução da alíquota de referência da CBS)",
-   "desc": "O TCU propôs 11,3% para a CBS em 2027, acima das estimativas do governo (8,8% em 2024 e 9,21% do Comitê Gestor em julho). O Senado tem até 15/12 para decidir.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/tcu-propoe-aliquota-de-113-para-a-cbs-em-2027-acima-do-previsto-pelo-governo/"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/reforma-tributaria-tcu-propoe-aliquota-da-cbs-em-113"
-    }
-   ]
-  },
-  {
    "id": "d20261028-tec-1",
    "cat": "Tecnologia",
    "q": "A Apple vai liberar o Apple Intelligence na China continental até 31/12/2026?",
@@ -294,29 +244,6 @@
    ]
   },
   {
-   "id": "d20261029-fin-1",
-   "cat": "Finanças",
-   "q": "O Fed, que manteve os juros em 3,75% a 4,00% com dois votos por alta, vai elevar a taxa na reunião de dezembro?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.55,
-    0.45
-   ],
-   "close": "2026-12-07T12:00:00-03:00",
-   "crit": "Sim, se o comunicado do FOMC da reunião de dezembro de 2026, divulgado até 12/12/2026, elevar a faixa da taxa de juros dos EUA acima de 3,75% a 4,00%. Não, se mantiver ou reduzir.",
-   "src": "Federal Reserve (comunicado do FOMC)",
-   "desc": "Em 28/10 o Fed manteve a faixa, em decisão não unânime: dois membros votaram por alta de 0,25 ponto. O mercado ainda espera alta em dezembro, segundo a InfoMoney.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-28102026/"
-    }
-   ]
-  },
-  {
    "id": "d20261029-pol-1",
    "cat": "Política",
    "q": "A Câmara vai criar comissão especial para analisar a PEC do voto distrital misto, que a presidência da Casa quer discutir ainda este ano?",
@@ -332,29 +259,6 @@
    "crit": "Sim, se até 15/12/2026 a Câmara criar ou instalar comissão especial para analisar PEC que institua o sistema distrital misto, conforme Agência Câmara ou site da Câmara dos Deputados. Não, caso contrário.",
    "src": "Câmara dos Deputados (Agência Câmara e site oficial)",
    "desc": "Em 28/10 o presidente da Câmara disse que a Casa vai discutir neste ano uma PEC para adotar o voto distrital misto a partir de 2034, com transição em 2030. PT e PL não participaram da articulação.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/camara-ira-discutir-este-ano-voto-distrital-misto-para-2034-diz-motta"
-    }
-   ]
-  },
-  {
-   "id": "d20261029-pol-2",
-   "cat": "Política",
-   "q": "A Câmara vai instalar até 30/11 o grupo de trabalho sobre as regras de conteúdo político pago nas redes sociais?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.6,
-    0.4
-   ],
-   "close": "2026-11-20T18:00:00-03:00",
-   "crit": "Sim, se até 30/11/2026 a presidência da Câmara publicar ato criando ou instalar o grupo de trabalho sobre conteúdo político pago nas redes sociais, conforme Agência Câmara ou site oficial. Não, caso contrário.",
-   "src": "Câmara dos Deputados (Agência Câmara e site oficial)",
-   "desc": "Em 28/10 a presidência da Câmara anunciou que formará um grupo de trabalho para revisar o código eleitoral no tema do conteúdo pago em redes, chamado de prioridade para os próximos meses.",
    "news": [
     {
      "name": "Metrópoles",
@@ -486,29 +390,6 @@
    ]
   },
   {
-   "id": "d20261030-neg-3",
-   "cat": "Negócios",
-   "q": "Com as ações em queda no ano, a Vale, cujo CFO falou em oportunidade de recompras, vai anunciar um novo programa de recompra de ações até 30/11/2026?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.3,
-    0.7
-   ],
-   "close": "2026-11-27T18:00:00-03:00",
-   "crit": "Sim, se a Vale divulgar, por Fato Relevante ou Comunicado ao Mercado na CVM ou no site de Relações com Investidores, a aprovação de um novo programa de recompra de ações entre 31/10/2026 e 30/11/2026. Não, se não houver esse anúncio no período.",
-   "src": "CVM e site de Relações com Investidores da Vale (vale.com/investidores)",
-   "desc": "Depois do balanço do 3º trimestre, o CFO disse que a queda das ações abre espaço para recomprar papéis e que dividendos extraordinários são improváveis este ano.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/vale3-vale-balanco-3t26-teleconferencia-coletiva/"
-    }
-   ]
-  },
-  {
    "id": "d20261030-pol-2",
    "cat": "Política",
    "q": "O TSE vai diplomar o presidente e o vice-presidente eleitos em 2026 até 18/12/2026?",
@@ -528,52 +409,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-27102026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261030-pol-4",
-   "cat": "Política",
-   "q": "Depois de o Senado aprovar o fim da escala 6x1 por 75 votos a 1, senadores vão protocolar até 20/11 uma nova PEC para ajustar as regras de categorias com jornadas diferenciadas?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.45,
-    0.55
-   ],
-   "close": "2026-11-13T18:00:00-03:00",
-   "crit": "Sim, se até 20/11/2026 for protocolada no Senado Federal uma PEC (nova proposta de emenda à Constituição) cujo texto trate de regras ou exceções da jornada de trabalho para categorias com jornadas diferenciadas, conforme o site do Senado. Não, caso contrário.",
-   "src": "Senado Federal (www25.senado.leg.br)",
-   "desc": "A PEC do fim da 6x1 passou no Senado em 14/10; agora senadores discutem um texto à parte para tratar de setores com escalas próprias, e a lei complementar para MEIs e pequenas empresas segue pendente.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/fim-da-escala-6x1-veja-quais-profissionais-ficam-de-fora-da-nova-regra"
-    }
-   ]
-  },
-  {
-   "id": "d20261031-eco-3",
-   "cat": "Economia",
-   "q": "Depois de o TCU sugerir alíquota de 11,3% para a CBS em 2027, bem acima dos 9,2% estimados antes, o Senado fixará a alíquota de referência em 11,3% ou mais, até 15/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.3,
-    0.7
-   ],
-   "close": "2026-11-20T18:00:00-03:00",
-   "crit": "Sim, se o Senado Federal aprovar, até 15/12/2026, resolução que fixe a alíquota de referência da CBS para 2027 em 11,3% ou mais. Não, se fixar um valor menor ou se não aprovar a resolução até essa data. Fonte: Senado Federal (Diário Oficial da União).",
-   "src": "Senado Federal e Diário Oficial da União",
-   "desc": "O TCU aprovou sugestão de CBS de 11,3% em 2027, com base em dados da Receita; o governo estimava 8,8% em 2024 e o Comitê Gestor do IBS, cerca de 9,2%. Cabe ao Senado fixar o valor final até 15/12.",
-   "news": [
-    {
-     "name": "g1",
-     "url": "https://g1.globo.com/economia/noticia/2026/10/31/reforma-tributaria-novo-imposto-sobre-consumo-pode-ficar-acima-de-30percent-e-superar-o-de-paises-ricos-veja-a-comparacao.ghtml"
     }
    ]
   },
@@ -626,52 +461,6 @@
      "url": "https://www.metropoles.com/entretenimento/disney-planeja-demissao-em-massa-para-reduzir-20-nos-custos"
     }
    ]
-  },
-  {
-   "id": "d20261104-eco-4",
-   "cat": "Economia",
-   "q": "O Copom manteve a Selic em 13,75% e falou em \"aumento significativo das incertezas\": na reunião de dezembro, a taxa vai subir?",
-   "outs": [
-    "Manter em 13,75%",
-    "Cortar a taxa",
-    "Elevar a taxa"
-   ],
-   "p": [
-    0.62,
-    0.08,
-    0.3
-   ],
-   "close": "2026-11-30T18:00:00-03:00",
-   "crit": "Vale o comunicado do Copom da reunião de dezembro de 2026, divulgado pelo Banco Central: manter a Selic em 13,75% ao ano, cortá-la (qualquer valor) ou elevá-la (qualquer valor).",
-   "src": "Banco Central do Brasil (comunicado do Copom)",
-   "desc": "Em 4/11 a decisão foi unânime, com Focus de inflação em 5,2% para 2026 e viés altista nos riscos. Há quem veja novo corte distante e quem aposte em alta.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/banco-central-copom-decisao-selic-04112026/"
-    },
-    {
-     "name": "g1",
-     "url": "https://g1.globo.com/economia/noticia/2026/11/04/copom-mantem-taxa-basica-de-juros-da-economia-em-1375percent-ao-ano.ghtml"
-    }
-   ]
-  },
-  {
-   "id": "d20261104-fin-7",
-   "cat": "Finanças",
-   "q": "Depois de montar uma mesa de crédito privado, o Itaú (ITUB4) terminará novembro com a ação em alta no mês na B3?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-30T09:00:00-03:00",
-   "crit": "Sim, se o preço de fechamento da ITUB4 na B3 em 30/11/2026 for maior que o de 30/10/2026; Não, se for igual ou menor.",
-   "src": "B3 (cotação de fechamento da ITUB4)",
-   "desc": "O Itaú criou uma mesa dedicada a títulos de dívida emitidos por empresas, informou a CNN Brasil em 4/11/2026. A pergunta acompanha o desempenho da ação no mês."
   },
   {
    "id": "d20261104-pol-3",
@@ -762,29 +551,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/colunas/matheus-leitao/adiar-a-reforma-tributaria-atrasa-devolucao-de-imposto-aos-mais-pobres"
-    }
-   ]
-  },
-  {
-   "id": "d20261105-eco-5",
-   "cat": "Economia",
-   "q": "Com o endividamento das famílias em 81,6% em outubro, após dois recuos seguidos e o Desenrola 2.0, a taxa de novembro da CNC ficará acima de 81,6%?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.45,
-    0.55
-   ],
-   "close": "2026-12-01T18:00:00-03:00",
-   "crit": "Sim, se a Pesquisa de Endividamento e Inadimplência do Consumidor (Peic) da CNC referente a novembro de 2026 mostrar percentual de famílias endividadas acima de 81,6%. Não, se for igual ou inferior a 81,6%. A fonte é o relatório da CNC divulgado em dezembro de 2026.",
-   "src": "CNC (Peic de novembro de 2026)",
-   "desc": "Em outubro, 81,6% das famílias tinham dívidas, 0,1 ponto a menos que em setembro, mas 2,1 pontos acima de um ano antes.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/endividamento-das-familias-recua-pelo-2o-mes-seguido-e-atinge-816"
     }
    ]
   },
@@ -1015,29 +781,6 @@
    ]
   },
   {
-   "id": "d20261107-tec-4",
-   "cat": "Tecnologia",
-   "q": "Depois de a Casa Civil prometer a regulamentação do Redata, o programa de incentivos a data centers, para as próximas duas semanas, o decreto será publicado no Diário Oficial até 30/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-13T18:00:00-03:00",
-   "crit": "Sim, se o decreto (ou outro ato federal) que regulamenta a lei do Redata for publicado no Diário Oficial da União até 30/11/2026. Não, se não houver publicação até essa data. Fonte: Diário Oficial da União.",
-   "src": "Diário Oficial da União (imprensa.gov.br)",
-   "desc": "Na sexta (6/11), após reunião do CNPE, a ministra da Casa Civil disse que os termos estão praticamente finalizados e que o anúncio deve vir em cerca de duas semanas. O governo defende que data centers produzam a própria energia.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/lula-diz-que-energia-eletrica-do-povo-nao-podera-ser-usada-para-data-center/"
-    }
-   ]
-  },
-  {
    "id": "d20261108-eco-1",
    "cat": "Economia",
    "q": "Com a inflação acima do teto da meta e analistas debatendo o assunto, o CMN vai alterar a meta de inflação de 3% até 31/12/2026?",
@@ -1134,29 +877,6 @@
    ]
   },
   {
-   "id": "d20261111-fin-2",
-   "cat": "Finanças",
-   "q": "Com a ata do Copom indicando pausa nos cortes sem prazo definido, o Copom manterá a Selic em 13,75% em dezembro?",
-   "outs": [
-    "Sim, mantém em 13,75%",
-    "Não, altera a taxa"
-   ],
-   "p": [
-    0.65,
-    0.35
-   ],
-   "close": "2026-12-07T18:00:00-03:00",
-   "crit": "Sim, se o comunicado da reunião do Copom de dezembro de 2026 (8 e 9/12) mantiver a meta da Selic em 13,75% ao ano. Não, se a taxa for elevada ou reduzida. Se a reunião não ocorrer até 11/12/2026, a pergunta será retirada.",
-   "src": "Banco Central do Brasil (comunicado do Copom)",
-   "desc": "A ata de 10/11 manteve a leitura de pausa nos cortes; o mercado discute se o próximo movimento será de queda ou de alta.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/decisao-copom-manutencao-taxa-selic-pressao-fiscal/"
-    }
-   ]
-  },
-  {
    "id": "d20261111-pol-2",
    "cat": "Política",
    "q": "Apesar de tributaristas pedirem adiar o teste da reforma tributária para 2028, o Congresso vai aprovar esse adiamento até 31/12?",
@@ -1226,29 +946,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/santander-aumenta-oferta-e-comprara-10-do-santander-brasil-por-19-bilhao-de-euros/"
-    }
-   ]
-  },
-  {
-   "id": "d20261112-neg-4",
-   "cat": "Negócios",
-   "q": "Depois de deixar de pagar R$ 1,2 bilhão em debêntures com vencimento em 9/11, a Braskem vai informar ao mercado, até 30/11, que regularizou o pagamento desses papéis?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.15,
-    0.85
-   ],
-   "close": "2026-11-27T18:00:00-03:00",
-   "crit": "Sim, se a Braskem divulgar, até 30/11/2026, fato relevante ou comunicado oficial (CVM/B3) informando o pagamento, total ou parcial, dos juros e da amortização das debêntures de R$ 1,2 bilhão que venceram em 9/11. Não, se não houver esse comunicado até essa data.",
-   "src": "Fatos relevantes e comunicados da Braskem na CVM e na B3",
-   "desc": "A empresa citou a recuperação extrajudicial, em andamento desde agosto, e a suspensão judicial de cobranças de 120 dias para justificar o não pagamento. Ela não informou quando pretende regularizar.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/braskem-deixa-de-pagar-debentures-de-r-12-bilhao-e-cita-recuperacao-extrajudicial/"
     }
    ]
   },
@@ -1355,29 +1052,6 @@
    ]
   },
   {
-   "id": "d20261114-eco-1",
-   "cat": "Economia",
-   "q": "O Copom vai manter a Selic em 13,75% na reunião que termina em 9/12, a última do ano?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.6,
-    0.4
-   ],
-   "close": "2026-12-08T12:00:00-03:00",
-   "crit": "Sim, se o comunicado do Copom divulgado em 9/12/2026 mantiver a meta da Selic em 13,75% ao ano. Não, se elevar ou reduzir a taxa.",
-   "src": "Banco Central do Brasil (comunicado do Copom)",
-   "desc": "O Copom manteve a Selic em 13,75% em 4/11 e sinalizou juros altos por mais tempo; a inflação em 12 meses segue acima do teto da meta.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10112026/"
-    }
-   ]
-  },
-  {
    "id": "d20261114-eco-2",
    "cat": "Economia",
    "q": "O IPCA de novembro, que o IBGE divulga em dezembro, vai ficar acima dos 0,14% de outubro?",
@@ -1401,29 +1075,6 @@
    ]
   },
   {
-   "id": "d20261114-neg-1",
-   "cat": "Negócios",
-   "q": "A Magazine Luiza (MGLU3), que subiu forte após o balanço do 3º tri, fechará 27/11 acima do fechamento de 13/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.48,
-    0.52
-   ],
-   "close": "2026-11-27T10:00:00-03:00",
-   "crit": "Sim, se o fechamento de MGLU3 em 27/11/2026 for superior ao de 13/11/2026, conforme a B3. Não, se for igual ou inferior.",
-   "src": "B3 (cotação de fechamento de MGLU3)",
-   "desc": "A varejista teve lucro ajustado de R$ 14 milhões no 3º tri (queda de 34% em um ano) e analistas debatem se a alta é recuperação ou repique.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/magalu-mglu3-dispara-apos-balanco-recuperacao-ganha-forca-ou-e-so-repique/"
-    }
-   ]
-  },
-  {
    "id": "d20261114-pol-3",
    "cat": "Política",
    "q": "Com a Câmara pedindo ao STF que derrube seis pontos da liminar de Dino sobre a escala 6x1, o Supremo vai alterar ao menos um deles até 16/12?",
@@ -1443,31 +1094,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/brasil/fim-da-6x1-camara-pede-que-stf-derrube-parte-das-regras-fixadas-por-dino"
-    }
-   ]
-  },
-  {
-   "id": "d20261115-eco-2",
-   "cat": "Economia",
-   "q": "Com a Selic em 13,75% e o Focus apostando em juros altos por mais tempo, o Copom vai manter a taxa na reunião de 8 e 9 de dezembro?",
-   "outs": [
-    "Mantém",
-    "Reduz",
-    "Aumenta"
-   ],
-   "p": [
-    0.7,
-    0.12,
-    0.18
-   ],
-   "close": "2026-12-07T18:00:00-03:00",
-   "crit": "Mantém, se o comunicado do Copom de 09/12/2026 fixar a Selic meta em 13,75% ao ano. Reduz, se fixar abaixo disso. Aumenta, se fixar acima. Fonte: Banco Central.",
-   "src": "Banco Central do Brasil (comunicado do Copom)",
-   "desc": "A última reunião do ano do Copom acontece em 8 e 9 de dezembro. A Selic está em 13,75% ao ano.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/minhas-financas/calendario-copom-2026/"
     }
    ]
   },
@@ -1564,29 +1190,6 @@
    ]
   },
   {
-   "id": "d20261116-neg-1",
-   "cat": "Negócios",
-   "q": "Depois de reverter o lucro e registrar prejuízo de R$ 352 milhões no 3º trimestre, a Americanas (AMER3) fechará 27/11 acima do fechamento de 13/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.45,
-    0.55
-   ],
-   "close": "2026-11-27T10:00:00-03:00",
-   "crit": "Sim, se o fechamento de AMER3 na B3 em 27/11/2026 for maior que o fechamento de 13/11/2026. Não, se for igual ou menor.",
-   "src": "B3 (cotação de fechamento de AMER3)",
-   "desc": "A varejista divulgou prejuízo de R$ 352 milhões no 3º trimestre de 2026, revertendo o lucro de um ano antes.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/americanas-amer3-resultados-terceiro-trimestre-2026/"
-    }
-   ]
-  },
-  {
    "id": "d20261116-neg-3",
    "cat": "Negócios",
    "q": "Depois de a ação cair quase 30% com o corte na projeção de lucro e de o governo estudar trocar o comando do Banco do Brasil, o banco vai anunciar a saída ou a substituição da sua presidente até 31/12?",
@@ -1675,29 +1278,6 @@
     {
      "name": "g1",
      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/11/17/aneel-forma-maioria-para-recomendar-o-encerramento-antecipado-da-concessao-da-enel-em-sp.ghtml"
-    }
-   ]
-  },
-  {
-   "id": "d20261118-fin-3",
-   "cat": "Finanças",
-   "q": "Depois de a ata do Fed mostrar que quase todos os dirigentes veem novas altas de juros, o banco central americano vai elevar a taxa de 3,75%-4% ao ano na reunião de 8 e 9 de dezembro?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.72,
-    0.28
-   ],
-   "close": "2026-12-08T18:00:00-03:00",
-   "crit": "Sim, se o comunicado do Fed (FOMC) divulgado em 9/12/2026 anunciar aumento da faixa-alvo dos Fed Funds acima de 3,75%-4,00%. Não, se a faixa for mantida ou reduzida.",
-   "src": "Federal Reserve (comunicado do FOMC de 9/12/2026)",
-   "desc": "O Fed subiu os juros em setembro e manteve a faixa em outubro, por 10 votos a 2. A ata divulgada em 18/11 diz que dois dirigentes admitem discutir alta maior que 0,25 ponto em dezembro, se a inflação vier ruim.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/dirigentes-do-fed-projetam-altas-de-juros-e-tem-cautela-com-ia-na-inflacao-diz-ata/"
     }
    ]
   },
@@ -1817,33 +1397,6 @@
    ]
   },
   {
-   "id": "d20261119-fin-2",
-   "cat": "Finanças",
-   "q": "O Copom, que manteve a Selic em 13,75% na última reunião, vai mantê-la nesse nível na decisão de 9/12?",
-   "outs": [
-    "Sim, mantém em 13,75%",
-    "Não, altera a taxa"
-   ],
-   "p": [
-    0.72,
-    0.28
-   ],
-   "close": "2026-12-08T12:00:00-03:00",
-   "crit": "Sim, se o comunicado do Copom de 9/12/2026 mantiver a Selic em 13,75% ao ano. Não, se subir ou cair.",
-   "src": "Banco Central do Brasil (comunicado do Copom)",
-   "desc": "A última reunião do ano do Copom é em 8 e 9 de dezembro, com inflação de alimentos e fiscal em debate.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/minhas-financas/calendario-copom-2026/"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/calendario-economico-da-semana-inflacao-e-destaque-no-brasil-e-nos-estados-unidos/"
-    }
-   ]
-  },
-  {
    "id": "d20261119-pol-5",
    "cat": "Política",
    "q": "Com Moraes levando a Lei da Dosimetria ao plenário virtual do STF de 4 a 15/12, o julgamento será concluído, com resultado proclamado, até 15/12?",
@@ -1886,29 +1439,6 @@
     {
      "name": "g1",
      "url": "https://g1.globo.com/mundo/noticia/2026/11/20/trump-brasil-filipinas.ghtml"
-    }
-   ]
-  },
-  {
-   "id": "d20261120-fin-4",
-   "cat": "Finanças",
-   "q": "Com o Bitcoin na mínima de mais de dois anos, perto de US$ 57 mil, ele fechará 27/11 acima de US$ 60 mil?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.35,
-    0.65
-   ],
-   "close": "2026-11-27T10:00:00-03:00",
-   "crit": "Sim, se a cotação de fechamento diário (23h59 UTC) do Bitcoin em 27/11/2026 for superior a US$ 60.000, conforme o histórico do CoinMarketCap. Não, se for igual ou inferior.",
-   "src": "CoinMarketCap (coinmarketcap.com/currencies/bitcoin/historical-data)",
-   "desc": "O Bitcoin caiu até US$ 57.716 em 20/11, o menor valor desde setembro de 2024, com saídas de ETFs e o tombo do setor de IA; a pergunta mede se ele recupera os US$ 60 mil em uma semana.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/bitcoin-cai-abaixo-de-us-60-mil-pela-primeira-vez-desde-julho/"
     }
    ]
   },
@@ -2206,58 +1736,6 @@
    ]
   },
   {
-   "id": "d20261124-pol-3",
-   "cat": "Política",
-   "q": "Com Lula autorizando a Fazenda a preparar uma PEC para limitar despesas obrigatórias, mas com o governo descartando outra PEC em 2026, o texto será protocolado no Congresso até 31/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.3,
-    0.7
-   ],
-   "close": "2026-12-10T12:00:00-03:00",
-   "crit": "Sim, se, até 31/12/2026, uma PEC do Poder Executivo para conter o crescimento de despesas obrigatórias da União for protocolada na Câmara ou no Senado, conforme o registro de proposições. Não, se isso não ocorrer até essa data.",
-   "src": "Câmara dos Deputados e Senado Federal (registro de proposições)",
-   "desc": "A Fazenda defende a medida para aprofundar o ajuste a partir de 2027, mas a ala política resiste e o momento de envio ao Congresso ainda está em discussão.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/lula-autoriza-nova-pec-para-conter-gastos-com-saude-educacao-e-emendas/"
-    }
-   ]
-  },
-  {
-   "id": "d20261125-eco-2",
-   "cat": "Economia",
-   "q": "Com a Selic em 13,75% e o Copom falando em \"aumento significativo das incertezas\", o que o comitê decidirá na reunião de 8 e 9 de dezembro?",
-   "outs": [
-    "Mantém em 13,75%",
-    "Eleva a Selic",
-    "Reduz a Selic"
-   ],
-   "p": [
-    0.6,
-    0.3,
-    0.1
-   ],
-   "close": "2026-12-07T18:00:00-03:00",
-   "crit": "Vence a opção que corresponder à decisão sobre a meta da Selic anunciada pelo Banco Central ao fim da reunião do Copom de 8 e 9/12/2026: manutenção em 13,75% ao ano, elevação ou redução. Fonte: comunicado do Copom em 9/12/2026.",
-   "src": "Banco Central do Brasil (comunicado do Copom)",
-   "desc": "Na reunião de novembro o Copom manteve a taxa e citou maior incerteza no cenário. A próxima decisão é a última do ano e acontece depois da divulgação do PIB do 3º trimestre.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/banco-central-copom-decisao-selic-04112026/"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/copom-mantem-taxa-selic-e-juros-ficam-em-1375-ao-ano"
-    }
-   ]
-  },
-  {
    "id": "d20261125-eco-3",
    "cat": "Economia",
    "q": "Com os subsídios aos combustíveis já em cerca de R$ 75 bilhões no ano, o governo vai estender a ajuda ao diesel também para 2027?",
@@ -2339,106 +1817,6 @@
    ]
   },
   {
-   "id": "d20261125-neg-1",
-   "cat": "Negócios",
-   "q": "Depois de apresentar plano de investimentos de US$ 122 bilhões e dividendo extra, a Petrobras (PETR4) fechará 4/12 acima do fechamento de 25/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-26T10:00:00-03:00",
-   "crit": "Sim, se o fechamento oficial de PETR4 em 4/12/2026 for superior ao fechamento de 25/11/2026, segundo a B3. Não, se for igual ou inferior.",
-   "src": "B3 (cotações históricas de PETR4)",
-   "desc": "O plano de negócios dividiu opiniões: dividendo extra de um lado, investimento maior do outro.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/petrobras-eleva-investimentos-e-surpreende-com-dividendo-extra-mas-divide-opinioes/"
-    }
-   ]
-  },
-  {
-   "id": "d20261125-neg-2",
-   "cat": "Negócios",
-   "q": "Com a ação em queda forte no ano e a troca de comando em estudo, o Banco do Brasil (BBAS3) fechará 4/12 acima do fechamento de 25/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-26T10:00:00-03:00",
-   "crit": "Sim, se o fechamento oficial de BBAS3 em 4/12/2026 for superior ao fechamento de 25/11/2026, segundo a B3. Não, se for igual ou inferior.",
-   "src": "B3 (cotações históricas de BBAS3)",
-   "desc": "O banco perdeu valor de mercado depois de cortar a projeção de lucro. A pergunta compara o fechamento de duas datas.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23112026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261125-neg-3",
-   "cat": "Negócios",
-   "q": "Depois de cair até 9% com a proposta dos EUA de taxar em 10% os aviões prontos do Brasil, a Embraer (EMBJ3) fechará 4/12 acima do fechamento de 25/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-26T10:00:00-03:00",
-   "crit": "Sim, se o fechamento oficial de EMBJ3 em 4/12/2026 for superior ao fechamento de 25/11/2026, segundo a B3. Não, se for igual ou inferior.",
-   "src": "B3 (cotações históricas de EMBJ3)",
-   "desc": "A tarifa ainda é só proposta: a audiência pública nos EUA está marcada para 14/1/2027. A pergunta compara o fechamento de duas datas.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/embraer-embj3-acao-cai-forte-com-proposta-dos-eua-para-taxar-aeronaves-brasileiras/"
-    },
-    {
-     "name": "g1",
-     "url": "https://g1.globo.com/economia/noticia/2026/11/25/acoes-embraer-eua.ghtml"
-    }
-   ]
-  },
-  {
-   "id": "d20261125-neg-4",
-   "cat": "Negócios",
-   "q": "A Black Friday vai faturar R$ 13,3 bilhões ou mais no comércio eletrônico entre 26 e 29/11, como projeta a Confi Neotrust?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.28,
-    0.72
-   ],
-   "close": "2026-11-26T12:00:00-03:00",
-   "crit": "Sim, se o primeiro balanço consolidado da Confi Neotrust para 26 a 29/11/2026 apontar faturamento do comércio eletrônico de R$ 13,3 bilhões ou mais. Não, se apontar menos. Sem balanço até 10/12, a pergunta será retirada.",
-   "src": "Confi Neotrust (balanço da Black Friday 2026)",
-   "desc": "A projeção representa alta de 20,7% sobre os mesmos dias de 2025. Já a CNC, em outro recorte do varejo, prevê crescimento de 1,8% nas vendas da data, citando juros e inflação.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/business/black-friday-forte-e-varejo-tradicional-quebrado-o-paradoxo-brasileiro/"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/vendas-black-friday-2026-juros-inflacao-cnc/"
-    }
-   ]
-  },
-  {
    "id": "d20261125-pol-1",
    "cat": "Política",
    "q": "Com o governo definindo a equipe para 2027, o Planalto anunciará oficialmente o novo ministro da Casa Civil até 15/12?",
@@ -2493,33 +1871,6 @@
    ]
   },
   {
-   "id": "d20261125-tec-2",
-   "cat": "Tecnologia",
-   "q": "Com GTA 6 batendo US$ 3,79 bilhões em vendas no primeiro dia, a Take-Two (TTWO) fechará 4/12 acima do fechamento de 25/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-26T10:00:00-03:00",
-   "crit": "Sim, se o fechamento oficial de TTWO em 4/12/2026 for superior ao fechamento de 25/11/2026, segundo a Nasdaq. Não, se for igual ou inferior.",
-   "src": "Nasdaq (cotação histórica de TTWO)",
-   "desc": "O jogo estreou com recorde de vendas e virou assunto de investidores e de gamers. A pergunta compara o fechamento de duas datas.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/consumo/gta-6-recorde-us379-bilhoes-lancamento/"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/colunas/metropoles-games/gta-6-atinge-marca-historica-de-r-22-bilhoes-em-vendas"
-    }
-   ]
-  },
-  {
    "id": "d20261126-eco-1",
    "cat": "Economia",
    "q": "O salário mínimo de 2027 será fixado abaixo dos R$ 1.741 previstos no projeto de Orçamento enviado ao Congresso?",
@@ -2543,29 +1894,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/brasil/confira-os-principais-pontos-do-orcamento-de-2027-enviado-ao-congresso"
-    }
-   ]
-  },
-  {
-   "id": "d20261126-eco-2",
-   "cat": "Economia",
-   "q": "A PEC que mantém o IPI sobre alguns produtos até o Imposto Seletivo começar a ser cobrado será promulgada até 31/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.6,
-    0.4
-   ],
-   "close": "2026-12-10T18:00:00-03:00",
-   "crit": "Sim, se a emenda constitucional originada da PEC 22/2026, que mantém o IPI sobre produtos do Imposto Seletivo durante a transição, for promulgada pelo Congresso até 31/12/2026, conforme o Diário Oficial da União ou os portais da Câmara e do Senado. Não, caso contrário.",
-   "src": "Congresso Nacional e Diário Oficial da União",
-   "desc": "O governo enviou a proposta à Câmara em novembro. Ela precisa de dois turnos em cada Casa, e o recesso parlamentar começa em 22/12.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/alem-do-pacote-fiscal-veja-pautas-economicas-que-governo-tenta-aprovar-ate-dezembro/"
     }
    ]
   },
@@ -2639,29 +1967,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/brasil/entidades-do-agro-comercio-e-transporte-acionam-stf-para-adiar-reforma-tributaria/"
-    }
-   ]
-  },
-  {
-   "id": "d20261126-fin-1",
-   "cat": "Finanças",
-   "q": "Depois de saída líquida de R$ 8,8 bilhões em outubro, a poupança vai fechar novembro com mais saques do que depósitos?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.7,
-    0.3
-   ],
-   "close": "2026-12-02T18:00:00-03:00",
-   "crit": "Sim, se o relatório de poupança do Banco Central referente a novembro de 2026 mostrar captação líquida negativa no total (SBPE e rural). Não, se a captação líquida for zero ou positiva. Se o dado não for divulgado até 15/12/2026, a pergunta será retirada.",
-   "src": "Banco Central (relatório de poupança)",
-   "desc": "A caderneta teve mais retiradas do que depósitos em setembro e em outubro, segundo o Banco Central.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/brasileiros-sacaram-r-88-bilhoes-da-poupanca-em-outubro-diz-bc"
     }
    ]
   },
@@ -2873,29 +2178,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/mundo/china-ameaca-retaliar-contra-eua-apos-restricao-a-gigantes-da-telefonia"
-    }
-   ]
-  },
-  {
-   "id": "d20261127-eco-2",
-   "cat": "Economia",
-   "q": "Às vésperas do Natal, o IBGE vai mostrar que o varejo cresceu mais em outubro do que o 0,2% de setembro?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-12-07T18:00:00-03:00",
-   "crit": "Sim, se o IBGE divulgar, até 18/12/2026, alta do volume de vendas do varejo em outubro frente a setembro (com ajuste sazonal) maior que 0,2%. Não, se for 0,2% ou menos. Sem divulgação até essa data, a pergunta será retirada.",
-   "src": "IBGE (Pesquisa Mensal de Comércio, PMC)",
-   "desc": "O comércio avançou 0,2% em setembro e 1,7% em 12 meses.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/vendas-no-varejo-sobem-02-em-setembro-e-17-em-12-meses-diz-ibge"
     }
    ]
   },
@@ -3253,33 +2535,6 @@
    ]
   },
   {
-   "id": "d20261127-tec-3",
-   "cat": "Tecnologia",
-   "q": "Com parecer prometido para 8/12, o Senado vai aprovar até 22/12 o projeto do streaming, que prevê cobrar até 4% do faturamento das plataformas?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.65,
-    0.35
-   ],
-   "close": "2026-12-08T12:00:00-03:00",
-   "crit": "Sim, se o Plenário do Senado aprovar, até 22/12/2026, o projeto que regulamenta os serviços de streaming (PL 2.331/2022, com as mudanças feitas pela Câmara), mesmo com alterações nas alíquotas. Não, se a votação não ocorrer até essa data ou se o projeto for rejeitado.",
-   "src": "Senado Federal (tramitação do PL 2.331/2022)",
-   "desc": "A Câmara aprovou o texto em novembro de 2025. No Senado, o relator busca acordo, e plataformas e parte do setor audiovisual divergem.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/colunas/paulo-cappelli/governo-trump-monitora-projeto-no-senado-brasileiro"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/colunas/milena-teixeira/pl-do-streaming-alvo-de-wagner-moura-tem-votacao-prevista-no-senado"
-    }
-   ]
-  },
-  {
    "id": "d20261128-eco-1",
    "cat": "Economia",
    "q": "Com o recesso chegando, o Congresso vai aprovar a LDO de 2027, base do Orçamento, até 17/12?",
@@ -3499,29 +2754,6 @@
    ]
   },
   {
-   "id": "d20261128-neg-3",
-   "cat": "Negócios",
-   "q": "Com empresas de energia e telefonia pedindo sanção sem cortes, a lei que limita o aluguel de postes vai sair com algum veto?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.7,
-    0.3
-   ],
-   "close": "2026-12-02T18:00:00-03:00",
-   "crit": "Sim, se o PL 3220/2019 for sancionado com ao menos um veto (parcial ou total), conforme publicação no Diário Oficial da União, no prazo que vai até 10/12/2026. Não, se virar lei sem nenhum veto, inclusive por sanção tácita.",
-   "src": "Diário Oficial da União e Senado Federal",
-   "desc": "Aprovado pelo Congresso em 18/11, o projeto prevê teto para o aluguel de postes usados por empresas de telecomunicações. O prazo de sanção ou veto termina em 10/12.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/brasil/senado-aprova-regras-para-compartilhamento-de-postes-entre-energia-e-telecomunicacoes/"
-    }
-   ]
-  },
-  {
    "id": "d20261128-neg-4",
    "cat": "Negócios",
    "q": "Musk diz que o Google quer alugar mais computação da SpaceX, além dos US$ 920 milhões por mês: a ampliação será oficializada até 31/1/2027?",
@@ -3679,33 +2911,6 @@
     {
      "name": "g1",
      "url": "https://g1.globo.com/politica/noticia/2026/11/28/ministro-da-educacao-diz-que-pe-de-meia-universitario-comeca-em-marco.ghtml"
-    }
-   ]
-  },
-  {
-   "id": "d20261128-pol-5",
-   "cat": "Política",
-   "q": "Depois de Netanyahu oferecer um rodízio no cargo, o rival Eisenkot vai fechar o novo governo de Israel até 6/12, sem pedir mais prazo?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.4,
-    0.6
-   ],
-   "close": "2026-11-30T18:00:00-03:00",
-   "crit": "Sim, se Gadi Eisenkot informar oficialmente à Presidência ou ao Parlamento de Israel, até 6/12/2026, que formou o governo, sem usar a prorrogação. Não, se até essa data não informar, pedir mais prazo ou devolver o mandato.",
-   "src": "Presidência de Israel e Knesset (comunicados)",
-   "desc": "Eisenkot recebeu o mandato para formar o governo, e a maioria exige 61 das 120 cadeiras. Em 28/11, Netanyahu propôs um governo de unidade com rodízio, em que o rival comandaria primeiro.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/mundo/opositor-de-netanyahu-convida-partido-do-premie-para-negociar-coalizao"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/mundo/presidente-de-israel-escolhe-rival-de-netanyahu-para-formar-novo-governo"
     }
    ]
   },
@@ -3963,29 +3168,6 @@
    ]
   },
   {
-   "id": "d20261129-pol-3",
-   "cat": "Política",
-   "q": "Com a vaga no STF em aberto, Lula e Alcolumbre vão se reunir pessoalmente até 11/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.7,
-    0.3
-   ],
-   "close": "2026-12-04T18:00:00-03:00",
-   "crit": "Sim, se, entre 29/11 e 11/12/2026, o presidente da República e o presidente do Senado tiverem uma reunião presencial registrada na agenda oficial ou confirmada pela Presidência ou pelo Senado. Eventos públicos com outras autoridades não contam.",
-   "src": "Presidência da República (agenda oficial) e Senado Federal",
-   "desc": "Uma conversa esperada para 18/11 não aconteceu. O presidente do Senado defende um nome para a vaga, e a indicação cabe ao presidente da República.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/alcolumbre-insiste-em-pacheco-para-vaga-no-stf-e-espera-reuniao-com-lula"
-    }
-   ]
-  },
-  {
    "id": "d20261129-pol-4",
    "cat": "Política",
    "q": "O Senado vai aprovar em plenário, até 18/12, o projeto que afrouxa a quarentena de 36 meses para dirigir agências reguladoras?",
@@ -4082,29 +3264,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/mundo/trump-assina-decreto-e-renomeia-ia-como-superinteligencia-nos-eua"
-    }
-   ]
-  },
-  {
-   "id": "d20261130-eco-1",
-   "cat": "Economia",
-   "q": "Na cúpula de 3 e 4/12, o Mercosul e a Coreia do Sul vão anunciar oficialmente a retomada das negociações de livre-comércio?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.55,
-    0.45
-   ],
-   "close": "2026-12-02T18:00:00-03:00",
-   "crit": "Sim, se até 4/12/2026 o Mercosul, o Itamaraty ou o governo da Coreia do Sul anunciar oficialmente a abertura ou retomada das negociações de um acordo comercial entre o bloco e o país. Não, se não houver esse anúncio até essa data.",
-   "src": "Mercosul (mercosur.int) e Ministério das Relações Exteriores",
-   "desc": "As conversas começaram em 2018 e pararam em 2021. Em fevereiro, Brasil e Coreia do Sul concordaram em destravá-las; a cúpula do bloco é em Montevidéu.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/mundo/lula-finalizar-acordo-mercosul-coreia"
     }
    ]
   },
@@ -4228,31 +3387,6 @@
     {
      "name": "g1",
      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/europa-esta-pagando-mais-pelo-farelo-de-soja-argentino-do-que-pelo-brasileiro-com-lei-antidesmatamento-prestes-a-entrar-em-vigor.ghtml"
-    }
-   ]
-  },
-  {
-   "id": "d20261130-esp-1",
-   "cat": "Esporte",
-   "q": "Quem leva Arsenal x Real Madrid, em 9/12, pela fase de liga da Champions League?",
-   "outs": [
-    "Arsenal",
-    "Empate",
-    "Real Madrid"
-   ],
-   "p": [
-    0.45,
-    0.27,
-    0.28
-   ],
-   "close": "2026-12-09T14:00:00-03:00",
-   "crit": "Vence a opção correspondente ao resultado após os 90 minutos mais acréscimos, conforme o site oficial da UEFA. Se o jogo não for disputado em 9/12/2026, a pergunta será retirada.",
-   "src": "UEFA (uefa.com)",
-   "desc": "Um dos confrontos mais fortes da sexta rodada da fase de liga, com mando do time inglês.",
-   "news": [
-    {
-     "name": "TNT Sports",
-     "url": "https://tntsports.com.br/secao/championsleague/"
     }
    ]
   },
@@ -4449,29 +3583,6 @@
    ]
   },
   {
-   "id": "d20261130-neg-5",
-   "cat": "Negócios",
-   "q": "Com o minério em queda pelo terceiro mês e o Vale Day nesta terça em Nova York, a Vale (VALE3) fechará 4/12 acima do fechamento de 30/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-12-01T10:00:00-03:00",
-   "crit": "Sim, se o preço de fechamento de VALE3 na B3 em 4/12/2026 for maior que o de 30/11/2026, com ajuste por proventos se houver. Não, se for igual ou menor.",
-   "src": "B3 (cotação de fechamento de VALE3)",
-   "desc": "No encontro anual com investidores, em 1º/12, analistas esperam respostas sobre minério, frete e projeções para 2027. No ano, a ação acumulava queda de mais de 20%, segundo o InfoMoney.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/o-que-a-vale-vale3-deve-dizer-ao-mercado-no-vale-day-nesta-terca/"
-    }
-   ]
-  },
-  {
    "id": "d20261130-pol-1",
    "cat": "Política",
    "q": "A comissão mista do Congresso vai aprovar até 22/12 o parecer da medida provisória das alíquotas do \"imposto do pecado\"?",
@@ -4591,29 +3702,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/colunas/metropoles-games/the-game-awards-2026-veja-os-brasileiros-que-disputam-premio-internacional"
-    }
-   ]
-  },
-  {
-   "id": "d20261201-eco-1",
-   "cat": "Economia",
-   "q": "Depois de subir para R$ 5,60, a projeção do Focus para o dólar no fim de 2026 vai cair no boletim de 7/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.55,
-    0.45
-   ],
-   "close": "2026-12-04T18:00:00-03:00",
-   "crit": "Sim, se o Boletim Focus divulgado em 07/12/2026 trouxer mediana do câmbio para o fim de 2026 abaixo de R$ 5,60. Não, se for R$ 5,60 ou mais.",
-   "src": "Banco Central do Brasil (Boletim Focus)",
-   "desc": "No boletim de 30/11, a projeção do câmbio para o fim de 2026 passou de R$ 5,55 para R$ 5,60.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-30112026/"
     }
    ]
   },
@@ -4891,29 +3979,6 @@
    ]
   },
   {
-   "id": "d20261201-neg-4",
-   "cat": "Negócios",
-   "q": "Depois de a Arsesp autorizar reajuste médio de 6,2% nas tarifas da Sabesp a partir de janeiro de 2027, a ação SBSP3 fechará 4/12 acima do fechamento de 1/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.52,
-    0.48
-   ],
-   "close": "2026-12-02T10:00:00-03:00",
-   "crit": "Sim, se o preço de fechamento de SBSP3 no pregão da B3 de 4/12/2026 for maior que o fechamento de 1/12/2026, conforme os dados oficiais da B3. Não, se for igual ou menor, ou se não houver pregão em alguma das datas.",
-   "src": "B3 (cotações oficiais de fechamento de SBSP3)",
-   "desc": "Em 1º/12, a Sabesp informou em fato relevante que a Arsesp autorizou reajuste nominal médio de 6,2% nas tarifas de aplicação a partir de 1º/1/2027; a diferença para a tarifa de equilíbrio será coberta pelo fundo estadual de universalização do saneamento.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/brasil/sabesp-anuncia-reajuste-tarifario-medio-de-62-a-partir-de-janeiro-de-2027/"
-    }
-   ]
-  },
-  {
    "id": "d20261201-pol-2",
    "cat": "Política",
    "q": "Em conversas para fortalecer as bancadas, PSDB e MDB vão anunciar até 31/3/2027 a decisão de formar uma federação?",
@@ -5067,33 +4132,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/brasil/governo-se-diz-surpreso-com-pib-culpa-juros-e-ve-retomada-no-4o-trimestre"
-    }
-   ]
-  },
-  {
-   "id": "d20261202-eco-4",
-   "cat": "Economia",
-   "q": "Com o PIB em queda de 0,4% no 3º trimestre, o governo vai enviar ao Congresso até 22/12 a PEC do novo pacote fiscal?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.3,
-    0.7
-   ],
-   "close": "2026-12-11T18:00:00-03:00",
-   "crit": "Sim, se a Câmara ou o Senado registrar, até 22/12/2026, uma PEC de autoria do Poder Executivo com medidas de ajuste fiscal. Não, se não houver esse registro até a data. Anúncio sem envio do texto não conta.",
-   "src": "Câmara dos Deputados, Senado Federal e Diário Oficial da União",
-   "desc": "O ministro da Fazenda confirmou em 2/12 que o governo prepara um novo pacote, provavelmente por PEC, e o líder do PT no Senado falou em enviar e votar ainda neste ano.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/durigan-confirma-novo-pacote-fiscal-e-diz-ser-natural-queda-do-pib-com-juros-altos/"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/governo-quer-apresentar-e-votar-novo-pacote-fiscal-ainda-neste-ano-diz-lider-do-pt/"
     }
    ]
   },
@@ -5405,33 +4443,6 @@
    ]
   },
   {
-   "id": "d20261203-eco-2",
-   "cat": "Economia",
-   "q": "Com o PT falando em um ajuste de até R$ 1 trilhão, a PEC fiscal do governo vai propor limite ou corte nas emendas parlamentares?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.3,
-    0.7
-   ],
-   "close": "2026-12-08T18:00:00-03:00",
-   "crit": "Sim, se uma PEC de ajuste fiscal enviada pelo Executivo ao Congresso até 22/12/2026 tiver dispositivo que limite, reduza ou bloqueie emendas parlamentares. Não, se o texto enviado não tiver isso ou se não houver envio até essa data.",
-   "src": "Câmara dos Deputados, Senado Federal e Diário Oficial da União",
-   "desc": "A bancada do PT na Câmara defende medidas sobre emendas, supersalários e aposentadoria militar.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/pt-prepara-pacote-de-de-ajuste-de-r-1-trilhao-com-cortes-em-privilegios-e-emendas/"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/durigan-governo-acredita-em-aprovacao-de-pacote-fiscal-ainda-neste-ano"
-    }
-   ]
-  },
-  {
    "id": "d20261203-eco-3",
    "cat": "Economia",
    "q": "Com resistências dentro do próprio bloco, o Mercosul e o Canadá vão anunciar a conclusão das negociações de livre-comércio até 31/3/2027?",
@@ -5668,29 +4679,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/economia/ueda-presidente-do-boj-sinaliza-possivel-alta-de-juros-no-japao-em-dezembro/"
-    }
-   ]
-  },
-  {
-   "id": "d20261203-fin-2",
-   "cat": "Finanças",
-   "q": "Em um mês de dólar pressionado, o fluxo cambial de novembro vai fechar negativo, com mais dólares saindo do que entrando no país?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.55,
-    0.45
-   ],
-   "close": "2026-12-08T18:00:00-03:00",
-   "crit": "Sim, se o Banco Central divulgar fluxo cambial total (comercial mais financeiro) negativo para o mês fechado de novembro de 2026. Não, se for zero ou positivo. Sem divulgação até 18/12, a pergunta será retirada.",
-   "src": "Banco Central do Brasil (fluxo cambial)",
-   "desc": "O dado do mês fechado sai na divulgação semanal do Banco Central.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-desempenho-02122026-pregao-pib-e-durigan-e-trabuco-no-radar/"
     }
    ]
   },
@@ -6075,31 +5063,6 @@
    ]
   },
   {
-   "id": "d20261204-esp-1",
-   "cat": "Esporte",
-   "q": "Quem leva Barcelona x Manchester City, em 8/12, pela fase de liga da Champions League?",
-   "outs": [
-    "Barcelona",
-    "Empate",
-    "Manchester City"
-   ],
-   "p": [
-    0.46,
-    0.22,
-    0.32
-   ],
-   "close": "2026-12-08T12:00:00-03:00",
-   "crit": "Vale o resultado ao fim do tempo regulamentar de Barcelona x Manchester City, em 08/12/2026, segundo a UEFA. Se o jogo não for disputado até 10/12, a pergunta será retirada.",
-   "src": "UEFA (resultado oficial da partida)",
-   "desc": "Na 6ª rodada, o time espanhol chega com 12 pontos e o inglês com 10.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/com-gol-de-gabriel-jesus-barcelona-goleia-o-sabah-pela-champions-league"
-    }
-   ]
-  },
-  {
    "id": "d20261204-esp-2",
    "cat": "Esporte",
    "q": "Sem Rafael Guanaes para 2027, o Mirassol vai anunciar o novo técnico até 31/12?",
@@ -6192,29 +5155,6 @@
    ]
   },
   {
-   "id": "d20261204-fin-1",
-   "cat": "Finanças",
-   "q": "Com a Selic em 13,75% e a incerteza em alta, o Copom vai decidir os juros por unanimidade em 9/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.88,
-    0.12
-   ],
-   "close": "2026-12-09T12:00:00-03:00",
-   "crit": "Sim, se o comunicado do Copom de 09/12/2026 registrar que todos os membros votaram na mesma decisão. Não, se houver ao menos um voto divergente.",
-   "src": "Banco Central (comunicado do Copom)",
-   "desc": "O comitê se reúne em 8 e 9 de dezembro, na última decisão do ano.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/minhas-financas/calendario-copom-2026/"
-    }
-   ]
-  },
-  {
    "id": "d20261204-fin-2",
    "cat": "Finanças",
    "q": "Com as taxas do Tesouro disparando, o governo vai cancelar algum leilão tradicional de títulos entre 7 e 18/12?",
@@ -6234,29 +5174,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-03122026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261204-fin-3",
-   "cat": "Finanças",
-   "q": "Com o pacote fiscal esperado, o Ibovespa vai fechar a segunda-feira, 7/12, acima do fechamento de 4/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.45,
-    0.55
-   ],
-   "close": "2026-12-07T09:00:00-03:00",
-   "crit": "Sim, se o Ibovespa fechar o pregão de 07/12/2026 acima do fechamento de 04/12/2026, segundo a B3. Não, se ficar igual ou abaixo.",
-   "src": "B3 (fechamento do Ibovespa)",
-   "desc": "A Bolsa vem de quedas enquanto os investidores aguardam as medidas para as contas públicas.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/lula-alcolumbre-e-motta-fazem-acordo-para-anunciar-ajuste-fiscal-na-sexta-feira/"
     }
    ]
   },
@@ -6449,29 +5366,6 @@
    ]
   },
   {
-   "id": "d20261205-eco-1",
-   "cat": "Economia",
-   "q": "Com o Fed prestes a decidir os juros, a inflação ao consumidor nos EUA em 12 meses vai acelerar em novembro?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-12-07T23:00:00-03:00",
-   "crit": "Sim, se o CPI-U (sem ajuste sazonal) em 12 meses até novembro de 2026, divulgado pelo BLS, for maior que o de 12 meses até outubro. Não, se for igual ou menor. Sem divulgação até 31/12, a pergunta será retirada.",
-   "src": "U.S. Bureau of Labor Statistics (Consumer Price Index)",
-   "desc": "O índice de novembro sai neste mês e pesa nas expectativas sobre o rumo dos juros americanos.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/payroll-dos-eua-estagnacao-juros-fed/"
-    }
-   ]
-  },
-  {
    "id": "d20261205-eco-2",
    "cat": "Economia",
    "q": "Depois de bandeira verde em dezembro, a conta de luz vai começar 2027 também sem cobrança extra em janeiro?",
@@ -6491,31 +5385,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/brasil/aneel-mantem-bandeira-verde-na-conta-de-luz-de-dezembro-sem-custo-extra"
-    }
-   ]
-  },
-  {
-   "id": "d20261205-esp-1",
-   "cat": "Esporte",
-   "q": "Na estreia no Intercontinental, quem leva Palmeiras x Toluca, em 9/12, no tempo normal?",
-   "outs": [
-    "Palmeiras",
-    "Empate",
-    "Toluca"
-   ],
-   "p": [
-    0.58,
-    0.25,
-    0.17
-   ],
-   "close": "2026-12-08T23:00:00-03:00",
-   "crit": "Vale o resultado de Palmeiras x Toluca em 09/12/2026 após 90 minutos mais acréscimos (sem prorrogação e pênaltis), conforme a súmula da Fifa. Se o jogo não for disputado até 11/12, a pergunta será retirada.",
-   "src": "Fifa (Copa Intercontinental)",
-   "desc": "O campeão da Libertadores enfrenta o time mexicano em Doha.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/palmeiras-enfrenta-toluca-no-intercontinental-apos-titulo-da-libertadores"
     }
    ]
   },
@@ -6612,29 +5481,6 @@
    ]
   },
   {
-   "id": "d20261205-fin-2",
-   "cat": "Finanças",
-   "q": "Com novo aumento de juros esperado, o Fed vai projetar que a taxa suba ainda mais em 2027?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-12-08T18:00:00-03:00",
-   "crit": "Sim, se nas projeções (SEP) da reunião de dezembro de 2026 a mediana da taxa de juros para o fim de 2027 for maior que a mediana para o fim de 2026. Não, se for igual ou menor, ou se não houver projeções.",
-   "src": "Federal Reserve (Summary of Economic Projections)",
-   "desc": "O banco central americano decide em 9/12 e publica as projeções dos dirigentes para os próximos anos.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/payroll-dos-eua-estagnacao-juros-fed/"
-    }
-   ]
-  },
-  {
    "id": "d20261205-fin-3",
    "cat": "Finanças",
    "q": "Depois de cair para perto de US$ 50 mil com o temor sobre criptografia, o Bitcoin fechará 11/12 acima de US$ 50 mil?",
@@ -6723,29 +5569,6 @@
     {
      "name": "g1",
      "url": "https://g1.globo.com/carros/noticia/2026/12/05/byd-dolphin-mini-e-o-carro-mais-vendido-no-varejo-em-novembro.ghtml"
-    }
-   ]
-  },
-  {
-   "id": "d20261205-neg-4",
-   "cat": "Negócios",
-   "q": "Com o órgão ambiental do RJ exigindo a parada de três equipamentos, a licença para a usina da CSN em Volta Redonda seguir operando será aprovada até 11/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.75,
-    0.25
-   ],
-   "close": "2026-12-07T18:00:00-03:00",
-   "crit": "Sim, se a Comissão Estadual de Controle Ambiental (CECA) do RJ aprovar até 11/12/2026, com ou sem condições, a licença ambiental da Usina Presidente Vargas. Não, se a votação for adiada para depois dessa data ou a licença for negada.",
-   "src": "CECA, Inea e Diário Oficial do Estado do Rio de Janeiro",
-   "desc": "A votação está prevista para 8/12; o acordo ambiental atual vence em 19/12.",
-   "news": [
-    {
-     "name": "g1",
-     "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/05/inea-descarta-fechamento-da-csn-mas-mantem-exigencia-de-parada-de-tres-equipamentos.ghtml"
     }
    ]
   },
@@ -6884,29 +5707,6 @@
     {
      "name": "g1",
      "url": "https://g1.globo.com/politica/noticia/2026/12/04/presidente-do-mdb-diz-que-se-reunira-com-lula-na-proxima-semana.ghtml"
-    }
-   ]
-  },
-  {
-   "id": "d20261205-tec-1",
-   "cat": "Tecnologia",
-   "q": "A TSMC, maior fabricante de chips do mundo, vai faturar mais em novembro do que em outubro, apesar das dúvidas sobre a IA?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.3,
-    0.7
-   ],
-   "close": "2026-12-08T18:00:00-03:00",
-   "crit": "Sim, se a receita mensal consolidada da TSMC de novembro de 2026 for maior que a de outubro de 2026, em dólares de Taiwan, conforme o relatório mensal da empresa. Não, se for igual ou menor.",
-   "src": "TSMC (relatório mensal de receita, investor.tsmc.com)",
-   "desc": "A receita mensal da empresa é um termômetro da demanda por chips de inteligência artificial.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/business/trump-promove-fabrica-da-tsmc-enquanto-escandalo-da-nvidia-ofusca-aposta-em-ia/"
     }
    ]
   },
@@ -7053,33 +5853,6 @@
    ]
   },
   {
-   "id": "d20261206-pol-1",
-   "cat": "Política",
-   "q": "A PEC do ajuste fiscal, que o governo prevê protocolar na segunda (7/12) com corte de até 30% em emendas impositivas, será protocolada no Senado até 11/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.75,
-    0.25
-   ],
-   "close": "2026-12-06T22:00:00-03:00",
-   "crit": "Sim, se a PEC constar como protocolada no Senado Federal até 11/12/2026. Não, caso contrário.",
-   "src": "Senado Federal (tramitação de matérias)",
-   "desc": "O texto prevê gatilhos de contenção de despesas e revisão de fundos; a estimativa é de R$ 50 bi a R$ 80 bi.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/lula-aprova-pec-do-ajuste-fiscal-e-texto-deve-ser-protocolado-nesta-segunda"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/anuncio-de-novo-pacote-fiscal-do-governo-deve-acontecer-na-proxima-semana/"
-    }
-   ]
-  },
-  {
    "id": "d20261206-pol-2",
    "cat": "Política",
    "q": "Com auditores cobrando nome da carreira, o governo vai anunciar um auditor fiscal de carreira como secretário da Receita Federal até 31/1/2027?",
@@ -7149,29 +5922,6 @@
    ]
   },
   {
-   "id": "d20261206-tec-1",
-   "cat": "Tecnologia",
-   "q": "Depois de cair 7,8% com notícia de atraso no relatório trimestral, a Nvidia vai entregar o 10-Q à SEC até 18/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.55,
-    0.45
-   ],
-   "close": "2026-12-07T12:00:00-03:00",
-   "crit": "Sim, se o 10-Q do trimestre mais recente da Nvidia constar no EDGAR da SEC até 18/12/2026. Não, caso contrário.",
-   "src": "SEC (EDGAR)",
-   "desc": "As ações caíram 7,81% em 4/12 após relato de que a empresa atrasaria o formulário.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/nasdaq-e-sp-500-caem-com-nvidia-apos-noticia-de-atraso-de-relatorio-trimestral/"
-    }
-   ]
-  },
-  {
    "id": "d20261206-tec-2",
    "cat": "Tecnologia",
    "q": "Em meio à notícia de que a OpenAI ficou abaixo das metas de receita, ela terá pedido de IPO (formulário S-1) público na SEC até 31/12?",
@@ -7191,29 +5941,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/nasdaq-e-sp-500-caem-com-nvidia-apos-noticia-de-atraso-de-relatorio-trimestral/"
-    }
-   ]
-  },
-  {
-   "id": "d20261207-eco-1",
-   "cat": "Economia",
-   "q": "O IBGE vai mostrar queda nas vendas do comércio varejista de outubro, na Pesquisa Mensal de Comércio desta terça (8/12), como o mercado projeta (-0,5%)?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.68,
-    0.32
-   ],
-   "close": "2026-12-08T07:00:00-03:00",
-   "crit": "Sim, se a variação mensal do volume de vendas do comércio varejista em outubro/2026 (série com ajuste sazonal), divulgada pelo IBGE em 8/12/2026, for negativa. Não, se for 0,0% ou positiva.",
-   "src": "IBGE (Pesquisa Mensal de Comércio, outubro/2026)",
-   "desc": "O mercado projeta recuo de 0,5% sobre setembro, num cenário de juros altos e atividade mais fraca; o PIB do 3º trimestre encolheu 0,4%.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/calendario-economico-decisao-de-juros-no-brasil-e-nos-eua-e-destaque-da-semana/"
     }
    ]
   },
@@ -7287,31 +6014,6 @@
    ]
   },
   {
-   "id": "d20261207-esp-1",
-   "cat": "Esporte",
-   "q": "Quem leva Arsenal x Real Madrid, em 9/12, pela fase de liga da Champions, com o Real líder (15 pontos) e o Arsenal em 7º (11)?",
-   "outs": [
-    "Arsenal",
-    "Empate",
-    "Real Madrid"
-   ],
-   "p": [
-    0.37,
-    0.27,
-    0.36
-   ],
-   "close": "2026-12-09T16:00:00-03:00",
-   "crit": "Vence a opção do resultado no tempo regulamentar (90 minutos mais acréscimos), conforme a súmula oficial da UEFA. Se o jogo não for realizado até 11/12/2026, a pergunta será retirada.",
-   "src": "UEFA (resultado oficial da partida)",
-   "desc": "Jogo da 6ª rodada, no Emirates, às 17h de Brasília; o Real chega com cinco vitórias em cinco jogos.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/rodada-da-champions-league-termina-com-real-madrid-lider-veja-resultados"
-    }
-   ]
-  },
-  {
    "id": "d20261207-esp-2",
    "cat": "Esporte",
    "q": "Flamengo, campeão brasileiro, ou Palmeiras, campeão da Libertadores e da Copa do Brasil: quem leva a Supercopa Rei de 24/1/2027?",
@@ -7358,33 +6060,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/esportes/apos-copa-do-brasil-palmeiras-busca-titulo-inedito-do-intercontinental"
-    }
-   ]
-  },
-  {
-   "id": "d20261207-fin-1",
-   "cat": "Finanças",
-   "q": "O Fed vai elevar os juros dos EUA na decisão de quarta (9/12), mesmo com a Casa Branca pedindo publicamente um corte?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.82,
-    0.18
-   ],
-   "close": "2026-12-09T12:00:00-03:00",
-   "crit": "Sim, se o comunicado do FOMC de 9/12/2026 anunciar aumento da meta da taxa de juros dos fundos federais. Não, se a taxa for mantida ou reduzida.",
-   "src": "Federal Reserve (comunicado do FOMC)",
-   "desc": "Ampla maioria do mercado espera alta de 0,25 ponto percentual, em meio a pressão política por juros menores.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-no-inicio-de-semana-marcada-por-decisao-do-fed/"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/calendario-economico-decisao-de-juros-no-brasil-e-nos-eua-e-destaque-da-semana/"
     }
    ]
   },
@@ -7520,29 +6195,6 @@
    ]
   },
   {
-   "id": "d20261207-neg-2",
-   "cat": "Negócios",
-   "q": "O Costco vai divulgar lucro por ação acima de US$ 4,88 no 1º trimestre fiscal, em resultado previsto para quinta (10/12)?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.6,
-    0.4
-   ],
-   "close": "2026-12-10T12:00:00-03:00",
-   "crit": "Sim, se o lucro por ação diluído do 1º trimestre fiscal de 2027 divulgado no comunicado de resultados do Costco em 10/12/2026 for superior a US$ 4,88. Não, se for igual ou inferior. Se a divulgação ocorrer depois de 11/12/2026, a pergunta será retirada.",
-   "src": "Costco Wholesale (comunicado de resultados, relações com investidores)",
-   "desc": "US$ 4,88 é a estimativa média de analistas; o varejista aparece entre os balanços da semana nos EUA.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-no-inicio-de-semana-marcada-por-decisao-do-fed/"
-    }
-   ]
-  },
-  {
    "id": "d20261207-neg-3",
    "cat": "Negócios",
    "q": "Com a oferta elevada para R$ 8 por ação, o fundo do Mubadala vai alcançar ao menos 20% da Kepler Weber (KEPL3) no leilão de 17/12?",
@@ -7662,29 +6314,6 @@
    ]
   },
   {
-   "id": "d20261207-tec-1",
-   "cat": "Tecnologia",
-   "q": "Na semana de balanços das empresas de IA, a Broadcom vai divulgar lucro por ação ajustado acima de US$ 3,45 no 4º trimestre fiscal, na quarta (9/12)?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.68,
-    0.32
-   ],
-   "close": "2026-12-09T12:00:00-03:00",
-   "crit": "Sim, se o lucro por ação ajustado (non-GAAP) do 4º trimestre fiscal de 2026, no comunicado de resultados da Broadcom de 9/12/2026, for superior a US$ 3,45. Não, se for igual ou inferior.",
-   "src": "Broadcom (comunicado de resultados, relações com investidores)",
-   "desc": "US$ 3,45 é a estimativa média de analistas; o resultado sai após o fechamento do mercado americano.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-no-inicio-de-semana-marcada-por-decisao-do-fed/"
-    }
-   ]
-  },
-  {
    "id": "d20261207-tec-2",
    "cat": "Tecnologia",
    "q": "Depois de cair 7,8% e fechar a US$ 138,81 em 4/12, com a notícia sobre atraso no relatório trimestral, a Nvidia (NVDA) fechará 18/12 acima desse valor?",
@@ -7777,79 +6406,6 @@
     {
      "name": "g1",
      "url": "https://g1.globo.com/economia/noticia/2026/12/07/governo-apresenta-propostas-para-limitar-gastos-cortar-emendas-e-aumentar-impostos-entenda.ghtml"
-    }
-   ]
-  },
-  {
-   "id": "d20261208-esp-1",
-   "cat": "Esporte",
-   "q": "Quem leva Liverpool x Porto, em 9/12, pela fase de liga da Champions League?",
-   "outs": [
-    "Liverpool",
-    "Empate",
-    "Porto"
-   ],
-   "p": [
-    0.62,
-    0.22,
-    0.16
-   ],
-   "close": "2026-12-09T14:00:00-03:00",
-   "crit": "Vale o resultado no tempo normal (90 minutos e acréscimos), conforme a Uefa. Se o jogo não terminar em 9/12/2026, a pergunta será retirada.",
-   "src": "Uefa (Champions League)",
-   "desc": "Jogo da 6ª rodada, às 17h de Brasília.",
-   "news": [
-    {
-     "name": "TNT Sports",
-     "url": "https://tntsports.com.br/secao/championsleague/"
-    }
-   ]
-  },
-  {
-   "id": "d20261208-esp-2",
-   "cat": "Esporte",
-   "q": "Quem leva Borussia Dortmund x Inter de Milão, em 9/12, pela fase de liga da Champions League?",
-   "outs": [
-    "Dortmund",
-    "Empate",
-    "Inter"
-   ],
-   "p": [
-    0.37,
-    0.27,
-    0.36
-   ],
-   "close": "2026-12-09T14:00:00-03:00",
-   "crit": "Vale o resultado no tempo normal (90 minutos e acréscimos), conforme a Uefa. Se o jogo não terminar em 9/12/2026, a pergunta será retirada.",
-   "src": "Uefa (Champions League)",
-   "desc": "Jogo da 6ª rodada, às 17h de Brasília.",
-   "news": [
-    {
-     "name": "TNT Sports",
-     "url": "https://tntsports.com.br/secao/championsleague/"
-    }
-   ]
-  },
-  {
-   "id": "d20261208-esp-3",
-   "cat": "Esporte",
-   "q": "Possível rival do Palmeiras no Catar, o PSG vai vencer o Aston Villa nesta terça (8/12) pela Champions?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.52,
-    0.48
-   ],
-   "close": "2026-12-08T14:00:00-03:00",
-   "crit": "Sim, se o PSG vencer o Aston Villa no tempo normal, conforme a Uefa. Não, em caso de empate ou vitória do Aston Villa. Se o jogo não terminar em 8/12/2026, a pergunta será retirada.",
-   "src": "Uefa (Champions League)",
-   "desc": "Jogo às 17h de Brasília, pela 6ª rodada da fase de liga.",
-   "news": [
-    {
-     "name": "TNT Sports",
-     "url": "https://tntsports.com.br/secao/championsleague/"
     }
    ]
   },
@@ -8257,33 +6813,6 @@
    ]
   },
   {
-   "id": "d20261209-eco-1",
-   "cat": "Economia",
-   "q": "O PL do ajuste fiscal, que cria Cide-Digital de 5% sobre big techs e eleva a CSLL dos bancos de 20% para 25%, será aprovado no mérito pela Câmara até 11/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.75,
-    0.25
-   ],
-   "close": "2026-12-09T09:30:00-03:00",
-   "crit": "Sim, se o plenário da Câmara dos Deputados aprovar o mérito do projeto de lei do ajuste fiscal (que trata da Cide-Digital e da CSLL dos bancos) até 11/12/2026, mesmo com alterações no texto. Não, se a votação do mérito não for concluída até essa data ou o projeto for rejeitado.",
-   "src": "Câmara dos Deputados (camara.leg.br, resultado de votação em plenário)",
-   "desc": "A Câmara aprovou a urgência por 318 votos a 153 e o presidente da Casa quer concluir o ajuste até sexta.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/camara-aprova-urgencia-de-pl-do-ajuste-fiscal-que-taxa-big-techs-e-bancos"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/congresso-tem-dia-d-sobre-medidas-de-ajuste-fiscal-do-governo-lula"
-    }
-   ]
-  },
-  {
    "id": "d20261209-eco-2",
    "cat": "Economia",
    "q": "O Tesouro vai concluir a emissão de títulos em iuanes, de até 5 bilhões de iuanes em duas tranches (3 e 5 anos), com liquidação até 17/12?",
@@ -8303,29 +6832,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-08122026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261209-eco-3",
-   "cat": "Economia",
-   "q": "Com o TCU calculando a alíquota da CBS em 11,3% e o relator defendendo cerca de 10%, o Senado vai aprovar em plenário, até 22/12, uma alíquota de referência abaixo de 11,3%?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-12-09T11:30:00-03:00",
-   "crit": "Sim, se o plenário do Senado aprovar até 22/12/2026 o projeto de resolução com alíquota de referência da CBS inferior a 11,3%. Não, se for aprovada alíquota de 11,3% ou mais, ou se não houver aprovação em plenário até essa data.",
-   "src": "Senado Federal (senado.leg.br, resultado de votação em plenário)",
-   "desc": "A CBS substitui PIS e Cofins a partir de 1º/1. A comissão de assuntos econômicos do Senado adiou a votação para hoje por falta de acordo sobre o cálculo da alíquota com o governo.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/reforma-tributaria-comissao-do-senado-deve-analisar-hoje-aliquota-da-cbs/"
     }
    ]
   },
@@ -8418,29 +6924,6 @@
    "crit": "Sim, se o fechamento oficial do Ibovespa em 11/12/2026 for superior a 168.866,78 pontos (fechamento de 7/12). Não, se for igual ou inferior.",
    "src": "B3 (fechamento oficial do Ibovespa)",
    "desc": "O índice acumula queda de 5,3% em dezembro, pressionado pelo pacote fiscal.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-08122026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261209-fin-2",
-   "cat": "Finanças",
-   "q": "Com o dólar subindo a R$ 5,72 em 8/12, a moeda vai fechar o pregão de 10/12 acima de R$ 5,72?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.45,
-    0.55
-   ],
-   "close": "2026-12-10T09:00:00-03:00",
-   "crit": "Sim, se o dólar comercial fechar 10/12/2026 acima de R$ 5,72 no fechamento divulgado pelo Banco Central ou pela B3. Não, se fechar em R$ 5,72 ou abaixo.",
-   "src": "Banco Central do Brasil e B3 (cotação de fechamento do dólar comercial)",
-   "desc": "O dólar fechou a R$ 5,691 em 7/12 e subiu no dia seguinte, com o mercado de olho no pacote fiscal e no Fed.",
    "news": [
     {
      "name": "InfoMoney",
@@ -9777,6 +8260,346 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/esportes/cbf-confirma-que-rodrigo-caetano-nao-permanecera-na-entidade"
+    }
+   ]
+  },
+  {
+   "id": "d20261212-eco-1",
+   "cat": "Economia",
+   "q": "Depois de concluir que o México prejudica o comércio americano, os EUA vão propor uma medida, como tarifa extra, até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2026-12-23T18:00:00-03:00",
+   "crit": "Sim, se, até 31/1/2027, o USTR publicar proposta de ação (tarifas ou outra restrição) na investigação da Seção 301 sobre o excesso de capacidade do México. Não, se não houver essa publicação até a data.",
+   "src": "USTR (ustr.gov) e Federal Register",
+   "desc": "Em 12/12, o escritório comercial dos EUA disse que práticas do México são passíveis de resposta e que ainda apresentará uma proposta.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/mundo/eua-ve-praticas-industriais-do-mexico-como-irrazoaveis-e-preve-retaliacoes"
+    }
+   ]
+  },
+  {
+   "id": "d20261212-eco-2",
+   "cat": "Economia",
+   "q": "Depois de a comida puxar o IPCA com alta de 1,70% em novembro, o grupo Alimentação vai subir menos em dezembro, mês da ceia?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2027-01-06T18:00:00-03:00",
+   "crit": "Sim, se o IBGE divulgar variação do grupo Alimentação e bebidas no IPCA de dezembro de 2026 menor que 1,70%. Não, se for igual ou maior. Vale a primeira divulgação.",
+   "src": "IBGE (IPCA)",
+   "desc": "Tomate, cebola e carnes puxaram a maior alta dos alimentos desde 2022 em novembro.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/alimentos-preco-carne.ghtml"
+    },
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/ceia-de-natal-fica-mais-cara-alimentos-em-casa-sobem-8percent-em-12-meses-e-porco-e-azeite-ajudam-a-economizar.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261212-fin-1",
+   "cat": "Finanças",
+   "q": "Com diretora do Fed defendendo mais duas ou três altas, os juros dos EUA vão subir de novo na primeira reunião de 2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2027-01-26T18:00:00-03:00",
+   "crit": "Sim, se o Federal Reserve anunciar, na primeira reunião do comitê de juros (FOMC) de 2027, aumento da faixa da taxa básica. Não, se mantiver ou reduzir.",
+   "src": "Federal Reserve (federalreserve.gov)",
+   "desc": "A diretora Lisa Cook disse em 11/12 que o aperto monetário ainda não foi suficiente.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/fed-ainda-precisa-elevar-juros-mais-duas-ou-tres-vezes-diz-lisa-cook/"
+    }
+   ]
+  },
+  {
+   "id": "d20261212-fin-2",
+   "cat": "Finanças",
+   "q": "Com a taxação de 5% sobre fundos imobiliários no pacote fiscal, o índice dos FIIs (IFIX) vai terminar dezembro em queda?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-23T18:00:00-03:00",
+   "crit": "Sim, se o fechamento do IFIX no último pregão de dezembro de 2026 for menor que o do último pregão de novembro, segundo a B3. Não, se for igual ou maior.",
+   "src": "B3 (índice IFIX)",
+   "desc": "A cobrança sobre fundos imobiliários e Fiagros está prevista para começar em 2027.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-imoveis-stock-pickers/"
+    }
+   ]
+  },
+  {
+   "id": "d20261212-tec-1",
+   "cat": "Tecnologia",
+   "q": "A chinesa DeepSeek, que mira valor de US$ 250 bilhões, vai protocolar o pedido de abertura de capital até 28/2/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.2,
+    0.8
+   ],
+   "close": "2027-01-29T18:00:00-03:00",
+   "crit": "Sim, se, até 28/2/2027, a DeepSeek ou uma bolsa ou órgão regulador informar oficialmente o protocolo do pedido de IPO ou do registro preparatório para listagem. Não, se houver só planos ou relatos de fontes.",
+   "src": "DeepSeek e bolsas/reguladores de valores da China ou de Hong Kong",
+   "desc": "Agência de notícias informou em 10/12 que a empresa de IA pretende avançar na listagem até fevereiro.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/tecnologia/noticia/2026/12/10/deepseek-mira-ipo-de-us-250-bilhoes-e-quer-entrar-para-o-grupo-das-gigantes-da-ia-ate-fevereiro-diz-agencia.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261212-tec-2",
+   "cat": "Tecnologia",
+   "q": "O governo dos EUA vai contestar oficialmente a nova taxa brasileira sobre big techs (Cide-Digital) até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se, de 12/12/2026 a 31/3/2027, o USTR, a Casa Branca ou o Departamento de Estado publicar documento ou declaração oficial criticando ou anunciando medida contra a Cide-Digital brasileira. Não, caso contrário.",
+   "src": "USTR, Casa Branca e Departamento de Estado dos EUA",
+   "desc": "O Congresso aprovou uma contribuição de 5% sobre a receita de grandes empresas de tecnologia, que aguarda sanção.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/minhas-financas/cide-digital-vai-deixar-delivery-netflix-uber-e-outros-servicos-mais-caros-entenda/"
+    },
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/tecnologia/noticia/2026/12/11/taxacao-e-regulacao-das-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261212-neg-1",
+   "cat": "Negócios",
+   "q": "A Netflix vai anunciar oficialmente até 31/1/2027 que ficou com os direitos das Copas de 2030 e 2034 nos EUA?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-16T18:00:00-03:00",
+   "crit": "Sim, se, até 31/1/2027, a Netflix ou a Fifa anunciar oficialmente acordo para a Netflix transmitir nos EUA a Copa do Mundo masculina de 2030 ou de 2034. Não, se não houver anúncio ou se outra empresa levar os direitos.",
+   "src": "Fifa e Netflix (comunicados oficiais)",
+   "desc": "Segundo o noticiário, a plataforma superou concorrentes com proposta avaliada em até US$ 4 bilhões, ainda sem confirmação das partes.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/business/netflix-supera-fox-e-conquista-direitos-de-transmissao-das-copas-do-mundo/"
+    }
+   ]
+  },
+  {
+   "id": "d20261212-neg-2",
+   "cat": "Negócios",
+   "q": "Com o petróleo abaixo de US$ 85, a Petrobras vai anunciar redução no preço da gasolina até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2026-12-23T18:00:00-03:00",
+   "crit": "Sim, se, entre 12/12/2026 e 31/1/2027, a Petrobras anunciar oficialmente redução do preço da gasolina A vendida às distribuidoras. Não, se não houver esse anúncio até a data.",
+   "src": "Petrobras (comunicados e Agência Petrobras)",
+   "desc": "O Brent caiu mais de 6% em 11/12 e derrubou as ações das petroleiras.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/petroleiras-petroleo-queda-11122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261212-esp-1",
+   "cat": "Esporte",
+   "q": "UFC 335: quem vence a luta principal entre os brasileiros Charles do Bronx e Diego Lopes neste sábado?",
+   "outs": [
+    "Charles do Bronx",
+    "Diego Lopes",
+    "Empate ou sem resultado"
+   ],
+   "p": [
+    0.6,
+    0.37,
+    0.03
+   ],
+   "close": "2026-12-12T18:00:00-03:00",
+   "crit": "Vence a opção do lutador declarado vencedor pelo UFC na luta principal do UFC 335. Empate, luta sem resultado ou cancelamento contam na terceira opção.",
+   "src": "UFC (ufc.com)",
+   "desc": "Charles defende em Las Vegas o cinturão simbólico BMF contra Lopes, que sobe de categoria.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/com-charles-do-bronx-e-alex-poatan-brasileiros-comandam-ufc-335"
+    }
+   ]
+  },
+  {
+   "id": "d20261212-esp-2",
+   "cat": "Esporte",
+   "q": "O PSG vai confirmar o favoritismo e ser campeão da Copa Intercontinental na final de 16/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.83,
+    0.17
+   ],
+   "close": "2026-12-16T09:00:00-03:00",
+   "crit": "Sim, se o PSG conquistar o título da Copa Intercontinental da Fifa 2026, valendo prorrogação e pênaltis. Não, se o adversário for campeão.",
+   "src": "Fifa (fifa.com)",
+   "desc": "O adversário do time francês na decisão em Al Rayyan sai da semifinal entre Palmeiras e Mamelodi Sundowns.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/palmeiras-enfrenta-mamelodi-sundowns-por-vaga-na-final-do-intercontinental"
+    }
+   ]
+  },
+  {
+   "id": "d20261212-esp-3",
+   "cat": "Esporte",
+   "q": "Fora do Fluminense após sete anos, Ganso vai ser anunciado pelo Santos para jogar ao lado de Neymar até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se o Santos anunciar oficialmente, até 31/1/2027, a contratação de Paulo Henrique Ganso. Não, se não houver esse anúncio até a data ou se ele for anunciado por outro clube.",
+   "src": "Santos FC (santosfc.com.br e canais oficiais)",
+   "desc": "O Fluminense confirmou em 11/12 a saída do meia, que está livre no mercado.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/fluminense-anuncia-a-saida-de-ganso-apos-sete-anos-no-clube"
+    }
+   ]
+  },
+  {
+   "id": "d20261212-pol-1",
+   "cat": "Política",
+   "q": "Com Brasil e EUA em choque sobre comércio e energia, o G20 de Miami vai terminar com uma declaração de líderes aprovada por consenso?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.2,
+    0.8
+   ],
+   "close": "2026-12-14T08:00:00-03:00",
+   "crit": "Sim, se ao fim da cúpula do G20 em Miami for publicada uma declaração de líderes adotada em nome do grupo. Não, se houver apenas nota da presidência (EUA), documentos separados ou nenhuma declaração até 20/12/2026.",
+   "src": "Site oficial do G20 e Casa Branca",
+   "desc": "Diplomatas apontam divergências sobre energia e tarifas, com risco de a reunião acabar sem comunicado conjunto.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/11/brasil-g20-eua.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261212-pol-2",
+   "cat": "Política",
+   "q": "A volta das doações de empresas a campanhas vai ser contestada em ação no STF até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se, até 31/1/2027, for protocolada no STF ação que questione o trecho da Emenda Constitucional 143 sobre financiamento de campanhas por empresas, conforme o portal do STF. Não, se nenhuma ação for registrada.",
+   "src": "Supremo Tribunal Federal (portal.stf.jus.br)",
+   "desc": "A emenda promulgada em 11/12 voltou a permitir doações empresariais, proibidas por decisão do STF em 2015.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/12/doacao-empresas-stf-entenda.ghtml"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/congresso-promulga-pec-fiscal-com-aval-a-doacoes-de-empresas-a-campanhas"
+    }
+   ]
+  },
+  {
+   "id": "d20261212-pol-3",
+   "cat": "Política",
+   "q": "Na montagem do novo ministério, o PP vai ter um filiado anunciado como ministro até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se, até 31/12/2026, o presidente da República ou o Planalto anunciar oficialmente um filiado ao PP como ministro do mandato que começa em 2027. Não, se não houver esse anúncio até a data.",
+   "src": "Presidência da República (gov.br/planalto) e Diário Oficial da União",
+   "desc": "Os nomes dos partidos de centro devem sair após o retorno do presidente do G20; o PP está entre as siglas em conversa.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/lula-avanca-em-montagem-de-governo-e-deve-anunciar-novos-nomes-neste-sabado"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/milena-teixeira/lula-recebeu-pp-e-podemos-para-tratar-ministerios"
     }
    ]
   }
@@ -11417,6 +10240,114 @@
   "d20261209-fin-2": {
    "outcome": 0,
    "evidence": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=10/12/2026&dataFinal=10/12/2026"
+  },
+  "d20261201-eco-2": {
+   "outcome": 0,
+   "evidence": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados/ultimos/4?formato=json"
+  },
+  "d20261207-eco-2": {
+   "outcome": 1,
+   "evidence": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados/ultimos/4?formato=json"
+  },
+  "d20261202-fin-2": {
+   "outcome": 0,
+   "evidence": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarDia(dataCotacao=@d)?@d='12-11-2026'&$format=json"
+  },
+  "d20261202-fin-1": {
+   "outcome": 1,
+   "evidence": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cai-segue-exterior-e-fecha-semana-com-3-dolar-cai-a-r-575/"
+  },
+  "d20261209-fin-1": {
+   "outcome": 1,
+   "evidence": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cai-segue-exterior-e-fecha-semana-com-3-dolar-cai-a-r-575/"
+  },
+  "d20261202-eco-1": {
+   "outcome": 0,
+   "evidence": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro"
+  },
+  "d20261206-eco-1": {
+   "outcome": 1,
+   "evidence": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro"
+  },
+  "d20261114-eco-2": {
+   "outcome": 0,
+   "evidence": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro"
+  },
+  "d20261119-eco-1": {
+   "outcome": 1,
+   "evidence": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro"
+  },
+  "d20261129-eco-5": {
+   "outcome": 0,
+   "evidence": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro"
+  },
+  "d20261203-eco-1": {
+   "outcome": 1,
+   "evidence": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48995-servicos-recuam-0-3-em-outubro-puxados-pelo-setor-de-informacao-e-comunicacao"
+  },
+  "d20261118-tec-1": {
+   "outcome": 0,
+   "evidence": "https://thegameawards.com/winners/game-of-the-year"
+  },
+  "d20261204-tec-1": {
+   "outcome": 0,
+   "evidence": "https://thegameawards.com/winners/game-of-the-year"
+  },
+  "d20261130-tec-2": {
+   "outcome": 1,
+   "evidence": "https://thegameawards.com/winners/best-esports-team"
+  },
+  "d20261211-esp-2": {
+   "outcome": 1,
+   "evidence": "https://www.cbf.com.br/selecao-brasileira/noticias/selecao-feminina-principal/a/selecao-brasileira-conhece-adversarias-na-copa-do-mundo-feminina-de-2027"
+  },
+  "d20261201-esp-5": {
+   "outcome": 0,
+   "evidence": "https://www.flamengo.com.br/noticias/futebol/joaquin-papa-e-o-novo-tecnico-do-flamengo"
+  },
+  "d20261210-esp-3": {
+   "outcome": 0,
+   "evidence": "https://www.flamengo.com.br/noticias/futebol/joaquin-papa-e-o-novo-tecnico-do-flamengo"
+  },
+  "d20261209-pol-1": {
+   "outcome": 0,
+   "evidence": "https://www12.senado.leg.br/noticias/materias/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara"
+  },
+  "d20261208-pol-5": {
+   "outcome": 1,
+   "evidence": "https://www12.senado.leg.br/noticias/materias/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara"
+  },
+  "d20261211-pol-1": {
+   "outcome": 0,
+   "evidence": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664325"
+  },
+  "d20261211-pol-4": {
+   "outcome": 0,
+   "evidence": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos"
+  },
+  "d20261112-eco-3": {
+   "outcome": 0,
+   "evidence": "https://www12.senado.leg.br/noticias/materias/2026/11/24/lei-do-ajuste-fiscal-e-publicada-e-ja-esta-valendo"
+  },
+  "d20261126-pol-1": {
+   "outcome": 1,
+   "evidence": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175870"
+  },
+  "d20261208-fin-3": {
+   "outcome": 1,
+   "evidence": "https://agenciagov.ebc.com.br/noticias/202612/brasil-anuncia-resultado-de-sua-primeira-emissao-no-mercado-domestico-chines-1"
+  },
+  "d20261209-eco-2": {
+   "outcome": 0,
+   "evidence": "https://agenciagov.ebc.com.br/noticias/202612/brasil-anuncia-resultado-de-sua-primeira-emissao-no-mercado-domestico-chines-1"
+  },
+  "d20261208-fin-5": {
+   "outcome": 0,
+   "evidence": "https://www.cl.df.gov.br/w/cldf-aprova-em-1-turno-proposicoes-relacionadas-a-transferencia-do-controle-acionario-do-brb"
+  },
+  "d20261030-pol-2": {
+   "outcome": 0,
+   "evidence": "https://www.tse.jus.br/comunicacao/noticias/2026/Dezembro/tse-diploma-presidente-e-vice-presidente-da-republica-eleitos"
   }
  },
  "withdrawn": [
@@ -11467,6 +10398,11 @@
   "d20261126-pol-4",
   "d20261020-tec-2",
   "d20261107-pol-2",
-  "d20261028-pol-1"
+  "d20261028-pol-1",
+  "d20261205-eco-1",
+  "d20261203-eco-2",
+  "d20261202-eco-4",
+  "d20261124-pol-3",
+  "d20261126-eco-2"
  ]
 }
