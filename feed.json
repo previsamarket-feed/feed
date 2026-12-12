@@ -8602,6 +8602,52 @@
      "url": "https://www.metropoles.com/colunas/milena-teixeira/lula-recebeu-pp-e-podemos-para-tratar-ministerios"
     }
    ]
+  },
+  {
+   "id": "d20261212-esp-4",
+   "cat": "Esporte",
+   "q": "Liberado do Corinthians por liminar, Yuri Alberto será anunciado por outro clube até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se, até 31/1/2027, outro clube anunciar oficialmente a contratação de Yuri Alberto. Não, se não houver esse anúncio até a data.",
+   "src": "Comunicados oficiais dos clubes e registro da CBF",
+   "desc": "A Justiça do Trabalho de São Paulo aceitou em 11/12 o pedido de rescisão feito pelo atacante, cujo contrato ia até 2030.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/justica-acata-pedido-de-yuri-alberto-e-atacante-rescinde-com-o-corinthians"
+    }
+   ]
+  },
+  {
+   "id": "d20261212-pol-4",
+   "cat": "Política",
+   "q": "O MDB vai chegar a três ministros anunciados para o próximo governo até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se, até 31/12/2026, o presidente da República ou o Planalto anunciar oficialmente ao menos três filiados ao MDB como ministros do mandato que começa em 2027. Não, se forem menos de três até a data.",
+   "src": "Presidência da República (gov.br/planalto) e Diário Oficial da União",
+   "desc": "Lula recebeu líderes do partido em 11/12; o senador Marcelo Castro defende três pastas para a sigla.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/lula-se-reune-com-nomes-do-centrao-em-meio-a-montagem-de-governo"
+    }
+   ]
   }
  ],
  "resolutions": {
