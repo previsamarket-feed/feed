@@ -8648,6 +8648,52 @@
      "url": "https://www.metropoles.com/brasil/lula-se-reune-com-nomes-do-centrao-em-meio-a-montagem-de-governo"
     }
    ]
+  },
+  {
+   "id": "d20261212-esp-5",
+   "cat": "Esporte",
+   "q": "Dez anos depois do último título brasileiro em um Major de CS, a FURIA vai vencer a NAVI na final deste domingo (13/12)?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-12T23:59:00-03:00",
+   "crit": "Sim, se a FURIA vencer a série final do PGL Major Singapore 2026 contra a Natus Vincere (NAVI), segundo o resultado oficial do organizador (PGL). Não, se a NAVI vencer. Se a final não for concluída até 15/12, a pergunta será retirada.",
+   "src": "PGL (organizadora do PGL Major Singapore 2026)",
+   "desc": "A final é em melhor de cinco mapas, às 7h de Brasília. A FURIA bateu a 1win por 2 a 0 na semifinal e já tinha vencido a NAVI na fase classificatória.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/metropoles-games/cs2-furia-esta-na-final-do-major-e-a-um-passo-de-fazer-historia"
+    }
+   ]
+  },
+  {
+   "id": "d20261212-esp-6",
+   "cat": "Esporte",
+   "q": "Depois de vencer o slalom gigante em Val d'Isère, Lucas Pinheiro vai subir ao pódio também no slalom deste domingo (13/12)?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2026-12-12T23:00:00-03:00",
+   "crit": "Sim, se Lucas Pinheiro Braathen terminar em 1º, 2º ou 3º no slalom masculino da Copa do Mundo em Val d'Isère de 13/12/2026, no resultado oficial da FIS. Não, se terminar em 4º ou abaixo, não completar ou não largar. Se a prova for cancelada ou não ocorrer até 14/12, a pergunta será retirada.",
+   "src": "Federação Internacional de Esqui e Snowboard (FIS)",
+   "desc": "O brasileiro venceu o slalom gigante neste sábado, com 2min06s66, à frente do suíço Loic Meillard e do americano River Radamus.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/lucas-pinheiro-vence-etapa-de-val-disere-da-copa-do-mundo-de-esqui-alpino"
+    }
+   ]
   }
  ],
  "resolutions": {
