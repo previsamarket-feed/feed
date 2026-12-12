@@ -8744,6 +8744,83 @@
      "url": "https://www.metropoles.com/brasil/lula-recebe-kassab-cotado-para-ministerio-e-liderancas-do-psd-no-alvorada"
     }
    ]
+  },
+  {
+   "id": "d20261212-eco-4",
+   "cat": "Economia",
+   "q": "A inflação esperada para 2027 saltou para 5,32% no Focus: o boletim de 21/12 já vai mostrar 5,50% ou mais?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2026-12-14T06:00:00-03:00",
+   "crit": "Sim, se o Relatório Focus divulgado em 21/12/2026 trouxer mediana do IPCA de 2027 igual ou superior a 5,50%. Não, se a mediana ficar abaixo de 5,50%. Se a divulgação mudar de data, vale o primeiro Focus publicado a partir de 21/12.",
+   "src": "Banco Central do Brasil (Relatório Focus)",
+   "desc": "A mediana foi de 5,19% para 5,32% no boletim de 7/12; o IPCA de novembro e a transição da reforma tributária entram na conta.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/12/reforma-tributaria-pode-encarecer-servicos-e-pressionar-inflacao-de-2027-diz-economista.ghtml"
+    },
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/11/ipca-inflacao-novembro.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261212-eco-5",
+   "cat": "Economia",
+   "q": "A conta de luz com preço por horário, aprovada para quem gasta mais de 500 kWh por mês, terá a regra publicada no Diário Oficial até 18/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2026-12-13T23:00:00-03:00",
+   "crit": "Sim, se a resolução da Aneel que cria a Tarifa Hora Certa, aprovada em 11/12, for publicada no Diário Oficial da União até 18/12/2026. Não, se até essa data ela não for publicada.",
+   "src": "Diário Oficial da União e Aneel",
+   "desc": "A diretoria da Aneel aprovou o modelo na sexta (11/12); a migração será em etapas, a partir de abril de 2028.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/11/tarifa-hora-certa-conta-de-luz-tera-cobranca-por-horario-de-consumo-decide-aneel.ghtml"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/minhas-financas/aneel-aprova-conta-de-luz-que-varia-por-horario-entenda-como-vai-funcionar/"
+    }
+   ]
+  },
+  {
+   "id": "d20261212-pol-6",
+   "cat": "Política",
+   "q": "Com o placar em 5 a 3, o STF vai concluir até 31/3/2027 que governantes podem continuar nomeando parentes como secretários e ministros?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se até 31/3/2027 o STF concluir o julgamento e decidir que o parentesco, por si só, não impede a nomeação para cargos de ministro e secretário. Não, se a maioria estender a proibição a esses cargos, ainda que com exceções, ou se o julgamento não terminar até essa data. Conclusão antes do encerramento desta pergunta leva à retirada dela.",
+   "src": "Supremo Tribunal Federal (portal.stf.jus.br)",
+   "desc": "O tribunal discute se a regra contra o nepotismo alcança o primeiro escalão, enquanto governadores eleitos já montam suas equipes para 2027.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/12/governadores-eleitos-anunciam-parentes-para-secretarias-enquanto-stf-julga-nepotismo.ghtml"
+    }
+   ]
   }
  ],
  "resolutions": {
