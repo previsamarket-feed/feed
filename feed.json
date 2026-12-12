@@ -8694,6 +8694,56 @@
      "url": "https://www.metropoles.com/esportes/lucas-pinheiro-vence-etapa-de-val-disere-da-copa-do-mundo-de-esqui-alpino"
     }
    ]
+  },
+  {
+   "id": "d20261212-eco-3",
+   "cat": "Economia",
+   "q": "Com o salário mínimo de 2027 em R$ 1.743, as aposentadorias do INSS acima do piso vão ter reajuste de 5% ou mais em janeiro?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2027-01-06T18:00:00-03:00",
+   "crit": "Sim, se o INPC acumulado de 2026, divulgado pelo IBGE em janeiro de 2027 e usado no reajuste dos benefícios acima do salário mínimo, for de 5,00% ou mais. Não, se ficar abaixo de 5,00%.",
+   "src": "IBGE (INPC) e Diário Oficial da União",
+   "desc": "Benefícios acima do mínimo são corrigidos só pela inflação do INPC, que somava 4,89% em 12 meses até novembro.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/brasil/governo-confirma-salario-minimo-de-r-1-743-em-2027-veja-o-que-muda-com-o-novo-piso/"
+    }
+   ]
+  },
+  {
+   "id": "d20261212-pol-5",
+   "cat": "Política",
+   "q": "Na montagem do novo ministério, Gilberto Kassab será anunciado oficialmente para o Ministério das Cidades até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se o governo ou o presidente anunciar oficialmente Gilberto Kassab como ministro das Cidades até 31/12/2026. Não, se até essa data não houver o anúncio ou se outro nome for anunciado para a pasta. Anúncio antes do encerramento desta pergunta leva à retirada dela.",
+   "src": "Presidência da República (gov.br) e Diário Oficial da União",
+   "desc": "O presidente do PSD foi recebido no Alvorada em 11/12 e é citado para a pasta; a live deste sábado não trouxe nova leva de ministros.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/em-live-com-janones-lula-nao-divulga-leva-de-ministros-para-o-novo-governo/"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/lula-recebe-kassab-cotado-para-ministerio-e-liderancas-do-psd-no-alvorada"
+    }
+   ]
   }
  ],
  "resolutions": {
