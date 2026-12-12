@@ -9733,6 +9733,52 @@
      "url": "https://www.metropoles.com/brasil/ajuste-fiscal-veja-as-medidas-previstas-na-pec-e-o-que-mudou-no-texto"
     }
    ]
+  },
+  {
+   "id": "d20261211-pol-7",
+   "cat": "Política",
+   "q": "O STF vai aprovar até 18/12 a regra que derruba as chamadas \"pautas-bomba\", leis que criam gasto sem calcular o impacto?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se, até 18/12/2026, o STF proclamar a aprovação da súmula vinculante proposta sobre o tema, com pelo menos 8 votos (dois terços da Corte), ainda que com ajustes no texto. Não, se o julgamento for interrompido por vista ou destaque, adiado, ou se a proposta não alcançar os 8 votos até essa data.",
+   "src": "Supremo Tribunal Federal (portal.stf.jus.br)",
+   "desc": "O julgamento começou em 11/12 no plenário virtual e vai até 18/12, com dois votos registrados no primeiro dia. A súmula exigiria estimativa de impacto e compensação para leis que criem despesa obrigatória ou reduzam receita.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/11/stf-tem-dois-votos-para-barrar-votacao-de-pautas-bomba-pelo-congresso.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261211-esp-3",
+   "cat": "Esporte",
+   "q": "Depois de confirmar a saída de Rodrigo Caetano, a CBF vai anunciar um substituto para a direção de seleções até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se, até 31/1/2027, a CBF anunciar oficialmente um novo diretor ou coordenador para a direção das seleções no lugar de Rodrigo Caetano, inclusive de forma interina. Não, se não houver esse anúncio até essa data, mesmo que o cargo seja extinto ou as funções sejam redistribuídas sem nomear um substituto.",
+   "src": "Confederação Brasileira de Futebol (cbf.com.br)",
+   "desc": "Em 11/12, a CBF informou que Rodrigo Caetano não continuará na entidade, assim como Cícero Souza. A mudança acontece em meio a uma revisão de custos.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/cbf-confirma-que-rodrigo-caetano-nao-permanecera-na-entidade"
+    }
+   ]
   }
  ],
  "resolutions": {
