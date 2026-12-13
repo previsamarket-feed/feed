@@ -8546,6 +8546,52 @@
      "url": "https://www.infomoney.com.br/mercados/china-convoca-gm-e-outras-montadoras-e-reage-a-plano-dos-eua-contra-carros-conectados/"
     }
    ]
+  },
+  {
+   "id": "d20261213-fin-3",
+   "cat": "Finanças",
+   "q": "A OAB foi ao STF contra as novas travas a precatórios do ajuste fiscal: sai liminar suspendendo algum trecho até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.15,
+    0.85
+   ],
+   "close": "2026-12-16T18:00:00-03:00",
+   "crit": "Sim, se até 31/1/2027 o STF, por decisão individual ou colegiada, suspender ao menos um trecho da Emenda Constitucional 143/2026 sobre precatórios ou benefícios, em ação da OAB ou outra. Não, se o pedido for negado ou não houver decisão até essa data.",
+   "src": "Supremo Tribunal Federal (portal.stf.jus.br)",
+   "desc": "A entidade também contesta mudanças no BPC e nas revisões do INSS e pediu análise antes do recesso do Judiciário.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/12/ajuste-fiscal-oab-questiona-no-stf-novas-regras-para-precatorios-e-acoes-previdenciarias.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261213-esp-3",
+   "cat": "Esporte",
+   "q": "Campeão no slalom e no gigante em Val d'Isère, Lucas Pinheiro vai vencer também o slalom gigante de Alta Badia, no dia 20/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2026-12-20T05:00:00-03:00",
+   "crit": "Sim, se Lucas Pinheiro Braathen for o 1º colocado no resultado oficial da FIS do slalom gigante masculino da Copa do Mundo em Alta Badia, previsto para 20/12/2026. Não, se outro atleta vencer, se ele não completar ou se a prova não ocorrer até 22/12.",
+   "src": "FIS (Federação Internacional de Esqui e Snowboard)",
+   "desc": "A etapa italiana é a próxima de gigante no calendário masculino, um dia antes do slalom no mesmo local.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/lucas-pinheiro-e-campeao-no-slalom-e-alcanca-feito-inedito-na-carreira"
+    }
+   ]
   }
  ],
  "resolutions": {
