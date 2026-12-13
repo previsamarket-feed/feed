@@ -8500,6 +8500,52 @@
      "url": "https://www.metropoles.com/brasil/alem-do-orcamento-o-que-pode-aparecer-na-pauta-do-congresso-ainda-em-2027"
     }
    ]
+  },
+  {
+   "id": "d20261213-pol-3",
+   "cat": "Política",
+   "q": "Lula falou em reuniões com Xi, Carney e Sheinbaum no G20 de Miami: ele terá também uma reunião bilateral com Trump na cúpula (14 e 15/12)?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.2,
+    0.8
+   ],
+   "close": "2026-12-14T07:00:00-03:00",
+   "crit": "Sim, se até 23h59 de 15/12/2026 houver reunião bilateral entre Lula e Trump durante a cúpula do G20 em Miami, confirmada pelo Palácio do Planalto ou pela Casa Branca. Não, se não houver; cumprimento, foto ou conversa rápida nos corredores não contam.",
+   "src": "Palácio do Planalto (agenda e notas oficiais)",
+   "desc": "A cúpula dos líderes do G20 está marcada para segunda e terça em Miami, em meio a divergências entre Brasil e EUA sobre comércio e energia.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/mundo/lula-diz-que-tera-reuniao-bilateral-com-xi-jinping-durante-o-g20-nos-eua"
+    }
+   ]
+  },
+  {
+   "id": "d20261213-neg-3",
+   "cat": "Negócios",
+   "q": "Com a China pressionando GM e outras montadoras, o Congresso dos EUA vai aprovar ainda em 2026 o veto a carros conectados chineses?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2026-12-14T12:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 a Câmara e o Senado dos EUA tiverem aprovado o mesmo texto com as restrições a veículos conectados ligados à China, em projeto próprio ou incluído em outra lei, segundo o Congress.gov. Não, se apenas uma das Casas aprovar ou a votação ficar para depois.",
+   "src": "Congresso dos EUA (Congress.gov)",
+   "desc": "A Câmara já aprovou a proposta; no Senado, um pedido de votação rápida foi barrado, e o recesso se aproxima.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/china-convoca-gm-e-outras-montadoras-e-reage-a-plano-dos-eua-contra-carros-conectados/"
+    }
+   ]
   }
  ],
  "resolutions": {
