@@ -8642,6 +8642,33 @@
      "url": "https://www.metropoles.com/esportes/marcelo-teixeira-e-reeleito-presidente-do-santos-e-fica-no-cargo-ate-2029"
     }
    ]
+  },
+  {
+   "id": "d20261213-eco-4",
+   "cat": "Economia",
+   "q": "Com US$ 78,5 bilhões acumulados até novembro, a balança comercial vai fechar 2026 acima dos US$ 84,4 bilhões de superávit previstos pelo governo?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.72,
+    0.28
+   ],
+   "close": "2026-12-30T18:00:00-03:00",
+   "crit": "Sim, se o MDIC divulgar, no balanço de 2026 previsto para janeiro de 2027, superávit anual acima de US$ 84,4 bilhões. Não, se o valor divulgado for igual ou menor que US$ 84,4 bilhões. Vale a primeira divulgação do ano fechado.",
+   "src": "Ministério do Desenvolvimento, Indústria, Comércio e Serviços (Secex)",
+   "desc": "Faltam cerca de US$ 6 bilhões em dezembro para alcançar a projeção feita em outubro. Em novembro, o saldo foi de US$ 7,7 bilhões.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/balanca-comercial-registra-superavit-de-us-77-bilhoes-em-novembro/"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/balanca-comercial-tem-2o-maior-superavit-para-novembro-de-us-77-bilhoes"
+    }
+   ]
   }
  ],
  "resolutions": {
