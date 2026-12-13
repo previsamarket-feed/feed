@@ -8821,6 +8821,52 @@
      "url": "https://g1.globo.com/politica/noticia/2026/12/12/governadores-eleitos-anunciam-parentes-para-secretarias-enquanto-stf-julga-nepotismo.ghtml"
     }
    ]
+  },
+  {
+   "id": "d20261212-fin-3",
+   "cat": "Finanças",
+   "q": "Com o iene na mínima em 4 meses, o Banco do Japão vai subir os juros de 1,25% para 1,50% na reunião de 17 e 18/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.9,
+    0.1
+   ],
+   "close": "2026-12-17T12:00:00-03:00",
+   "crit": "Sim, se o Banco do Japão anunciar, na reunião de 17 e 18/12/2026, a meta da taxa básica em 1,50% ou mais. Não, se mantiver em 1,25% ou anunciar outro valor abaixo de 1,50%.",
+   "src": "Banco do Japão (boj.or.jp)",
+   "desc": "O presidente do BC japonês, Kazuo Ueda, sinalizou que uma alta é possível na última reunião do ano.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/no-japao-iene-atinge-minima-em-4-meses-ante-dolar-e-eleva-alerta-para-intervencao/"
+    }
+   ]
+  },
+  {
+   "id": "d20261212-eco-6",
+   "cat": "Economia",
+   "q": "Canadá e Índia fecharam um acordo que corta tarifas em mais de 95% do comércio: a assinatura sai até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.15,
+    0.85
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se os governos do Canadá e da Índia anunciarem a assinatura do acordo de livre comércio até 31/3/2027. Não, se até essa data ele não tiver sido assinado.",
+   "src": "Governo do Canadá e Ministério do Comércio da Índia",
+   "desc": "As negociações foram concluídas em 12/12. Segundo o governo indiano, a assinatura é esperada em 2027.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mundo/canada-e-india-concluem-negociacoes-de-acordo-bilionario-de-livre-comercio/"
+    }
+   ]
   }
  ],
  "resolutions": {
