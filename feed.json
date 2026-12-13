@@ -8592,6 +8592,56 @@
      "url": "https://www.metropoles.com/esportes/lucas-pinheiro-e-campeao-no-slalom-e-alcanca-feito-inedito-na-carreira"
     }
    ]
+  },
+  {
+   "id": "d20261213-pol-4",
+   "cat": "Política",
+   "q": "Com o apoio anunciado de cinco partidos, Davi Alcolumbre vai ser reeleito presidente do Senado em fevereiro de 2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.72,
+    0.28
+   ],
+   "close": "2027-01-31T23:00:00-03:00",
+   "crit": "Sim, se o Senado proclamar Davi Alcolumbre presidente da Casa na sessão marcada para 1º/2/2027, conforme a Agência Senado. Não, se outro nome vencer, se ele não concorrer ou se não houver resultado até 5/2/2027.",
+   "src": "Senado Federal (Agência Senado)",
+   "desc": "Alcolumbre soma apoios anunciados de PT, MDB, PSD, União Brasil e PP. Tereza Cristina e Rogério Marinho também se colocam na disputa, e o voto é secreto.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/marinho-costura-alianca-com-tereza-cristina-para-derrotar-alcolumbre"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/apos-pp-apoiar-alcolumbre-tereza-ressalta-direito-de-escolha-dos-senadores"
+    }
+   ]
+  },
+  {
+   "id": "d20261213-esp-4",
+   "cat": "Esporte",
+   "q": "Com o contrato de Neymar acabando em 31/12, o Santos vai anunciar a renovação para 2027 antes do Réveillon?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.82,
+    0.18
+   ],
+   "close": "2026-12-16T23:00:00-03:00",
+   "crit": "Sim, se o Santos anunciar em seus canais oficiais, até 31/12/2026, a renovação do contrato de Neymar para jogar pelo clube em 2027. Não, se não houver anúncio oficial até essa data ou se o clube ou o jogador confirmarem a saída.",
+   "src": "Santos FC (comunicado oficial)",
+   "desc": "Marcelo Teixeira foi reeleito presidente do clube em 12/12 e a renovação do camisa 10 é tratada como o próximo passo.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/marcelo-teixeira-e-reeleito-presidente-do-santos-e-fica-no-cargo-ate-2029"
+    }
+   ]
   }
  ],
  "resolutions": {
