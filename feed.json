@@ -8898,6 +8898,79 @@
      "url": "https://www.metropoles.com/brasil/podemos-pede-ministerio-a-lula-e-espera-resposta-ainda-nesta-semana"
     }
    ]
+  },
+  {
+   "id": "d20261214-fin-4",
+   "cat": "Finanças",
+   "q": "Com a promessa de \"solução em poucos dias\" para o BRB, o governo do DF e a Fazenda vão anunciar oficialmente um acordo sobre o banco até 23/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2026-12-15T09:00:00-03:00",
+   "crit": "Sim, se até 23/12/2026 o governo do DF ou o Ministério da Fazenda anunciar oficialmente um acordo entre os dois sobre a solução para o BRB. Não, se até a data não houver esse anúncio.",
+   "src": "Governo do Distrito Federal e Ministério da Fazenda (comunicados oficiais)",
+   "desc": "Os dois lados se reuniram em 14/12 e preveem nova conversa. A Fazenda descartou a compra do banco pela Caixa.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/distrito-federal/celina-agradece-a-lula-e-durigan-apos-reuniao-sobre-brb-solucao-em-dias"
+    },
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/crise-do-brb-governadora-do-df-se-reune-com-durigan-e-trabuco-e-fala-em-convergencia-e-solucao-definitiva.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261214-tec-4",
+   "cat": "Tecnologia",
+   "q": "A Circle, emissora da criptomoeda USDC, que pediu licença para operar no Brasil, terá a autorização do Banco Central até 30/6/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.12,
+    0.88
+   ],
+   "close": "2027-03-31T18:00:00-03:00",
+   "crit": "Sim, se até 30/6/2027 o Banco Central autorizar, em ato oficial, uma empresa do grupo Circle a atuar como prestadora de serviços de ativos virtuais. Não, se até a data não houver essa autorização.",
+   "src": "Banco Central do Brasil e Diário Oficial da União",
+   "desc": "A empresa informou em 14/12 que fez o pedido e que pretende abrir um escritório no país no começo de 2027.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/14/dona-de-uma-das-maiores-stablecoins-do-mundo-circle-pede-licenca-ao-bc-e-prepara-escritorio-no-brasil.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261214-esp-5",
+   "cat": "Esporte",
+   "q": "Depois de o CSKA cancelar a compra, o Athletico vai anunciar a transferência de Viveros, um dos artilheiros do Brasileirão, até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-31T18:00:00-03:00",
+   "crit": "Sim, se até 31/3/2027 o Athletico ou o clube de destino anunciar oficialmente a transferência ou o empréstimo de Kevin Viveros, inclusive para o próprio CSKA. Não, se até a data não houver esse anúncio.",
+   "src": "Athletico Paranaense e clube de destino (comunicados oficiais)",
+   "desc": "O clube russo informou que o atacante não conseguiu o visto de trabalho e que ainda pretende contratá-lo.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/cska-moscou-cancela-compra-de-kevin-viveros-atacante-do-athletico-pr"
+    }
+   ]
   }
  ],
  "resolutions": {
