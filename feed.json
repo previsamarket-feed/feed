@@ -8806,6 +8806,52 @@
      "url": "https://www.metropoles.com/esportes/fred-vasseur-pede-demissao-do-cargo-de-chefe-da-ferrari-apos-4-anos"
     }
    ]
+  },
+  {
+   "id": "d20261214-pol-4",
+   "cat": "Política",
+   "q": "Depois do aceno do novo governo de Israel, o Brasil vai indicar até 31/3/2027 um embaixador para voltar a ocupar o posto no país?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2026-12-30T18:00:00-03:00",
+   "crit": "Sim, se até 31/3/2027 sair no Diário Oficial da União a mensagem ao Senado com a indicação de um embaixador do Brasil em Israel, ou se o Itamaraty anunciar oficialmente o nome. Não, se até a data não houver indicação nem anúncio.",
+   "src": "Diário Oficial da União e Itamaraty",
+   "desc": "Os dois países estão sem embaixadores, e Israel falou em um novo capítulo da relação após a troca de primeiro-ministro.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/14/israel-fala-em-novo-capitulo-da-relacao-com-o-brasil-apos-saida-de-netanyahu-do-poder.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261214-esp-4",
+   "cat": "Esporte",
+   "q": "Na mira do Bayern de Munique, o alemão Kai Havertz vai deixar o Arsenal, líder do Inglês, já na janela de janeiro?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.12,
+    0.88
+   ],
+   "close": "2026-12-31T18:00:00-03:00",
+   "crit": "Sim, se até 2/2/2027 o Arsenal ou o Bayern de Munique anunciar oficialmente a transferência de Havertz para o clube alemão, em definitivo ou por empréstimo. Não, se até a data não houver esse anúncio.",
+   "src": "Arsenal e Bayern de Munique (comunicados oficiais)",
+   "desc": "O contrato do atacante com o clube inglês vai até 2028.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/bayern-de-munique-tem-interesse-na-contratacao-de-kai-havertz-do-arsenal"
+    }
+   ]
   }
  ],
  "resolutions": {
