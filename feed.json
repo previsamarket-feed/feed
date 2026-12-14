@@ -8852,6 +8852,52 @@
      "url": "https://www.metropoles.com/esportes/bayern-de-munique-tem-interesse-na-contratacao-de-kai-havertz-do-arsenal"
     }
    ]
+  },
+  {
+   "id": "d20261214-fin-3",
+   "cat": "Finanças",
+   "q": "A A5X, que quer disputar espaço com a B3, vai começar a negociar até 30/6/2027, dentro do 1º semestre como promete?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2027-03-31T18:00:00-03:00",
+   "crit": "Sim, se até 30/6/2027 a A5X comunicar oficialmente que começou a negociar em mercado real (testes e simulações não contam). Não, se até a data não houver esse início.",
+   "src": "A5X (comunicados oficiais)",
+   "desc": "A nova bolsa anunciou acordo para criar um contrato futuro de bitcoin e prevê estrear no 1º semestre de 2027.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/a5x-fecha-acordo-com-lseg-para-contrato-futuro-de-bitcoin-no-brasil/"
+    }
+   ]
+  },
+  {
+   "id": "d20261214-pol-5",
+   "cat": "Política",
+   "q": "O Podemos, que apoiou Flávio Bolsonaro no 2º turno, vai ganhar um ministério no próximo governo Lula até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2026-12-15T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 o presidente eleito ou o governo anunciar oficialmente um filiado ao Podemos como ministro do próximo mandato. Não, se até a data não houver esse anúncio.",
+   "src": "Presidência da República (anúncios oficiais) e Diário Oficial da União",
+   "desc": "O partido pede uma vaga no primeiro escalão e diz esperar resposta nesta semana.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/podemos-pede-ministerio-a-lula-e-espera-resposta-ainda-nesta-semana"
+    }
+   ]
   }
  ],
  "resolutions": {
