@@ -8756,6 +8756,56 @@
      "url": "https://g1.globo.com/mundo/noticia/2026/12/14/racismo-contra-brancos-israel-e-sancoes-por-que-trump-barrou-a-africa-do-sul-do-g20-deste-ano.ghtml"
     }
    ]
+  },
+  {
+   "id": "d20261214-eco-3",
+   "cat": "Economia",
+   "q": "Depois de nove semanas seguidas de cortes, o Focus de 21/12 vai reduzir de novo a previsão para o PIB de 2027, hoje em 0,70%?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se o Boletim Focus de 21/12/2026 mostrar mediana de crescimento do PIB em 2027 abaixo de 0,70%. Não, se ficar em 0,70% ou acima. Em caso de mudança de calendário, vale o primeiro Focus publicado depois de 18/12.",
+   "src": "Banco Central do Brasil (Boletim Focus)",
+   "desc": "A projeção do mercado passou de 0,71% para 0,70% no boletim desta segunda.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-14122026/"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/focus-mercado-reduz-projecao-crescimento-do-pib-de-2027-para-070"
+    }
+   ]
+  },
+  {
+   "id": "d20261214-esp-3",
+   "cat": "Esporte",
+   "q": "Com a saída de Fred Vasseur, a Ferrari vai anunciar o novo chefe definitivo da equipe de Fórmula 1 até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2026-12-23T18:00:00-03:00",
+   "crit": "Sim, se até 31/1/2027 a Ferrari anunciar oficialmente um chefe de equipe permanente (nomear Benedetto Vigna em definitivo também vale). Não, se até a data não houver anúncio ou o comando seguir interino.",
+   "src": "Ferrari (comunicado oficial)",
+   "desc": "Benedetto Vigna, diretor-executivo da empresa, assume o posto de forma interina.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/fred-vasseur-pede-demissao-do-cargo-de-chefe-da-ferrari-apos-4-anos"
+    }
+   ]
   }
  ],
  "resolutions": {
