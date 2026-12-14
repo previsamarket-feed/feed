@@ -8669,6 +8669,79 @@
      "url": "https://www.metropoles.com/brasil/balanca-comercial-tem-2o-maior-superavit-para-novembro-de-us-77-bilhoes"
     }
    ]
+  },
+  {
+   "id": "d20261213-eco-5",
+   "cat": "Economia",
+   "q": "Com a trégua comercial vencendo em 10/1, EUA e China vão anunciar a prorrogação no jantar de Trump e Xi, na terça (15/12)?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.15,
+    0.85
+   ],
+   "close": "2026-12-14T18:00:00-03:00",
+   "crit": "Sim, se a Casa Branca ou o governo da China anunciar oficialmente, até 23h59 de 16/12/2026 (Brasília), acordo para prorrogar a trégua comercial além de 10/1/2027. Não, se não houver esse anúncio no prazo, ainda que as conversas continuem.",
+   "src": "Casa Branca e Ministério do Comércio da China",
+   "desc": "O encontro acontece após a cúpula do G20, perto de Miami. A Casa Branca já avisou que não espera grandes anúncios.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-e-xi-jinping-se-preparam-para-novo-encontro-em-meio-a-tensoes-entre-eua-e-china.ghtml"
+    },
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/12/trump-e-xi-jinping-terao-jantar-bilateral-em-meio-a-tensoes-comerciais-entre-eua-e-china.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261213-tec-3",
+   "cat": "Tecnologia",
+   "q": "Depois de o presidente da Microsoft pedir pressa, o Congresso dos EUA vai aprovar até 31/3/2027 uma lei com regras de segurança para a inteligência artificial?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.1,
+    0.9
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se até 31/3/2027 a Câmara e o Senado dos EUA aprovarem um projeto de lei federal que imponha requisitos de segurança a modelos ou sistemas de inteligência artificial, conforme o Congress.gov. Não, se isso não ocorrer no prazo (ordens do Executivo e leis estaduais não contam).",
+   "src": "Congress.gov",
+   "desc": "Brad Smith cobrou o novo Congresso, que assume em 2027, após uma onda de ataques cibernéticos.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/business/presidente-da-microsoft-pede-que-congresso-acelere-regras-para-ia/"
+    }
+   ]
+  },
+  {
+   "id": "d20261213-esp-5",
+   "cat": "Esporte",
+   "q": "Oito pontos atrás após fazer 5 a 0 no Osasuna, o Real Madrid vai virar o ano a no máximo 5 pontos do líder Barcelona?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2026-12-18T12:00:00-03:00",
+   "crit": "Sim, se na tabela oficial de LaLiga ao fim de 31/12/2026 o Barcelona não estiver mais de 5 pontos à frente do Real Madrid (inclui empate em pontos ou o Real à frente). Não, se a vantagem do Barcelona for de 6 pontos ou mais. Vale a tabela da data, com os jogos realizados até então.",
+   "src": "LaLiga (classificação oficial)",
+   "desc": "Depois da 16ª rodada, o Barcelona tem 48 pontos e o Real Madrid, 40.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/real-madrid-goleia-osasuna-com-gol-de-vini-jr-e-segue-em-2o-no-espanhol"
+    }
+   ]
   }
  ],
  "resolutions": {
