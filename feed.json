@@ -10593,7 +10593,7 @@
   },
   "d20261121-eco-1": {
    "outcome": 1,
-   "evidence": "https://www.bcb.gov.br/api/search/app/normativos/buscanormativos?querytext=%22moeda%20estrangeira%22%20AND%20leil%C3%A3o&rowlimit=30&sortlist=Data1OWSDATE:descending&refinementfilters=Data:range(datetime(2026-11-18),datetime(2026-12-14))"
+   "evidence": "https://www.bcb.gov.br/api/search/app/normativos/buscanormativos?querytext=contentSource:normativos%20AND%20%22moeda%20estrangeira%22%20AND%20leil%C3%A3o&rowlimit=30&startrow=0&sortlist=Data1OWSDATE:descending&refinementfilters=Data:range(datetime(2026-11-18),datetime(2026-12-14T23:59:59))"
   }
  },
  "withdrawn": [
