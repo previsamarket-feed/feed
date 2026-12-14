@@ -163,64 +163,6 @@
    ]
   },
   {
-   "id": "d20261028-pol-3",
-   "cat": "Política",
-   "q": "Flávio Bolsonaro, que chegou aos EUA em 28/10, voltará ao Brasil até 12/12/2026?",
-   "outs": [
-    "Sim, volta ao Brasil",
-    "Não, segue fora"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-12-12T12:00:00-03:00",
-   "crit": "Sim, se até 12/12/2026 (23h59, Brasília) o STF, a Polícia Federal ou ao menos um dos portais G1, CNN Brasil ou Metrópoles confirmarem que Flávio Bolsonaro está em território brasileiro. Não, se até essa data não houver confirmação de retorno.",
-   "src": "STF, Polícia Federal e G1 (confirmação do retorno)",
-   "desc": "O senador chegou aos Estados Unidos em 28/10/2026, dois dias depois de o ministro Alexandre de Moraes (STF) determinar a entrega do passaporte e proibir sua saída do país, segundo o G1. Criminalistas ouvidos pela BBC dizem que não há ordem de prisão contra ele.",
-   "news": [
-    {
-     "name": "G1",
-     "url": "https://g1.globo.com/mundo/noticia/2026/10/28/voo-flavio-bolsonaro-chega-aos-eua.ghtml"
-    },
-    {
-     "name": "G1",
-     "url": "https://g1.globo.com/politica/noticia/2026/10/26/moraes-determina-que-flavio-bolsonaro-entregue-passaporte.ghtml"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/mundo/apos-fuga-alfandega-dos-eua-registra-entrada-de-flavio-bolsonaro-e-familia"
-    }
-   ]
-  },
-  {
-   "id": "d20261028-pol-4",
-   "cat": "Política",
-   "q": "O STF decretará a prisão preventiva de Flávio Bolsonaro até 12/12/2026?",
-   "outs": [
-    "Sim, decretada",
-    "Não, não decretada"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-12-12T12:00:00-03:00",
-   "crit": "Sim, se até 12/12/2026 (23h59, Brasília) o STF ou o ministro relator decretar a prisão preventiva de Flávio Bolsonaro, conforme o portal do STF ou notícia do G1. Não, se não houver decretação até essa data.",
-   "src": "Portal do STF e G1",
-   "desc": "O senador não entregou o passaporte à PF no prazo e viajou aos EUA. Segundo criminalistas ouvidos pela BBC, ele não é considerado foragido, pois não há ordem de prisão, mas o descumprimento da medida cautelar pode levar a um pedido de prisão preventiva.",
-   "news": [
-    {
-     "name": "G1",
-     "url": "https://g1.globo.com/politica/noticia/2026/10/27/flavio-bolsonaro-nao-entrega-passaporte-a-pf-e-descumpre-ordem-de-moraes.ghtml"
-    },
-    {
-     "name": "G1",
-     "url": "https://g1.globo.com/mundo/noticia/2026/10/28/voo-flavio-bolsonaro-chega-aos-eua.ghtml"
-    }
-   ]
-  },
-  {
    "id": "d20261028-tec-1",
    "cat": "Tecnologia",
    "q": "A Apple vai liberar o Apple Intelligence na China continental até 31/12/2026?",
@@ -2278,29 +2220,6 @@
    ]
   },
   {
-   "id": "d20261127-pol-2",
-   "cat": "Política",
-   "q": "Cotado para o futuro Ministério da Segurança Pública, Geraldo Alckmin será anunciado para o cargo até 31/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.15,
-    0.85
-   ],
-   "close": "2026-12-10T18:00:00-03:00",
-   "crit": "Sim, se a Presidência da República ou o próprio presidente anunciar oficialmente, até 31/12/2026, Geraldo Alckmin como ministro da Segurança Pública (ou a nomeação sair no Diário Oficial). Não, se outro nome for anunciado ou não houver anúncio até essa data.",
-   "src": "Presidência da República e Diário Oficial da União",
-   "desc": "O vice-presidente é citado como opção, mas não há anúncio oficial e a pasta ainda não foi criada.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/alckmin-ganha-forca-para-assumir-ministerio-da-seguranca-publica/"
-    }
-   ]
-  },
-  {
    "id": "d20261127-pol-3",
    "cat": "Política",
    "q": "Depois de aceitar comandar a Fazenda em 2027, Trabuco terá o secretário-executivo da pasta anunciado até 31/12?",
@@ -2462,33 +2381,6 @@
     {
      "name": "g1",
      "url": "https://g1.globo.com/economia/noticia/2026/11/28/governo-prorroga-subvencao-ao-diesel-por-mais-30-dias.ghtml"
-    }
-   ]
-  },
-  {
-   "id": "d20261128-esp-6",
-   "cat": "Esporte",
-   "q": "Tetracampeão da Libertadores, o Palmeiras vai vencer dois jogos no Catar e decidir o Intercontinental contra o PSG?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-12-09T10:00:00-03:00",
-   "crit": "Sim, se o Palmeiras vencer o Toluca em 9/12 e o Mamelodi Sundowns em 12/12 (valem prorrogação e pênaltis) e se classificar para a final contra o PSG, conforme a FIFA. Não, se for eliminado em um desses dois jogos.",
-   "src": "FIFA (Copa Intercontinental 2026)",
-   "desc": "O Palmeiras estreia em 9/12, às 14h (Brasília), contra o mexicano Toluca. A final está marcada para 16/12.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/palmeiras-enfrenta-toluca-no-intercontinental-apos-titulo-da-libertadores"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/palmeiras-conquista-tetra-da-libertadores-e-empata-com-flamengo-em-titulos"
     }
    ]
   },
@@ -5500,29 +5392,6 @@
    ]
   },
   {
-   "id": "d20261206-pol-4",
-   "cat": "Política",
-   "q": "Depois de anunciar ao presidente Herzog que formou um governo minoritário de emergência, o opositor Eisenkot vai ter o voto de confiança aprovado pelo Parlamento de Israel até 13/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.45,
-    0.55
-   ],
-   "close": "2026-12-07T09:00:00-03:00",
-   "crit": "Sim, se o Knesset (Parlamento de Israel) aprovar, em votação realizada entre 7 e 13/12/2026, o voto de confiança ao governo de Eisenkot, conforme o site oficial do Knesset. Não, se a votação não ocorrer nesse período ou o governo não obtiver a aprovação.",
-   "src": "Knesset (Parlamento de Israel), site oficial",
-   "desc": "O prazo legal para a sessão de confiança é de até 7 dias após a apresentação do governo ao plenário; o bloco de Eisenkot não tem maioria própria.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/mundo/rival-de-netanyahu-diz-ter-conseguido-formar-novo-governo-em-israel"
-    }
-   ]
-  },
-  {
    "id": "d20261206-tec-2",
    "cat": "Tecnologia",
    "q": "Em meio à notícia de que a OpenAI ficou abaixo das metas de receita, ela terá pedido de IPO (formulário S-1) público na SEC até 31/12?",
@@ -5611,33 +5480,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/esportes/campeao-da-copa-do-brasil-palmeiras-enfrentara-o-flamengo-na-supercopa-rei"
-    }
-   ]
-  },
-  {
-   "id": "d20261207-esp-3",
-   "cat": "Esporte",
-   "q": "Depois de levar a Copa do Brasil, o Palmeiras vai chegar à final da Copa Intercontinental, de 16/12, contra o PSG?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.4,
-    0.6
-   ],
-   "close": "2026-12-09T12:00:00-03:00",
-   "crit": "Sim, se o Palmeiras vencer o Toluca (9/12) e o Mamelodi Sundowns (12/12) e for confirmado como finalista da Copa Intercontinental da Fifa 2026, conforme a Fifa. Não, se for eliminado em alguma fase.",
-   "src": "Fifa (resultados oficiais da Copa Intercontinental)",
-   "desc": "O time brasileiro entra na fase Derbi das Américas, contra o Toluca, e o PSG já está na decisão.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/palmeiras-enfrenta-toluca-no-intercontinental-apos-titulo-da-libertadores"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/apos-copa-do-brasil-palmeiras-busca-titulo-inedito-do-intercontinental"
     }
    ]
   },
@@ -6218,29 +6060,6 @@
    ]
   },
   {
-   "id": "d20261208-pol-3",
-   "cat": "Política",
-   "q": "O governo dos EUA vai entrar em paralisação (shutdown) no sábado, 12/12, quando vence o financiamento provisório?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.15,
-    0.85
-   ],
-   "close": "2026-12-11T14:00:00-03:00",
-   "crit": "Sim, se o financiamento vencer sem nova lei sancionada e o governo dos EUA determinar a paralisação, total ou parcial, em 12/12/2026. Não, se uma lei que estenda o financiamento for sancionada sem que haja ordem de paralisação.",
-   "src": "Congresso dos EUA (congress.gov), Casa Branca (OMB) e OPM",
-   "desc": "O orçamento provisório americano vale até 11/12.",
-   "news": [
-    {
-     "name": "g1",
-     "url": "https://g1.globo.com/mundo/noticia/2026/12/07/eua-preparam-suspensao-de-ajuda-a-ucrania-e-retirada-de-tropas-da-europa-em-caso-de-shutdown-diz-jornal.ghtml"
-    }
-   ]
-  },
-  {
    "id": "d20261208-pol-4",
    "cat": "Política",
    "q": "O Senado vai aprovar até 22/12 o projeto que impõe regras aos bancos para recusar conta ou crédito a políticos?",
@@ -6310,52 +6129,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/oracle-promete-limitar-captacao-para-ia-e-ve-pico-de-investimentos-ate-2028/"
-    }
-   ]
-  },
-  {
-   "id": "d20261209-esp-1",
-   "cat": "Esporte",
-   "q": "O Palmeiras vai se classificar para a final da Copa Intercontinental, em 16/12, contra o PSG?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.35,
-    0.65
-   ],
-   "close": "2026-12-09T11:00:00-03:00",
-   "crit": "Sim, se o Palmeiras vencer Toluca (9/12) e Mamelodi Sundowns (12/12) e entrar em campo na final de 16/12 contra o PSG, conforme a Fifa. Não, se for eliminado em qualquer fase.",
-   "src": "Fifa (fifa.com, resultados oficiais da Copa Intercontinental)",
-   "desc": "O Palmeiras estreia contra o Toluca em Doha; quem vencer pega o Sundowns no sábado.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/palmeiras-inicia-busca-pelo-titulo-mundial-contra-o-toluca-do-mexico"
-    }
-   ]
-  },
-  {
-   "id": "d20261209-esp-3",
-   "cat": "Esporte",
-   "q": "Depois de derrubar a dupla número 1 do ranking, Hugo Calderano e Bruna Takahashi vão vencer os campeões olímpicos Wang Chuqin e Sun Yingsha na semifinal de duplas mistas do WTT Finals, em 11/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.2,
-    0.8
-   ],
-   "close": "2026-12-10T12:00:00-03:00",
-   "crit": "Sim, se Calderano e Bruna Takahashi vencerem a semifinal de duplas mistas do WTT Finals de Hong Kong contra Wang Chuqin e Sun Yingsha, conforme o resultado oficial publicado pela WTT. Não, se perderem a partida ou se ela não for disputada pelos brasileiros (W.O. ou desistência dos brasileiros); se a dupla chinesa não entrar em quadra e os brasileiros avançarem por W.O., vale Sim.",
-   "src": "World Table Tennis (worldtabletennis.com), resultados oficiais do WTT Finals 2026",
-   "desc": "Em 9/12, em Hong Kong, os brasileiros venceram os sul-coreanos Lim Jonghoon e Shin Yubin por 3 a 1. Em junho, a dupla chinesa os derrotou por 3 a 0 na semifinal do Smash dos EUA.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/wtt-finals-calderano-e-bruna-takahashi-batem-dupla-numero-1-e-vao-a-semi"
     }
    ]
   },
@@ -6633,35 +6406,6 @@
    ]
   },
   {
-   "id": "d20261210-esp-1",
-   "cat": "Esporte",
-   "q": "Quem leva Palmeiras x Mamelodi Sundowns, no sábado (12/12), na semifinal da Copa Intercontinental, no tempo normal?",
-   "outs": [
-    "Palmeiras",
-    "Empate",
-    "Mamelodi Sundowns"
-   ],
-   "p": [
-    0.55,
-    0.27,
-    0.18
-   ],
-   "close": "2026-12-12T12:00:00-03:00",
-   "crit": "Vale o resultado após 90 minutos mais acréscimos (sem prorrogação e pênaltis), conforme a súmula da Fifa. Se o jogo não for disputado até 14/12/2026, a pergunta será retirada.",
-   "src": "Fifa (fifa.com, Copa Intercontinental 2026)",
-   "desc": "O Palmeiras bateu o Toluca na estreia; o vencedor enfrenta o PSG na final de 16/12. Jogo às 14h de Brasília.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/conheca-o-mamelodi-sundowns-adversario-do-palmeiras-no-intercontinental"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/mamelodi-sundowns-chegou-ao-catar-em-dia-de-classificacao-do-palmeiras"
-    }
-   ]
-  },
-  {
    "id": "d20261210-esp-2",
    "cat": "Esporte",
    "q": "Novo líder depois dos 4 a 2 sobre o Arsenal, o Real Madrid vai terminar a fase de liga da Champions em 1º lugar?",
@@ -6781,33 +6525,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/azzas-azza3-cisao-parcial-avanca-e-assembleia-e-marcada-para-dia-23-o-que-olhar/"
-    }
-   ]
-  },
-  {
-   "id": "d20261210-pol-1",
-   "cat": "Política",
-   "q": "Com a votação no Senado adiada, a PEC do ajuste fiscal será promulgada pelo Congresso até 23/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.3,
-    0.7
-   ],
-   "close": "2026-12-12T18:00:00-03:00",
-   "crit": "Sim, se a PEC do ajuste fiscal (PEC 26/2026) for aprovada em dois turnos no Senado e na Câmara e promulgada em sessão do Congresso Nacional até 23/12/2026, conforme os sites do Senado ou da Câmara. Não, caso contrário.",
-   "src": "Senado Federal, Câmara dos Deputados e Congresso Nacional",
-   "desc": "O Senado adiou para esta quinta a votação da PEC, que limita o crescimento das despesas; o relator reduziu o corte de emendas de 30% para 10%.",
-   "news": [
-    {
-     "name": "g1",
-     "url": "https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-senado-adia-votacao-da-pec-que-preve-limite-menor-para-crescimento-das-despesas.ghtml"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/apos-impasse-congresso-tenta-concluir-votacao-do-ajuste-fiscal-nesta-5a"
     }
    ]
   },
@@ -7784,31 +7501,6 @@
    ]
   },
   {
-   "id": "d20261212-esp-1",
-   "cat": "Esporte",
-   "q": "UFC 335: quem vence a luta principal entre os brasileiros Charles do Bronx e Diego Lopes neste sábado?",
-   "outs": [
-    "Charles do Bronx",
-    "Diego Lopes",
-    "Empate ou sem resultado"
-   ],
-   "p": [
-    0.6,
-    0.37,
-    0.03
-   ],
-   "close": "2026-12-12T18:00:00-03:00",
-   "crit": "Vence a opção do lutador declarado vencedor pelo UFC na luta principal do UFC 335. Empate, luta sem resultado ou cancelamento contam na terceira opção.",
-   "src": "UFC (ufc.com)",
-   "desc": "Charles defende em Las Vegas o cinturão simbólico BMF contra Lopes, que sobe de categoria.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/com-charles-do-bronx-e-alex-poatan-brasileiros-comandam-ufc-335"
-    }
-   ]
-  },
-  {
    "id": "d20261212-esp-2",
    "cat": "Esporte",
    "q": "O PSG vai confirmar o favoritismo e ser campeão da Copa Intercontinental na final de 16/12?",
@@ -8740,6 +8432,328 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/esportes/real-madrid-goleia-osasuna-com-gol-de-vini-jr-e-segue-em-2o-no-espanhol"
+    }
+   ]
+  },
+  {
+   "id": "d20261214-eco-1",
+   "cat": "Economia",
+   "q": "O IGP-10 de dezembro, que sai na terça (15/12), vai mostrar alta acima de 0,66%?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-15T07:00:00-03:00",
+   "crit": "Sim, se a FGV informar variação do IGP-10 de dezembro de 2026 acima de 0,66%. Não, se for igual ou menor.",
+   "src": "FGV IBRE",
+   "desc": "O índice de preços da FGV abre a agenda de inflação de uma semana com ata do Copom e relatório do BC.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-copom-e-relatorio-de-politica-monetaria-sao-destaques/"
+    }
+   ]
+  },
+  {
+   "id": "d20261214-eco-2",
+   "cat": "Economia",
+   "q": "No relatório de quinta (17/12), o Banco Central vai projetar inflação de 2027 acima de 4,5%, o teto da meta?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-16T23:00:00-03:00",
+   "crit": "Sim, se o Relatório de Política Monetária de dezembro trouxer, no cenário de referência, IPCA acumulado em 2027 acima de 4,5%. Não, se for 4,5% ou menos. Se a data mudar, vale o primeiro relatório publicado.",
+   "src": "Banco Central do Brasil",
+   "desc": "Há consultorias prevendo até 5,6% para o IPCA de 2027, com jornada menor, reforma tributária e El Niño na conta.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/inflacao-2027-escala-6x1-reforma-tributaria-projecoes/"
+    }
+   ]
+  },
+  {
+   "id": "d20261214-fin-1",
+   "cat": "Finanças",
+   "q": "Com o dólar pressionado, o Banco Central vai informar na quarta (16/12) que saiu mais dinheiro do que entrou no país no começo de dezembro?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2026-12-16T12:00:00-03:00",
+   "crit": "Sim, se o Banco Central divulgar fluxo cambial total negativo no acumulado de dezembro até o dia 11/12/2026. Não, se for zero ou positivo.",
+   "src": "Banco Central do Brasil",
+   "desc": "O fluxo cambial mostra o saldo de dólares que entram e saem pelo comércio e pelas operações financeiras.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-copom-e-relatorio-de-politica-monetaria-sao-destaques/"
+    }
+   ]
+  },
+  {
+   "id": "d20261214-fin-2",
+   "cat": "Finanças",
+   "q": "O Banco do México vai deixar os juros do país sem mudança na decisão de quinta (17/12)?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-17T12:00:00-03:00",
+   "crit": "Sim, se o Banco de México mantiver a taxa básica no comunicado de 17/12/2026. Não, se subir ou cortar a taxa. Se a reunião for adiada, vale a próxima decisão anunciada.",
+   "src": "Banco de México",
+   "desc": "A decisão sai na mesma semana em que vários bancos centrais se reúnem.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-copom-e-relatorio-de-politica-monetaria-sao-destaques/"
+    }
+   ]
+  },
+  {
+   "id": "d20261214-tec-1",
+   "cat": "Tecnologia",
+   "q": "Com o novo imposto sobre big techs e a lei do streaming, a Netflix vai reajustar os preços no Brasil até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2026-12-23T18:00:00-03:00",
+   "crit": "Sim, se a Netflix confirmar, entre 14/12/2026 e 31/3/2027, aumento do preço de ao menos um plano no Brasil (site oficial ou comunicado). Não, se não houver aumento nesse período.",
+   "src": "Netflix (site oficial)",
+   "desc": "Os serviços de streaming e as plataformas passam a ter novas cobranças aprovadas pelo Congresso.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/tecnologia/noticia/2026/12/10/por-que-netflix-youtube-e-redes-sociais-vao-pagar-mais-impostos-no-brasil-e-o-que-isso-muda-pra-voce.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261214-tec-2",
+   "cat": "Tecnologia",
+   "q": "O governo vai oficializar até 31/3/2027 um plano para unir Correios, Telebras, Serpro e Dataprev numa \"big tech\" pública?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.1,
+    0.9
+   ],
+   "close": "2026-12-23T18:00:00-03:00",
+   "crit": "Sim, se até 31/3/2027 o governo federal publicar ato ou anunciar oficialmente proposta de fusão ou integração de ao menos duas dessas estatais numa empresa de tecnologia. Não, caso contrário; declarações individuais não contam.",
+   "src": "Diário Oficial da União / Planalto",
+   "desc": "A ideia foi defendida pelo presidente do IBGE neste domingo.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/13/presidente-do-ibge-defende-criacao-de-big-tech-publica-nacional-englobando-correios-telebras-serpro-e-dataprev.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261214-tec-3",
+   "cat": "Tecnologia",
+   "q": "Depois da instabilidade no WhatsApp e no Instagram nesta segunda (14/12), a Meta vai informar até sexta (18/12) o que causou a falha?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-14T15:00:00-03:00",
+   "crit": "Sim, se até 18/12/2026 a Meta informar oficialmente uma causa específica para a falha de 14/12 (ex.: mudança de configuração ou pane em servidores). Não, se não se manifestar ou citar apenas um \"problema técnico\".",
+   "src": "Meta (comunicado oficial)",
+   "desc": "Usuários relataram falhas nas plataformas da empresa durante a madrugada.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/tecnologia/noticia/2026/12/14/instagram-whatsapp-e-outras-plataformas-da-meta-tem-instabilidade.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261214-neg-1",
+   "cat": "Negócios",
+   "q": "A AstraZeneca vai anunciar até 31/1/2027 a compra da Rhythm, negócio estimado em cerca de US$ 10 bilhões?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2026-12-14T23:00:00-03:00",
+   "crit": "Sim, se até 31/1/2027 a AstraZeneca ou a Rhythm Pharmaceuticals anunciar oficialmente um acordo definitivo de aquisição. Não, se não houver anúncio ou se as conversas forem encerradas.",
+   "src": "AstraZeneca / Rhythm (comunicados)",
+   "desc": "O Financial Times informou que as empresas estão perto de um acerto; não há garantia de que ele saia.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/business/astrazeneca-se-aproxima-de-acordo-para-comprar-rhythm-por-us10-bi-diz-ft/"
+    }
+   ]
+  },
+  {
+   "id": "d20261214-neg-2",
+   "cat": "Negócios",
+   "q": "A compra de ativos da Laticínios Rezende, que leva a Italac ao Nordeste, terá aval do Cade até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.8,
+    0.2
+   ],
+   "close": "2026-12-30T18:00:00-03:00",
+   "crit": "Sim, se até 31/3/2027 o Cade publicar no Diário Oficial da União a aprovação da operação Italac/Laticínios Rezende, com ou sem restrições. Não, se não houver aprovação publicada até essa data.",
+   "src": "Cade / Diário Oficial da União",
+   "desc": "A Italac assinou contrato para ficar com a fábrica de Muribeca (SE) e as marcas Sabe e Sabidinho.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/business/italac-assina-contrato-para-adquirir-ativos-da-rezende-e-entrar-no-nordeste/"
+    }
+   ]
+  },
+  {
+   "id": "d20261214-esp-1",
+   "cat": "Esporte",
+   "q": "O Liverpool vai eliminar o Bournemouth nesta quarta (16/12) e ir à semifinal da Copa da Liga Inglesa?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-16T13:00:00-03:00",
+   "crit": "Sim, se o Liverpool se classificar (no tempo normal, prorrogação ou pênaltis), segundo o resultado oficial da EFL. Não, se o Bournemouth se classificar. Se o jogo for adiado, vale a nova data.",
+   "src": "EFL (English Football League)",
+   "desc": "O jogo das quartas de final está marcado para as 17h (de Brasília), em Anfield.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/com-final-do-intercontinental-de-clubes-confira-agenda-esportiva-da-semana"
+    }
+   ]
+  },
+  {
+   "id": "d20261214-esp-2",
+   "cat": "Esporte",
+   "q": "Com seis pontos de vantagem sobre o Manchester City, o Arsenal vai terminar 2026 na liderança do Campeonato Inglês?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2026-12-23T18:00:00-03:00",
+   "crit": "Sim, se o Arsenal for o 1º colocado na classificação oficial da Premier League ao fim das partidas disputadas até 31/12/2026. Não, se outro clube estiver em 1º.",
+   "src": "Premier League",
+   "desc": "O Arsenal goleou o Bournemouth por 4 a 1 e encerrou uma sequência de seis jogos sem vencer.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/bruno-guimaraes-marca-arsenal-vence-bournemouth-e-encerra-jejum-de-6-jogos"
+    }
+   ]
+  },
+  {
+   "id": "d20261214-pol-1",
+   "cat": "Política",
+   "q": "Os EUA vão mandar à posse de Lula, em 5/1, uma delegação chefiada pelo vice-presidente ou por um secretário do governo Trump?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.1,
+    0.9
+   ],
+   "close": "2026-12-23T18:00:00-03:00",
+   "crit": "Sim, se a delegação oficial dos EUA na posse de 5/1/2027 for chefiada pelo presidente, pelo vice ou por um secretário de gabinete, segundo a Casa Branca ou o Itamaraty. Não, nos demais casos.",
+   "src": "Casa Branca / Ministério das Relações Exteriores",
+   "desc": "A posse do novo mandato está marcada para 5 de janeiro de 2027.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/diplomacao-lula-alckmin-tse"
+    }
+   ]
+  },
+  {
+   "id": "d20261214-pol-2",
+   "cat": "Política",
+   "q": "Depois de sugerir a filha, que recusou, Trump vai anunciar até 31/1/2027 outro nome para embaixador dos EUA na ONU?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2026-12-23T18:00:00-03:00",
+   "crit": "Sim, se até 31/1/2027 Trump ou a Casa Branca anunciar oficialmente um indicado para embaixador dos EUA na ONU, que não seja Ivanka Trump. Não, se não houver esse anúncio até a data.",
+   "src": "Casa Branca",
+   "desc": "O presidente americano sugeriu Ivanka Trump para o posto neste domingo.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/14/trump-sugere-ivanka-como-proxima-embaixadora-na-onu.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261214-pol-3",
+   "cat": "Política",
+   "q": "Barrada por Trump do G20 de Miami, a África do Sul terá presença confirmada na cúpula de 2027, no Reino Unido, até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2026-12-23T18:00:00-03:00",
+   "crit": "Sim, se até 31/3/2027 o governo britânico confirmar oficialmente que a África do Sul participará do G20 sob sua presidência em 2027 (inclusive em comunicado sobre o programa do grupo). Não, caso contrário.",
+   "src": "Governo do Reino Unido (GOV.UK)",
+   "desc": "O governo sul-africano afirma que segue membro pleno do grupo.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/14/racismo-contra-brancos-israel-e-sancoes-por-que-trump-barrou-a-africa-do-sul-do-g20-deste-ano.ghtml"
     }
    ]
   }
@@ -10536,6 +10550,50 @@
   "d20261028-pol-4": {
    "outcome": 1,
    "evidence": "https://www.metropoles.com/mundo/valdemar-bolsonaros-eua-crise-pl"
+  },
+  "d20261128-pol-2": {
+   "outcome": 0,
+   "evidence": "https://www12.senado.leg.br/noticias/materias/2026/12/02/aprovada-pec-que-amplia-autonomia-do-df-na-seguranca-publica"
+  },
+  "d20261212-esp-5": {
+   "outcome": 0,
+   "evidence": "https://www.pglesports.com/cs2/pgl-major-singapore-2026/"
+  },
+  "d20261212-esp-6": {
+   "outcome": 0,
+   "evidence": "https://www.fis-ski.com/alpine-skiing/news/2026-27/-i-m-so-hyped-pinheiro-braathen-completes-the-val-d-isere-double"
+  },
+  "d20261122-fin-1": {
+   "outcome": 1,
+   "evidence": "https://arquivos.b3.com.br/api/download/requestname?fileName=TradeInformationConsolidated&date=2026-11-27"
+  },
+  "d20261113-eco-3": {
+   "outcome": 1,
+   "evidence": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-13&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-04&per_page=100&order=oldest"
+  },
+  "d20261204-tec-3": {
+   "outcome": 1,
+   "evidence": "https://api.nasdaq.com/api/quote/COMP/historical?assetclass=index&fromdate=2026-12-03&todate=2026-12-12&limit=20"
+  },
+  "d20261205-fin-3": {
+   "outcome": 1,
+   "evidence": "https://api.coinmarketcap.com/data-api/v3/cryptocurrency/historical?id=1&convertId=2781&timeStart=1796774400&timeEnd=1797206400"
+  },
+  "d20261124-neg-3": {
+   "outcome": 1,
+   "evidence": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm"
+  },
+  "d20261128-neg-6": {
+   "outcome": 0,
+   "evidence": "https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1597358"
+  },
+  "d20261203-neg-1": {
+   "outcome": 0,
+   "evidence": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-renova-concessao-da-enel-distribuicao-rio-por-mais-30-anos-com-novas-exigencias-de-qualidade-e-atendimento-ao-consumidor"
+  },
+  "d20261121-eco-1": {
+   "outcome": 1,
+   "evidence": "https://www.bcb.gov.br/api/search/app/normativos/buscanormativos?querytext=%22moeda%20estrangeira%22%20AND%20leil%C3%A3o&rowlimit=30&sortlist=Data1OWSDATE:descending&refinementfilters=Data:range(datetime(2026-11-18),datetime(2026-12-14))"
   }
  },
  "withdrawn": [
