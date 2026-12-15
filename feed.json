@@ -9328,6 +9328,56 @@
      "url": "https://www.infomoney.com.br/business/google-lanca-agente-de-ia-que-responde-e-mails-organiza-agenda-e-faz-compras/"
     }
    ]
+  },
+  {
+   "id": "d20261215-neg-3",
+   "cat": "Negócios",
+   "q": "Depois do anúncio de intervenção de 180 dias nas linhas 8 e 9 de trens, o decreto do governo de São Paulo sobre a ViaMobilidade será publicado no Diário Oficial do Estado até 17/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2026-12-15T22:00:00-03:00",
+   "crit": "Sim, se o decreto que decreta a intervenção na concessão das linhas 8-Diamante e 9-Esmeralda for publicado no Diário Oficial do Estado de São Paulo até 17/12/2026. Não, caso contrário.",
+   "src": "Diário Oficial do Estado de São Paulo (imprensa oficial)",
+   "desc": "O governo paulista anunciou nesta terça (15) a intervenção na concessão após dois dias de falhas. A medida será formalizada por decreto e afasta a gestão da concessionária por até 180 dias.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/tarcisio-anuncia-intervencao-na-viamobilidade-apos-falhas-recorrentes-nas-linhas-8-diamante-e-9-esmeralda.ghtml"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/brasil/motiva-diz-que-intervencao-do-governo-de-sp-em-trens-nao-implica-fim-de-concessao/"
+    }
+   ]
+  },
+  {
+   "id": "d20261215-pol-4",
+   "cat": "Política",
+   "q": "A ViaMobilidade nega que vá devolver as linhas 8 e 9 e negocia revisão do contrato: o governo de São Paulo vai assinar um aditivo com a concessionária até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2027-03-15T18:00:00-03:00",
+   "crit": "Sim, se o governo de São Paulo e a ViaMobilidade assinarem termo aditivo ou revisão do contrato de concessão das linhas 8-Diamante e 9-Esmeralda até 31/3/2027, conforme Diário Oficial do Estado ou comunicado da Artesp ou da concessionária. Não, caso contrário.",
+   "src": "Diário Oficial do Estado de São Paulo e Artesp",
+   "desc": "A concessionária diz que não quer devolver a concessão e que a revisão contratual está avançada. O governo, porém, decretou intervenção de 180 dias após falhas seguidas nos trens.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/apos-2-dias-de-caos-viamobilidade-diz-que-nao-vai-devolver-concessao-e-negocia-revisao-de-contrato-com-gestao-tarcisio-para-ampliar-investimentos.ghtml"
+    }
+   ]
   }
  ],
  "resolutions": {
