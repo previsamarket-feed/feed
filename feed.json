@@ -9282,6 +9282,52 @@
      "url": "https://www.metropoles.com/brasil/orcamento-2027-comissao-reduz-previsao-de-ganhos-com-ajuste-fiscal-de-lula"
     }
    ]
+  },
+  {
+   "id": "d20261215-eco-3",
+   "cat": "Economia",
+   "q": "Depois do acordo provisório anunciado no G20, com meta de US$ 500 bilhões em comércio até 2030, Índia e EUA vão assinar o texto final até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se o governo da Índia (Ministério do Comércio) ou o USTR/Casa Branca informar oficialmente, até 31/3/2027, que o texto final do acordo comercial foi assinado pelos dois países. Não, caso contrário.",
+   "src": "Ministério do Comércio da Índia (commerce.gov.in) e USTR (ustr.gov)",
+   "desc": "O governo indiano estimou de dois a dois meses e meio para a análise jurídica antes da assinatura; o acordo só vale depois dela.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mundo/india-e-eua-fecham-acordo-comercial-com-meta-de-us500-bi-ate-2030/"
+    }
+   ]
+  },
+  {
+   "id": "d20261215-tec-3",
+   "cat": "Tecnologia",
+   "q": "Com o novo agente do Gemini que responde e-mails e faz compras, o Google vai liberar o recurso para usuários no Brasil até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se o Google anunciar, em blog oficial ou página de suporte, até 31/3/2027, que o agente do Gemini (aba Agent) está disponível para usuários no Brasil. Não, caso contrário.",
+   "src": "Blog oficial do Google (blog.google) e página de suporte do Gemini",
+   "desc": "No lançamento, o agente chegou a EUA, Canadá, Austrália e Coreia do Sul, com mais países previstos para o início de 2027.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/business/google-lanca-agente-de-ia-que-responde-e-mails-organiza-agenda-e-faz-compras/"
+    }
+   ]
   }
  ],
  "resolutions": {
