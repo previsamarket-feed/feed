@@ -8971,6 +8971,75 @@
      "url": "https://www.metropoles.com/esportes/cska-moscou-cancela-compra-de-kevin-viveros-atacante-do-athletico-pr"
     }
    ]
+  },
+  {
+   "id": "d20261214-neg-3",
+   "cat": "Negócios",
+   "q": "O governo vai publicar até 31/12 a regra do programa Mover que pode cobrar até 25% sobre a receita de montadoras com carros importados?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 sair no Diário Oficial da União o ato que regulamenta a penalidade prevista na Lei 14.902/2024 sobre a venda de veículos importados, com qualquer alíquota. Não, se até a data não houver publicação.",
+   "src": "Diário Oficial da União e Ministério do Desenvolvimento, Indústria, Comércio e Serviços",
+   "desc": "A cobrança, ainda em discussão, poderia ser abatida com créditos de produção local e de pesquisa.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/nova-cobranca-sobre-carros-importados-pode-dar-alivio-para-localiza-e-movida/"
+    }
+   ]
+  },
+  {
+   "id": "d20261214-pol-6",
+   "cat": "Política",
+   "q": "Convidado por Lula para Portos e Aeroportos, o presidente do Republicanos, Marcos Pereira, será anunciado oficialmente como ministro até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2026-12-16T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 Lula ou a equipe de transição anunciar oficialmente Marcos Pereira como ministro do próximo governo, em qualquer pasta. Não, se até a data não houver esse anúncio.",
+   "src": "Presidência da República e equipe de transição (anúncios oficiais)",
+   "desc": "Segundo o Metrópoles, o deputado pediu tempo para discutir o convite com o partido.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/lula-convida-marcos-pereira-do-republicanos-para-portos-e-aeroportos"
+    }
+   ]
+  },
+  {
+   "id": "d20261214-esp-6",
+   "cat": "Esporte",
+   "q": "A CBF vai confirmar até 31/1/2027 dois amistosos da Seleção contra equipes europeias na Data Fifa de março?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-23T18:00:00-03:00",
+   "crit": "Sim, se até 31/1/2027 a CBF anunciar oficialmente dois jogos da Seleção principal masculina em março de 2027, ambos contra seleções filiadas à Uefa. Não, se até a data não houver esse anúncio.",
+   "src": "CBF (comunicados oficiais)",
+   "desc": "Suécia, Polônia, República Tcheca, Islândia, Bulgária e Armênia estão entre as opções em negociação.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/cbf-tem-rivais-europeus-no-radar-para-amistosos-da-selecao-em-marco"
+    }
+   ]
   }
  ],
  "resolutions": {
