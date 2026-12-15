@@ -9378,6 +9378,52 @@
      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/apos-2-dias-de-caos-viamobilidade-diz-que-nao-vai-devolver-concessao-e-negocia-revisao-de-contrato-com-gestao-tarcisio-para-ampliar-investimentos.ghtml"
     }
    ]
+  },
+  {
+   "id": "d20261215-eco-4",
+   "cat": "Economia",
+   "q": "Depois de cair a 1,5% em novembro, a menor taxa desde maio de 2025, a inflação mensal da Argentina vai voltar a subir em dezembro?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.8,
+    0.2
+   ],
+   "close": "2027-01-11T18:00:00-03:00",
+   "crit": "Sim, se o INDEC divulgar variação mensal do índice de preços ao consumidor de dezembro de 2026 maior que 1,5%. Não, se for igual ou menor que 1,5%.",
+   "src": "INDEC (Argentina)",
+   "desc": "O índice saiu de 2,2% em outubro para 1,5% em novembro, com os alimentos quase estáveis (0,1%). Em 12 meses, a alta acumulada é de 31,9%.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/inflacao-de-15-na-argentina-em-novembro-e-mais-baixa-desde-maio-de-2025/"
+    }
+   ]
+  },
+  {
+   "id": "d20261215-esp-3",
+   "cat": "Esporte",
+   "q": "Em campo que amanheceu coberto de neve, o Real Madrid vai vencer o Real Ávila, da quarta divisão, por três gols ou mais na Copa do Rei?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2026-12-17T12:00:00-03:00",
+   "crit": "Sim, se o Real Madrid vencer o Real Ávila por diferença de 3 gols ou mais, somada a prorrogação se houver (pênaltis não contam), conforme a súmula da RFEF. Não, em qualquer outro resultado ou se o jogo não for disputado até 31/12.",
+   "src": "Real Federação Espanhola de Futebol (RFEF)",
+   "desc": "O jogo está marcado para quinta (17/12), em Ávila. O time da casa é o penúltimo do seu grupo na quarta divisão, mas eliminou o Getafe na fase anterior.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/estadio-de-rival-do-real-madrid-na-copa-do-rei-esta-coberto-de-neve"
+    }
+   ]
   }
  ],
  "resolutions": {
