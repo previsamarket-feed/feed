@@ -842,33 +842,6 @@
    ]
   },
   {
-   "id": "d20261113-eco-3",
-   "cat": "Economia",
-   "q": "Depois de ameaçar dobrar as tarifas sobre o México por causa de uma caravana de cerca de 1.500 migrantes, os EUA vão oficializar aumento de tarifas sobre produtos mexicanos até 30/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.2,
-    0.8
-   ],
-   "close": "2026-11-20T18:00:00-03:00",
-   "crit": "Sim, se a Casa Branca ou o Federal Register publicarem, até 30/11/2026, ordem executiva ou proclamação que eleve tarifas de importação sobre produtos do México. Não, se não houver ato oficial publicado até essa data (declarações e ameaças não contam).",
-   "src": "Casa Branca (whitehouse.gov) e Federal Register",
-   "desc": "A ameaça foi feita em 12/11, sem prazo formal; a pergunta só conta ato oficial publicado.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mundo/trump-ameaca-dobrar-tarifas-sobre-mexico-caso-pais-nao-barre-imigrantes/"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/mundo/trump-ameaca-dobrar-tarifas-e-cobra-mexico-por-caravanas-de-imigrantes"
-    }
-   ]
-  },
-  {
    "id": "d20261113-pol-3",
    "cat": "Política",
    "q": "Em quem você votaria em 2030? Nikolas Ferreira, Tarcísio de Freitas ou Flávio Bolsonaro?",
@@ -1335,29 +1308,6 @@
    ]
   },
   {
-   "id": "d20261121-eco-1",
-   "cat": "Economia",
-   "q": "Com o dólar a R$ 5,93, o Banco Central, que vendeu US$ 1 bilhão em 19/11, fará novo leilão de venda à vista até 30/11?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-24T18:00:00-03:00",
-   "crit": "Sim, se o Banco Central do Brasil realizar, entre 20/11 e 30/11/2026, ao menos um novo leilão de venda de dólares à vista, conforme as notas do BC à imprensa. Não, caso contrário.",
-   "src": "Banco Central do Brasil (notas à imprensa, mercado de câmbio)",
-   "desc": "O BC vendeu US$ 1 bilhão em leilão à vista na quinta (19/11), sem efeito relevante: o dólar comercial fechou a R$ 5,934, alta de 4,88% na semana.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-19112026/"
-    }
-   ]
-  },
-  {
    "id": "d20261121-pol-3",
    "cat": "Política",
    "q": "A um mês do recesso, com 87 instituições mandando propostas e resistência dentro do próprio Supremo, o STF vai divulgar até 19/12 a versão final do relatório do grupo de reforma do sistema de Justiça?",
@@ -1377,29 +1327,6 @@
     {
      "name": "g1",
      "url": "https://g1.globo.com/politica/noticia/2026/11/21/a-um-mes-do-recesso-fachin-tenta-avancar-com-agenda-de-reformas-no-stf-mas-enfrenta-resistencias.ghtml"
-    }
-   ]
-  },
-  {
-   "id": "d20261122-fin-1",
-   "cat": "Finanças",
-   "q": "Com os juros futuros subindo em toda a curva por causa do fiscal, o contrato DI para janeiro de 2029 terá ajuste acima de 15,00% ao ano em 27/11?",
-   "outs": [
-    "Sim, acima de 15,00%",
-    "Não, 15,00% ou menos"
-   ],
-   "p": [
-    0.75,
-    0.25
-   ],
-   "close": "2026-11-27T10:00:00-03:00",
-   "crit": "Sim, se a taxa de ajuste do contrato DI1F29 em 27/11/2026, divulgada pela B3, for superior a 15,00% ao ano. Não, se for igual ou inferior.",
-   "src": "B3 (ajustes do DI de 1 dia)",
-   "desc": "O DI1F29 foi a 15,275% em 19/11, último pregão antes do feriado de 20/11, com o mercado atento ao fiscal e à votação na Câmara.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-19112026/"
     }
    ]
   },
@@ -9040,6 +8967,321 @@
      "url": "https://www.metropoles.com/esportes/cbf-tem-rivais-europeus-no-radar-para-amistosos-da-selecao-em-marco"
     }
    ]
+  },
+  {
+   "id": "d20261215-eco-1",
+   "cat": "Economia",
+   "q": "Com a inflação em 12 meses em 4,82% em novembro e o Focus apontando 5,20% para 2026, o IPCA do ano vai fechar em 5,00% ou mais?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2027-01-05T18:00:00-03:00",
+   "crit": "Sim, se o IBGE divulgar, até 31/1/2027, IPCA acumulado de 2026 igual ou superior a 5,00%. Não, se for inferior a 5,00%.",
+   "src": "IBGE (SIDRA, IPCA)",
+   "desc": "O teto da meta é 4,5%; a mediana do Focus de 14/12 para 2026 é 5,20%.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-14122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261215-eco-2",
+   "cat": "Economia",
+   "q": "Depois de oito quedas seguidas, chegando a 0,70%, a projeção do Focus para o PIB de 2027 vai cair de novo no primeiro boletim de 2027 (4/1)?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2027-01-03T20:00:00-03:00",
+   "crit": "Sim, se a mediana do PIB de 2027 no Boletim Focus de 4/1/2027 for inferior a 0,70%. Não, se for igual ou superior a 0,70%.",
+   "src": "Banco Central do Brasil (Boletim Focus)",
+   "desc": "Mercado vem cortando a estimativa de crescimento de 2027 semana após semana.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/focus-mercado-reduz-projecao-crescimento-do-pib-de-2027-para-070"
+    }
+   ]
+  },
+  {
+   "id": "d20261215-fin-1",
+   "cat": "Finanças",
+   "q": "Depois de recuar 7,39% em dezembro, o Ibovespa vai fechar 2026 acima de 165 mil pontos, nível de 11/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-30T09:00:00-03:00",
+   "crit": "Sim, se o fechamento do último pregão de 2026 na B3 for superior a 165.000 pontos. Não, se for igual ou inferior.",
+   "src": "B3 (série histórica do Ibovespa)",
+   "desc": "Em 11/12 o índice fechou em 165.174 pontos, com alta de 2,5% no ano.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261215-fin-2",
+   "cat": "Finanças",
+   "q": "Com o dólar a R$ 5,77 em 14/12, a moeda vai terminar 2026 abaixo de R$ 5,70 pela Ptax?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2026-12-30T09:00:00-03:00",
+   "crit": "Sim, se a Ptax de venda de 30/12/2026, divulgada pelo Banco Central, for inferior a R$ 5,70. Não, se for igual ou superior.",
+   "src": "Banco Central do Brasil (Ptax)",
+   "desc": "O câmbio opera acima do que o Focus projetava para o fim do ano.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-14122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261215-tec-1",
+   "cat": "Tecnologia",
+   "q": "Com a disputa dos EUA por chips de IA no centro do mercado, o governo americano vai publicar nova regra de exportação desses chips até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2027-01-29T18:00:00-03:00",
+   "crit": "Sim, se o Departamento de Comércio (BIS) publicar no Federal Register, até 31/1/2027, regra nova ou alterada sobre exportação de chips avançados de IA. Não, caso contrário.",
+   "src": "Federal Register e BIS (bis.gov)",
+   "desc": "O tema volta à pauta com audiência no Congresso americano marcada para 17/12.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/business/nvidia-reforca-controle-sobre-chips-de-ia-apos-preocupacao-com-desvio-para-a-china/"
+    }
+   ]
+  },
+  {
+   "id": "d20261215-tec-2",
+   "cat": "Tecnologia",
+   "q": "A OpenAI, que pediu IPO de forma confidencial e mira valor de US$ 1 trilhão, vai estrear na bolsa até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.1,
+    0.9
+   ],
+   "close": "2027-01-29T12:00:00-03:00",
+   "crit": "Sim, se as ações da OpenAI começarem a ser negociadas em bolsa até 31/1/2027. Não, caso contrário.",
+   "src": "SEC (EDGAR) e comunicados oficiais da empresa e da bolsa",
+   "desc": "A empresa já indicou que pretende abrir capital em 2027.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/openai-protocola-pedido-confidencial-de-ipo-com-corrida-de-rivais-a-mercado-de-acoes/"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/seremos-uma-empresa-de-capital-aberto-em-2027-diz-cfo-da-openai/"
+    }
+   ]
+  },
+  {
+   "id": "d20261215-neg-1",
+   "cat": "Negócios",
+   "q": "Com R$ 15,3 bilhões em proventos (R$ 1,19 por ação) e ações ex-direitos a partir de 22/12, a PETR4 vai fechar o dia 22/12 abaixo do fechamento de 21/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.72,
+    0.28
+   ],
+   "close": "2026-12-21T09:00:00-03:00",
+   "crit": "Sim, se o fechamento da PETR4 na B3 em 22/12/2026 for inferior ao de 21/12/2026. Não, se for igual ou superior.",
+   "src": "B3 (cotações históricas de PETR4)",
+   "desc": "A data-base é 21/12; o desconto do provento costuma pesar no primeiro dia ex.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/petrobras-petr4-dividendos-terceiro-trimestre-2026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261215-neg-2",
+   "cat": "Negócios",
+   "q": "A Petrobras vai pagar em 22/2/2027 a primeira das duas parcelas dos R$ 15,3 bilhões em proventos do 3º trimestre?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.9,
+    0.1
+   ],
+   "close": "2027-02-15T18:00:00-03:00",
+   "crit": "Sim, se a Petrobras pagar a primeira parcela dos proventos referentes ao 3º trimestre de 2026 em 22/2/2027, conforme comunicado ao mercado. Não, se o pagamento for em outra data.",
+   "src": "Petrobras (comunicados ao mercado e site de RI)",
+   "desc": "A segunda parcela está prevista para 22/3/2027.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/petrobras-petr4-dividendos-terceiro-trimestre-2026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261215-esp-1",
+   "cat": "Esporte",
+   "q": "Com 128 times e final marcada para 25/1, a Copinha 2027 terá como campeão Corinthians, Palmeiras, São Paulo ou Santos?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2027-01-24T18:00:00-03:00",
+   "crit": "Sim, se o campeão da Copa São Paulo de Futebol Júnior 2027 for Corinthians, Palmeiras, São Paulo ou Santos. Não, se for outro clube.",
+   "src": "FPF (Federação Paulista de Futebol, resultado oficial)",
+   "desc": "Os quatro grandes paulistas foram sorteados em grupos diferentes.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/copa-sao-paulo-de-futebol-junior-define-grupos-da-edicao-2027-confira"
+    }
+   ]
+  },
+  {
+   "id": "d20261215-esp-2",
+   "cat": "Esporte",
+   "q": "Sorteado no Grupo 8, o Corinthians, maior campeão da Copinha, vai avançar da fase de grupos?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2027-01-02T08:00:00-03:00",
+   "crit": "Sim, se o Corinthians se classificar para a fase seguinte à de grupos da Copa São Paulo 2027, conforme o regulamento e a tabela oficiais da FPF. Não, se for eliminado na fase de grupos.",
+   "src": "FPF (tabela e regulamento oficiais da Copa São Paulo)",
+   "desc": "O grupo reúne Real Soccer, Cerrado e Tirol.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/copa-sao-paulo-de-futebol-junior-define-grupos-da-edicao-2027-confira"
+    }
+   ]
+  },
+  {
+   "id": "d20261215-pol-1",
+   "cat": "Política",
+   "q": "Com o ministro da Defesa querendo deixar o cargo, o governo vai anunciar oficialmente quem comandará a pasta em 2027 até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-23T18:00:00-03:00",
+   "crit": "Sim, se o Planalto ou o Diário Oficial da União divulgarem oficialmente, até 31/12/2026, o nome do ministro da Defesa para 2027. Não, se não houver anúncio oficial até essa data.",
+   "src": "Planalto (gov.br/planalto) e Diário Oficial da União",
+   "desc": "Dos ministérios do novo governo, só a Fazenda tinha nome oficial em 30/11.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/quem-serao-os-ministros-de-lula-em-2027-veja-os-nomes-definidos-e-os-cotados/"
+    }
+   ]
+  },
+  {
+   "id": "d20261215-pol-2",
+   "cat": "Política",
+   "q": "Com o fim da escala 6x1 em vigor desde 16/12, o Congresso vai aprovar até 31/1/2027 as regras especiais para agropecuária, turismo, hotelaria e pequenas empresas?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.1,
+    0.9
+   ],
+   "close": "2027-01-29T18:00:00-03:00",
+   "crit": "Sim, se o Plenário da Câmara ou do Senado aprovar, até 31/1/2027, texto com regras especiais de jornada para esses setores, conforme Agência Câmara ou Agência Senado. Não, caso contrário.",
+   "src": "Agência Câmara e Agência Senado",
+   "desc": "O Congresso entra em recesso em 22/12 e volta só em fevereiro.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/manoela-alcantara/dino-mantem-fim-da-escala-6x1-em-dezembro-e-flexibiliza-regras"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/fim-da-escala-6x1-stf-retoma-julgamento-sobre-jornada-de-trabalho/"
+    }
+   ]
+  },
+  {
+   "id": "d20261215-pol-3",
+   "cat": "Política",
+   "q": "Prevista para 17/12, a votação do Orçamento de 2027 (R$ 7,45 trilhões) vai ser concluída no Congresso até o recesso de 22/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-16T22:00:00-03:00",
+   "crit": "Sim, se o Congresso aprovar a Lei Orçamentária de 2027 em sessão conjunta até 22/12/2026, conforme Agência Câmara ou Agência Senado. Não, se não houver aprovação até essa data.",
+   "src": "Congresso Nacional (Agência Câmara e Agência Senado)",
+   "desc": "A comissão revisou o ganho esperado com o ajuste fiscal de R$ 22 bi para R$ 15,1 bi.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/alem-do-orcamento-o-que-pode-aparecer-na-pauta-do-congresso-ainda-em-2026"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/orcamento-2027-comissao-reduz-previsao-de-ganhos-com-ajuste-fiscal-de-lula"
+    }
+   ]
   }
  ],
  "resolutions": {
@@ -10878,6 +11120,10 @@
   "d20261121-eco-1": {
    "outcome": 1,
    "evidence": "https://www.bcb.gov.br/api/search/app/normativos/buscanormativos?querytext=contentSource:normativos%20AND%20%22moeda%20estrangeira%22%20AND%20leil%C3%A3o&rowlimit=30&startrow=0&sortlist=Data1OWSDATE:descending&refinementfilters=Data:range(datetime(2026-11-18),datetime(2026-12-14T23:59:59))"
+  },
+  "d20261202-eco-2": {
+   "outcome": 0,
+   "evidence": "https://www.bcb.gov.br/publicacoes/focus"
   }
  },
  "withdrawn": [
