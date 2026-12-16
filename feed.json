@@ -9873,6 +9873,75 @@
      "url": "https://g1.globo.com/economia/noticia/2026/12/16/azul-acordo-air-france-klm.ghtml"
     }
    ]
+  },
+  {
+   "id": "d20261216-eco-5",
+   "cat": "Economia",
+   "q": "Aprovado na Câmara, o Estatuto do Aprendiz, com multa de R$ 1,5 mil para quem descumprir a cota, será sancionado com algum veto?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-23T18:00:00-03:00",
+   "crit": "Sim, se a lei do Estatuto do Aprendiz publicada no Diário Oficial da União até 15/1/2027 trouxer ao menos um veto. Não, se for publicada sem vetos ou se nenhum veto for publicado até essa data.",
+   "src": "Diário Oficial da União",
+   "desc": "A Câmara concluiu a votação em 16/12 e o texto seguiu para sanção presidencial.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-estatuto-do-aprendiz-com-multa-de-r-15-mil-para-empresas-que-nao-cumprirem-cota.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261216-neg-4",
+   "cat": "Negócios",
+   "q": "Pressionada pela dívida, a CSN vai anunciar até 31/3/2027 um acordo para vender a SWT, sua siderúrgica na Alemanha?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.2,
+    0.8
+   ],
+   "close": "2027-02-01T18:00:00-03:00",
+   "crit": "Sim, se a CSN comunicar oficialmente até 31/3/2027 um acordo assinado para vender o controle da SWT. Não, se não houver esse comunicado até a data.",
+   "src": "Comunicados da CSN à CVM",
+   "desc": "Um relatório do JPMorgan avaliou a SWT em cerca de R$ 3,4 bilhões e questionou se vender ativos resolve o endividamento.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/csn-csna3-venda-de-ativos-pode-nao-resolver-crise-da-divida-alerta-jpmorgan/"
+    }
+   ]
+  },
+  {
+   "id": "d20261216-esp-4",
+   "cat": "Esporte",
+   "q": "Cabeças de chave na Pré-Libertadores, Santos e Athletico-PR vão chegar os dois à fase de grupos de 2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2027-02-15T18:00:00-03:00",
+   "crit": "Sim, se Santos e Athletico-PR vencerem a segunda e a terceira fases preliminares e entrarem na fase de grupos da Libertadores 2027, segundo a CONMEBOL. Não, se ao menos um deles for eliminado antes.",
+   "src": "CONMEBOL",
+   "desc": "O sorteio dos confrontos é em 17/12; os dois entram na segunda fase, marcada para fevereiro.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/pre-libertadores-conmebol-define-potes-e-possiveis-rivais-dos-brasileiros"
+    }
+   ]
   }
  ],
  "resolutions": {
