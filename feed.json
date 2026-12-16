@@ -9942,6 +9942,52 @@
      "url": "https://www.metropoles.com/esportes/pre-libertadores-conmebol-define-potes-e-possiveis-rivais-dos-brasileiros"
     }
    ]
+  },
+  {
+   "id": "d20261216-eco-6",
+   "cat": "Economia",
+   "q": "O reajuste de até 21,55% para servidores da Câmara, proposto nesta quarta (16/12), vira lei até 15/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se a lei com o reajuste dos servidores da Câmara dos Deputados for publicada no Diário Oficial da União até 15/1/2027, com ou sem vetos. Não, se não for publicada até essa data.",
+   "src": "Diário Oficial da União e Câmara dos Deputados",
+   "desc": "A Mesa Diretora apresentou projeto com parcelas de 5% escalonadas até 2030. O texto ainda precisa passar pela Câmara, pelo Senado e pela sanção.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/grande-angular/camara-dos-deputados-propoe-reajuste-de-2155-para-servidores-ate-2030"
+    }
+   ]
+  },
+  {
+   "id": "d20261216-pol-5",
+   "cat": "Política",
+   "q": "Com 15 partidos e 361 deputados eleitos ao seu lado, Hugo Motta vai ser reeleito presidente da Câmara com 400 votos ou mais?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2027-01-31T18:00:00-03:00",
+   "crit": "Sim, se Hugo Motta for eleito presidente da Câmara na votação de fevereiro de 2027 com 400 votos ou mais, somando o resultado oficial. Não, se receber menos de 400 votos ou não for eleito.",
+   "src": "Câmara dos Deputados",
+   "desc": "O bloco de apoio deixou de fora o PL, maior bancada eleita, com 121 deputados. A votação é secreta.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/partidos-isolam-pl-e-formalizam-campanha-para-reeleicao-de-motta-na-camara"
+    }
+   ]
   }
  ],
  "resolutions": {
