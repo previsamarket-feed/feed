@@ -9827,6 +9827,52 @@
      "url": "https://www.metropoles.com/esportes/america-do-sul-pode-ter-ate-oito-selecoes-na-copa-do-mundo-de-2030"
     }
    ]
+  },
+  {
+   "id": "d20261216-pol-4",
+   "cat": "Política",
+   "q": "Aprovado no Senado por 42 a 30, o projeto que proíbe bancos de recusar conta ou crédito a políticos terá a votação final concluída na Câmara até 22/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2026-12-17T12:00:00-03:00",
+   "crit": "Sim, se o Plenário da Câmara dos Deputados concluir até 22/12/2026 a votação das mudanças feitas pelo Senado, enviando o projeto à sanção, conforme o portal da Câmara. Não, caso contrário.",
+   "src": "Câmara dos Deputados",
+   "desc": "Como o Senado alterou o texto, os deputados dão a palavra final e podem recuperar a versão original. Entidades do setor financeiro e de transparência criticam a proposta.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-proibe-bancos-de-recusar-abertura-de-conta-e-credito-a-politicos.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261216-neg-3",
+   "cat": "Negócios",
+   "q": "Depois do acordo de conexões com Air France e KLM, a Azul vai anunciar um codeshare com o grupo europeu até 30/6/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.2,
+    0.8
+   ],
+   "close": "2027-03-31T18:00:00-03:00",
+   "crit": "Sim, se a Azul ou o grupo Air France-KLM anunciar oficialmente, até 30/6/2027, um acordo de codeshare entre as companhias. Não, se não houver anúncio oficial até essa data.",
+   "src": "Comunicados da Azul e do grupo Air France-KLM",
+   "desc": "O acordo anunciado é de interline, que permite conexões num único bilhete. O codeshare, em que uma empresa vende voos da outra com código próprio, é um passo além; o grupo europeu já tem esse tipo de parceria com a Gol.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/16/azul-acordo-air-france-klm.ghtml"
+    }
+   ]
   }
  ],
  "resolutions": {
