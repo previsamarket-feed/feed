@@ -9777,6 +9777,56 @@
      "url": "https://g1.globo.com/politica/noticia/2026/12/15/lula-faz-critica-a-trump-por-nao-ter-reconhecido-resultado-das-eleicoes-no-brasil.ghtml"
     }
    ]
+  },
+  {
+   "id": "d20261216-eco-4",
+   "cat": "Economia",
+   "q": "Antes do recesso, a Câmara vai aprovar até 22/12 o aumento do teto do Simples Nacional, hoje em R$ 4,8 milhões por ano?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.12,
+    0.88
+   ],
+   "close": "2026-12-16T13:00:00-03:00",
+   "crit": "Sim, se o plenário da Câmara aprovar até 22/12/2026 texto que eleve o limite anual de faturamento das empresas de pequeno porte no Simples acima de R$ 4,8 milhões (aumento só do teto do MEI não conta). Não, se isso não acontecer até essa data.",
+   "src": "Câmara dos Deputados (camara.leg.br)",
+   "desc": "Há articulação para votar nesta semana; a equipe econômica resiste por causa da perda de arrecadação.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/em-manobra-motta-junta-projeto-do-mei-a-proposta-que-amplia-todo-o-simples-nacional/"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/camara-pressiona-por-mudanca-no-simples-nacional-fazenda-calcula-impacto-de-r-50-bi/"
+    }
+   ]
+  },
+  {
+   "id": "d20261216-esp-3",
+   "cat": "Esporte",
+   "q": "Com as novas vagas da América do Sul na Copa de 2030, a Conmebol vai anunciar o formato das Eliminatórias até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.2,
+    0.8
+   ],
+   "close": "2027-03-30T18:00:00-03:00",
+   "crit": "Sim, se a Conmebol publicar oficialmente até 31/3/2027 o formato de disputa das Eliminatórias para a Copa de 2030. Não, se não houver esse anúncio até a data.",
+   "src": "Conmebol (conmebol.com)",
+   "desc": "A Fifa aprovou três vagas diretas e duas de repescagem, além das de Argentina, Paraguai e Uruguai.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/america-do-sul-pode-ter-ate-oito-selecoes-na-copa-do-mundo-de-2030"
+    }
+   ]
   }
  ],
  "resolutions": {
