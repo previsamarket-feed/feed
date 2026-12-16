@@ -7474,29 +7474,6 @@
    ]
   },
   {
-   "id": "d20261212-pol-1",
-   "cat": "Política",
-   "q": "Com Brasil e EUA em choque sobre comércio e energia, o G20 de Miami vai terminar com uma declaração de líderes aprovada por consenso?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.2,
-    0.8
-   ],
-   "close": "2026-12-14T08:00:00-03:00",
-   "crit": "Sim, se ao fim da cúpula do G20 em Miami for publicada uma declaração de líderes adotada em nome do grupo. Não, se houver apenas nota da presidência (EUA), documentos separados ou nenhuma declaração até 20/12/2026.",
-   "src": "Site oficial do G20 e Casa Branca",
-   "desc": "Diplomatas apontam divergências sobre energia e tarifas, com risco de a reunião acabar sem comunicado conjunto.",
-   "news": [
-    {
-     "name": "g1",
-     "url": "https://g1.globo.com/economia/noticia/2026/12/11/brasil-g20-eua.ghtml"
-    }
-   ]
-  },
-  {
    "id": "d20261212-pol-2",
    "cat": "Política",
    "q": "A volta das doações de empresas a campanhas vai ser contestada em ação no STF até 31/1/2027?",
@@ -9470,6 +9447,336 @@
      "url": "https://www.infomoney.com.br/mercados/ibovespa-tem-4a-queda-seguida-e-fecha-abaixo-dos-163-mil-com-petrobras-e-bancos/"
     }
    ]
+  },
+  {
+   "id": "d20261216-eco-1",
+   "cat": "Economia",
+   "q": "Um índice privado viu o varejo cair 2,9% em novembro, mês da Black Friday: o IBGE também vai mostrar queda das vendas naquele mês?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2027-01-12T18:00:00-03:00",
+   "crit": "Sim, se a Pesquisa Mensal de Comércio do IBGE mostrar variação negativa do volume de vendas do varejo restrito em novembro de 2026 ante outubro, com ajuste sazonal, na primeira divulgação. Não, se for zero ou positiva.",
+   "src": "IBGE (Pesquisa Mensal de Comércio)",
+   "desc": "O índice da Stone registrou em novembro o maior recuo mensal desde dezembro de 2024.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/mesmo-com-black-friday-varejo-tem-em-novembro-a-maior-queda-mensal-desde-2024/"
+    }
+   ]
+  },
+  {
+   "id": "d20261216-eco-2",
+   "cat": "Economia",
+   "q": "Com o El Niño no radar, o IBGE vai elevar em janeiro a previsão da safra de 2027, hoje em 348,9 milhões de toneladas?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2027-01-11T18:00:00-03:00",
+   "crit": "Sim, se o 3º Prognóstico da safra de 2027, divulgado pelo IBGE em janeiro de 2027, estimar produção de grãos acima de 348,9 milhões de toneladas. Não, se for igual ou menor.",
+   "src": "IBGE (Levantamento Sistemático da Produção Agrícola)",
+   "desc": "O 2º prognóstico aponta queda de 2% em relação a 2026, mas subiu 0,6% ante o primeiro.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/nova-estimativa-do-ibge-aponta-queda-de-2-na-safra-de-2027-el-nino-ainda-preocupa/"
+    }
+   ]
+  },
+  {
+   "id": "d20261216-eco-3",
+   "cat": "Economia",
+   "q": "No 1º dia da escala 5x2: o governo vai precisar editar uma portaria conjunta com regras provisórias de folga para setores sem acordo?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.2,
+    0.8
+   ],
+   "close": "2027-01-29T18:00:00-03:00",
+   "crit": "Sim, se até 16/3/2027 for publicada no Diário Oficial da União portaria conjunta de ministérios com regras provisórias de compensação de folgas para aplicar a nova jornada. Não, se não houver essa publicação.",
+   "src": "Diário Oficial da União",
+   "desc": "O STF admitiu essa saída nos primeiros 90 dias, onde a negociação coletiva comprovadamente fracassar.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/minhas-financas/stf-forma-maioria-por-nova-jornada-a-partir-desta-4a-entenda-a-decisao-ponto-a-ponto/"
+    },
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/escala-5x2-duvidas.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261216-fin-1",
+   "cat": "Finanças",
+   "q": "As novas regras para corretoras de criptomoedas, aprovadas pelo Senado, serão sancionadas ainda em 2026?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2026-12-22T18:00:00-03:00",
+   "crit": "Sim, se a lei resultante do projeto aprovado pelo Senado em 15/12/2026, que separa o patrimônio dos clientes do das prestadoras de serviços de ativos virtuais, for publicada no Diário Oficial da União até 31/12/2026. Não, caso contrário.",
+   "src": "Diário Oficial da União",
+   "desc": "O texto seguiu para sanção e traz medidas contra lavagem de dinheiro e a separação do patrimônio dos clientes.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-projeto-que-endurece-regras-para-empresas-de-criptomoedas-no-brasil.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261216-fin-2",
+   "cat": "Finanças",
+   "q": "Com a Bolsa sob pressão, alguma empresa nova vai estrear ações na B3 (IPO) até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.12,
+    0.88
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se uma empresa fizer oferta pública inicial e começar a negociar ações na B3 entre 17/12/2026 e 31/3/2027, conforme comunicado da B3. BDRs, fundos e ofertas de empresas já listadas não contam. Não, caso contrário.",
+   "src": "B3 (comunicados e listagens)",
+   "desc": "O valor de mercado das empresas listadas encolheu em 2026.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/empresas-da-b3-perdem-r-179-bi-em-valor-de-mercado-em-2026-veja-quem-mais-perdeu/"
+    }
+   ]
+  },
+  {
+   "id": "d20261216-tec-1",
+   "cat": "Tecnologia",
+   "q": "A Nvidia, que parou de enviar chips H200 à China, vai anunciar a retomada das vendas até o fim de fevereiro de 2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.12,
+    0.88
+   ],
+   "close": "2027-02-19T18:00:00-03:00",
+   "crit": "Sim, se a Nvidia informar oficialmente até 28/2/2027, em comunicado, balanço ou teleconferência de resultados, que voltou a enviar chips de IA da geração Hopper (como o H200) a clientes na China. Não, caso contrário.",
+   "src": "Nvidia (relações com investidores)",
+   "desc": "Em novembro a empresa informou que deixou de enviar esses produtos para centros de dados chineses.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/business/nvidia-suspende-envio-de-chips-de-ia-aprovados-pelos-eua-para-china/"
+    }
+   ]
+  },
+  {
+   "id": "d20261216-tec-2",
+   "cat": "Tecnologia",
+   "q": "A nova Siri com inteligência artificial vai falar português até 30/6/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.2,
+    0.8
+   ],
+   "close": "2027-03-31T18:00:00-03:00",
+   "crit": "Sim, se a Apple disponibilizar ao público, até 30/6/2027, a nova Siri com IA em português do Brasil, conforme comunicado ou página oficial de suporte. Versões beta para desenvolvedores não contam. Não, caso contrário.",
+   "src": "Apple (comunicados e suporte)",
+   "desc": "A Apple fechou acordo com o Google para usar o Gemini na nova assistente.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/google-confirma-acordo-plurianual-de-ia-para-impulsionar-os-modelos-da-apple-e-a-siri/"
+    }
+   ]
+  },
+  {
+   "id": "d20261216-neg-1",
+   "cat": "Negócios",
+   "q": "A L'Oréal vai oficializar até 31/1/2027 a compra de uma fatia da grife Armani?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2027-01-15T18:00:00-03:00",
+   "crit": "Sim, se a L'Oréal ou o grupo Armani anunciar oficialmente, até 31/1/2027, acordo para a L'Oréal adquirir participação na Giorgio Armani. Não, se não houver anúncio oficial até essa data.",
+   "src": "Comunicados da L'Oréal e do grupo Armani",
+   "desc": "A Reuters noticiou que a negociação avalia a grife em cerca de 5,3 bilhões de euros.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/negocios/noticia/2026/12/15/loreal-e-essilorluxottica-negociam-fatia-da-armani.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261216-neg-2",
+   "cat": "Negócios",
+   "q": "Sob ameaça de fechar fábricas, os metalúrgicos da Volkswagen na Alemanha vão parar o trabalho até 15/2/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-31T18:00:00-03:00",
+   "crit": "Sim, se o sindicato IG Metall realizar, até 15/2/2027, ao menos uma paralisação, inclusive de advertência, em fábrica da Volkswagen na Alemanha, conforme comunicado do sindicato ou da empresa. Não, caso contrário.",
+   "src": "IG Metall e Volkswagen (comunicados)",
+   "desc": "O plano em discussão prevê cerca de 100 mil cortes e há ameaça de greve a partir de janeiro.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/business/volkswagen-negocia-cortes-sob-ameaca-de-greve-de-trabalhadores-alemaes/"
+    }
+   ]
+  },
+  {
+   "id": "d20261216-esp-1",
+   "cat": "Esporte",
+   "q": "Com 989 gols em meados de dezembro, Cristiano Ronaldo vai chegar ao milésimo até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2027-01-31T18:00:00-03:00",
+   "crit": "Sim, se Cristiano Ronaldo marcar o 1.000º gol da carreira em jogo oficial até 31/3/2027, conforme a contagem reconhecida pelo Al-Nassr, pela seleção de Portugal ou pela liga organizadora. Não, caso contrário.",
+   "src": "Al-Nassr, Liga Saudita e Federação Portuguesa de Futebol",
+   "desc": "Faltavam 11 gols para a marca antes do jogo desta quarta (16/12).",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/em-busca-do-milesimo-gol-cristiano-ronaldo-joga-pelo-al-nassr-nesta-quarta"
+    }
+   ]
+  },
+  {
+   "id": "d20261216-esp-2",
+   "cat": "Esporte",
+   "q": "O Manchester City, que avançou na Copa da Liga Inglesa, vai ser o campeão do torneio em 2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2027-01-04T18:00:00-03:00",
+   "crit": "Sim, se o Manchester City vencer a final da Copa da Liga Inglesa da temporada 2026/27, conforme a EFL. Não, se for eliminado ou perder a final.",
+   "src": "EFL (English Football League)",
+   "desc": "O City goleou o Bradford e passou de fase.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/manchester-city-goleia-o-bradford-e-passa-de-fase-na-copa-da-liga-inglesa"
+    }
+   ]
+  },
+  {
+   "id": "d20261216-pol-1",
+   "cat": "Política",
+   "q": "O fim da reeleição, que o Senado quer votar, vai passar também na Câmara até 30/6/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.2,
+    0.8
+   ],
+   "close": "2027-03-31T18:00:00-03:00",
+   "crit": "Sim, se o plenário da Câmara dos Deputados aprovar em dois turnos, até 30/6/2027, a PEC do Senado que acaba com a reeleição para presidente, governadores e prefeitos, conforme o site da Câmara. Não, caso contrário.",
+   "src": "Câmara dos Deputados",
+   "desc": "A proposta prevê mandatos de cinco anos e ainda precisa passar pelo plenário do Senado.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/16/senadores-tentam-emplacar-pec-que-acaba-com-reeleicao-e-preve-mandatos-de-5-anos.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261216-pol-2",
+   "cat": "Política",
+   "q": "A lei que amplia as armas do Brasil contra tarifaços será sancionada com algum veto?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2026-12-22T18:00:00-03:00",
+   "crit": "Sim, se a sanção do projeto que amplia a Lei da Reciprocidade, aprovado pelo Senado em 15/12/2026, for publicada no Diário Oficial da União até 31/1/2027 com ao menos um veto. Não, se for sem vetos ou não sair até essa data.",
+   "src": "Diário Oficial da União",
+   "desc": "O texto permite responder a tarifas com restrições a capitais, contratos públicos e concessões.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-amplia-formas-de-retaliacao-a-paises-que-adotarem-medidas-contra-o-brasil.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261216-pol-3",
+   "cat": "Política",
+   "q": "Depois do clima tenso no G20 de Miami, Lula e Trump vão conversar por telefone até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.12,
+    0.88
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se a Presidência do Brasil ou a Casa Branca informar oficialmente que os presidentes Lula e Trump conversaram por telefone ou vídeo entre 16/12/2026 e 31/3/2027. Não, caso contrário.",
+   "src": "Planalto e Casa Branca",
+   "desc": "Na cúpula, o presidente brasileiro criticou o americano e o Brasil não assinou a declaração final.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/16/os-sinais-que-mostram-o-distanciamento-entre-lula-e-trump-na-cupula-do-g20.ghtml"
+    },
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/15/lula-faz-critica-a-trump-por-nao-ter-reconhecido-resultado-das-eleicoes-no-brasil.ghtml"
+    }
+   ]
   }
  ],
  "resolutions": {
@@ -11312,6 +11619,62 @@
   "d20261202-eco-2": {
    "outcome": 0,
    "evidence": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  "d20261104-pol-3": {
+   "outcome": 1,
+   "evidence": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/maioria-do-stf-mantem-para-amanha-inicio-da-escala-5x2"
+  },
+  "d20261211-pol-3": {
+   "outcome": 0,
+   "evidence": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/maioria-do-stf-mantem-para-amanha-inicio-da-escala-5x2"
+  },
+  "d20261209-pol-3": {
+   "outcome": 0,
+   "evidence": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/maioria-do-stf-mantem-para-amanha-inicio-da-escala-5x2"
+  },
+  "d20261112-neg-3": {
+   "outcome": 0,
+   "evidence": "https://www.sec.gov/Archives/edgar/data/1471055/000129281426005546/bsbr20261215_425.htm"
+  },
+  "d20261207-pol-1": {
+   "outcome": 0,
+   "evidence": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-dois-turnos-texto-foi-promulgado-nesta-sexta-feira"
+  },
+  "d20261211-pol-6": {
+   "outcome": 0,
+   "evidence": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-dois-turnos-texto-foi-promulgado-nesta-sexta-feira"
+  },
+  "d20261203-esp-1": {
+   "outcome": 0,
+   "evidence": "https://portal.gremio.net/noticias/renato-portaluppi-renova-com-o-gremio-ate-o-final-de-2027-15-12-2026"
+  },
+  "d20261205-esp-3": {
+   "outcome": 0,
+   "evidence": "https://internacional.com.br/noticias/masculino/jair-ventura-e-o-novo-tecnico-do-internacional"
+  },
+  "d20261211-esp-1": {
+   "outcome": 0,
+   "evidence": "https://internacional.com.br/noticias/masculino/jair-ventura-e-o-novo-tecnico-do-internacional"
+  },
+  "d20261214-eco-1": {
+   "outcome": 1,
+   "evidence": "https://portal.fgv.br/noticias/igp-10-dezembro-2026"
+  },
+  "d20261204-eco-1": {
+   "outcome": 1,
+   "evidence": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  "d20261206-eco-2": {
+   "outcome": 1,
+   "evidence": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano"
+  },
+  "d20261208-pol-4": {
+   "outcome": 0,
+   "evidence": "https://www12.senado.leg.br/noticias/materias/2026/12/15/projeto-que-veda-discriminacao-bancaria-a-autoridades-volta-a-camara"
+  },
+  "d20261202-pol-1": {
+   "outcome": 0,
+   "evidence": "https://www.camara.leg.br/noticias/1330061-camara-aprova-medida-provisoria-do-desenrola-brasil-3-0-com-inclusao-de-meis"
   }
  },
  "withdrawn": [
@@ -11368,6 +11731,7 @@
   "d20261202-eco-4",
   "d20261124-pol-3",
   "d20261126-eco-2",
-  "d20261201-eco-4"
+  "d20261201-eco-4",
+  "d20261212-pol-1"
  ]
 }
