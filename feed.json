@@ -9424,6 +9424,52 @@
      "url": "https://www.metropoles.com/esportes/estadio-de-rival-do-real-madrid-na-copa-do-rei-esta-coberto-de-neve"
     }
    ]
+  },
+  {
+   "id": "d20261215-eco-5",
+   "cat": "Economia",
+   "q": "Aprovada na Câmara, a MP do Desenrola Brasil 3.0, que mira dívidas de até R$ 10 mil com 90% de deságio, vai passar no Senado até 22/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2026-12-16T12:00:00-03:00",
+   "crit": "Sim, se o plenário do Senado aprovar a medida provisória que cria o Desenrola Brasil 3.0, com ou sem mudanças, até 22/12/2026. Não, se o Senado não aprovar o texto até essa data.",
+   "src": "Senado Federal",
+   "desc": "A Câmara aprovou o texto-base em 15/12. A proposta também autoriza prorrogar o programa Gás do Povo por cinco anos.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/15/com-prorrogacao-do-gas-do-povo-camara-aprova-mp-que-cria-o-desenrola-brasil-30.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261215-fin-3",
+   "cat": "Finanças",
+   "q": "Depois de quatro quedas seguidas e do menor fechamento desde janeiro, o Ibovespa vai subir nesta quarta (16/12)?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.52,
+    0.48
+   ],
+   "close": "2026-12-16T09:00:00-03:00",
+   "crit": "Sim, se o Ibovespa fechar o pregão de 16/12/2026 acima de 162.465,66 pontos, segundo a B3. Não, se fechar nesse nível ou abaixo.",
+   "src": "B3 (fechamento oficial do Ibovespa)",
+   "desc": "Na terça (15/12), o índice caiu 0,66%, para 162.465,66 pontos, pressionado por Petrobras e bancos.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-tem-4a-queda-seguida-e-fecha-abaixo-dos-163-mil-com-petrobras-e-bancos/"
+    }
+   ]
   }
  ],
  "resolutions": {
