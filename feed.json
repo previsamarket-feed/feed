@@ -9901,6 +9901,75 @@
      "url": "https://www.metropoles.com/esportes/nba-aprova-estudo-formal-para-expansao-a-las-vegas-e-seattle"
     }
    ]
+  },
+  {
+   "id": "d20261217-eco-5",
+   "cat": "Economia",
+   "q": "O Banco Central prevê inflação de 6,05% em 12 meses até fevereiro de 2027: o IPCA vai chegar a 6% ou mais nesse período?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2027-03-05T18:00:00-03:00",
+   "crit": "Sim, se o IPCA acumulado em 12 meses até fevereiro de 2027, divulgado pelo IBGE, for de 6,00% ou mais. Não, se ficar abaixo de 6,00%.",
+   "src": "IBGE (IPCA)",
+   "desc": "No Relatório de Política Monetária de 17/12, o BC projeta que a inflação em 12 meses atinja o pico em fevereiro e depois perca força.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/ipca-deve-acelerar-nos-proximos-meses-e-bater-em-605-anuais-em-fevereiro-diz-bc/"
+    }
+   ]
+  },
+  {
+   "id": "d20261217-tec-4",
+   "cat": "Tecnologia",
+   "q": "Com urgência aprovada por 298 a 154 na Câmara, o marco legal da inteligência artificial vai virar lei até 30/6/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2027-03-15T18:00:00-03:00",
+   "crit": "Sim, se a lei originada do PL 2338/2023 for publicada no Diário Oficial da União até 30/6/2027, mesmo com vetos. Não, se não for publicada até essa data.",
+   "src": "Diário Oficial da União e Câmara dos Deputados",
+   "desc": "O parecer do relator prevê remuneração a autores de obras usadas no treino de IA. Se a Câmara mudar o texto, ele volta ao Senado.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/relator-do-marco-da-ia-quer-remunerar-autores-de-livros-musicas-e-noticias"
+    }
+   ]
+  },
+  {
+   "id": "d20261217-esp-4",
+   "cat": "Esporte",
+   "q": "O Milan prepara proposta por Endrick: o atacante brasileiro será anunciado pelo clube italiano até o fim da janela de janeiro de 2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2026-12-31T23:59:00-03:00",
+   "crit": "Sim, se Milan ou Real Madrid anunciarem oficialmente até 2/2/2027 a ida de Endrick ao Milan, por venda ou empréstimo. Não, se não houver anúncio.",
+   "src": "Comunicados oficiais do Milan e do Real Madrid",
+   "desc": "Segundo o Metrópoles, o Milan vai formalizar a oferta, e o Real Madrid não pretende facilitar a saída.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/milan-vai-formalizar-proposta-por-endrick-nos-valores-desejados-pelo-real"
+    }
+   ]
   }
  ],
  "resolutions": {
