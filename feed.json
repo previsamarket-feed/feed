@@ -9988,6 +9988,75 @@
      "url": "https://www.metropoles.com/brasil/partidos-isolam-pl-e-formalizam-campanha-para-reeleicao-de-motta-na-camara"
     }
    ]
+  },
+  {
+   "id": "d20261216-pol-6",
+   "cat": "Política",
+   "q": "Depois de 11 votações sem consenso, o Conselho de Segurança da ONU vai escolher o sucessor de António Guterres até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-17T10:00:00-03:00",
+   "crit": "Sim, se o Conselho de Segurança da ONU aprovar até 31/12/2026 a recomendação de um nome para secretário-geral a partir de 2027, conforme comunicado oficial da ONU. Não, se não houver recomendação até essa data, inclusive se for adotada solução interina.",
+   "src": "Organização das Nações Unidas (comunicados do Conselho de Segurança)",
+   "desc": "O mandato de Guterres termina em 31/12. A votação de 16/12 terminou sem acordo, e uma chefia interina já é discutida.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/16/conselho-de-seguranca-da-onu-se-reune-em-ultima-tentativa-de-eleger-secretario-geral.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261216-tec-3",
+   "cat": "Tecnologia",
+   "q": "Aprovada no Senado, a lei que dá ao Cade novos poderes sobre as big techs vai ser sancionada com algum veto?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2026-12-17T18:00:00-03:00",
+   "crit": "Sim, se a lei resultante do PL 4.675/2025 for publicada no Diário Oficial da União até 29/1/2027 com pelo menos um veto. Não, se for publicada sem vetos ou se não for publicada até essa data.",
+   "src": "Diário Oficial da União",
+   "desc": "O Senado aprovou em 16/12 o projeto de concorrência nos mercados digitais, que segue para a sanção presidencial.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/senado-aprova-texto-base-de-projeto-que-amplia-poderes-do-cade-sobre-big-techs/"
+    }
+   ]
+  },
+  {
+   "id": "d20261216-fin-3",
+   "cat": "Finanças",
+   "q": "Depois de cair quase 50% em três meses, o bitcoin vai terminar 2026 abaixo de US$ 40 mil?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.2,
+    0.8
+   ],
+   "close": "2026-12-30T18:00:00-03:00",
+   "crit": "Sim, se o preço de fechamento diário do par BTC-USD na Coinbase em 31/12/2026 (horário UTC) for inferior a US$ 40.000. Não, se for igual ou superior.",
+   "src": "Coinbase (histórico de preços do par BTC-USD)",
+   "desc": "A criptomoeda está na faixa de US$ 43 mil, e analistas acompanham o patamar de US$ 40 mil.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/bitcoin-queda-suporte-40-mil-analise-tecnica/"
+    }
+   ]
   }
  ],
  "resolutions": {
