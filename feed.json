@@ -9828,6 +9828,79 @@
      "url": "https://www.metropoles.com/brasil/congresso-aprova-projeto-de-lula-para-conter-poder-de-mercado-das-big-techs"
     }
    ]
+  },
+  {
+   "id": "d20261217-eco-3",
+   "cat": "Economia",
+   "q": "Aprovado na Câmara, o projeto que divide o custo das baterias do sistema elétrico entre todos os usuários passa no Senado até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2026-12-18T18:00:00-03:00",
+   "crit": "Sim, se o plenário do Senado aprovar o PL 3.716/2026, com ou sem mudanças, até 31/3/2027. Não, caso contrário.",
+   "src": "Senado Federal",
+   "desc": "A Câmara aprovou o texto em 16/12. Hoje o custo recai sobre os geradores, e a mudança pode pesar na conta de luz.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/brasil/camara-adia-votacao-sobre-projeto-para-baterias-pl-pode-onerar-conta-de-luz/"
+    }
+   ]
+  },
+  {
+   "id": "d20261217-eco-4",
+   "cat": "Economia",
+   "q": "EUA e Colômbia vão assinar o texto final do acordo para reduzir tarifas até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2026-12-31T18:00:00-03:00",
+   "crit": "Sim, se os dois governos anunciarem oficialmente a assinatura do acordo até 31/3/2027. Não, caso contrário.",
+   "src": "Representante de Comércio dos EUA (USTR)",
+   "desc": "Os países anunciaram em 16/12 o fim das negociações, mas ainda vão acertar detalhes do texto.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mundo/eua-e-colombia-fecham-acordo-comercial-que-reduz-tarifas-sobre-exportacoes/"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/mundo/eua-e-colombia-fecham-acordo-para-reduzir-tarifas-comerciais"
+    }
+   ]
+  },
+  {
+   "id": "d20261217-esp-3",
+   "cat": "Esporte",
+   "q": "Os donos das franquias da NBA vão aprovar até 31/12 a criação de um time em Las Vegas?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.9,
+    0.1
+   ],
+   "close": "2026-12-20T23:00:00-03:00",
+   "crit": "Sim, se a NBA anunciar oficialmente até 31/12/2026 que o Conselho de Governadores aprovou a franquia de expansão em Las Vegas. Não, caso contrário.",
+   "src": "NBA",
+   "desc": "A liga autorizou em março o estudo formal da expansão a Las Vegas e Seattle.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/nba-aprova-estudo-formal-para-expansao-a-las-vegas-e-seattle"
+    }
+   ]
   }
  ],
  "resolutions": {
