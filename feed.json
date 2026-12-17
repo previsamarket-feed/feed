@@ -9970,6 +9970,56 @@
      "url": "https://www.metropoles.com/esportes/milan-vai-formalizar-proposta-por-endrick-nos-valores-desejados-pelo-real"
     }
    ]
+  },
+  {
+   "id": "d20261217-eco-6",
+   "cat": "Economia",
+   "q": "A Aneel cortou em 27,7% a tarifa provisória de Itaipu para 2027: Brasil e Paraguai vão fechar o acordo sobre a tarifa definitiva até 15/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2027-03-15T18:00:00-03:00",
+   "crit": "Sim, se os governos do Brasil e do Paraguai anunciarem oficialmente até 15/3/2027 um acordo sobre a tarifa de Itaipu a vigorar em 2027. Não, se não houver anúncio até essa data.",
+   "src": "Ministério de Minas e Energia, Itamaraty e Itaipu Binacional",
+   "desc": "A tarifa provisória fixada pela Aneel é de US$ 12,76 por kW ao mês. A reunião de 16/12 em Brasília terminou sem acordo.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/minhas-financas/aneel-reduz-tarifa-de-itaipu-em-277-para-2027-e-conta-de-luz-pode-cair/"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/mundo/brasil-e-paraguai-avancam-em-negociacao-sobre-tarifa-de-itaipu"
+    }
+   ]
+  },
+  {
+   "id": "d20261217-neg-3",
+   "cat": "Negócios",
+   "q": "Aprovada em 1º turno por 32 a 12, a volta da cerveja aos estádios passa na segunda votação da Câmara de São Paulo até 15/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2027-03-15T18:00:00-03:00",
+   "crit": "Sim, se o plenário da Câmara Municipal de São Paulo aprovar o projeto em segundo turno até 15/3/2027. Não, se não houver essa aprovação até a data.",
+   "src": "Câmara Municipal de São Paulo",
+   "desc": "O projeto libera bebidas de até 15% de teor alcoólico. Mesmo aprovado na cidade, a proibição por lei estadual continua valendo.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/demetrio-vecchioli/camara-de-sp-aprova-em-1o-turno-volta-de-cerveja-a-estadios-e-adia-caninde"
+    }
+   ]
   }
  ],
  "resolutions": {
