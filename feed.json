@@ -382,29 +382,6 @@
    ]
   },
   {
-   "id": "d20261104-pol-3",
-   "cat": "Política",
-   "q": "A CNC pediu ao STF mais tempo para a transição do fim da escala 6x1, que começa em 16/12: a Corte vai suspender ou adiar essa data até 15/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.15,
-    0.85
-   ],
-   "close": "2026-12-14T18:00:00-03:00",
-   "crit": "Sim, se até 15/12/2026 o STF (relator ou plenário) suspender ou adiar, por decisão publicada, o início da transição para a jornada menor prevista na emenda constitucional. Não, se não houver essa decisão até a data. Fonte: site e andamento processual do STF.",
-   "src": "Supremo Tribunal Federal (andamento processual)",
-   "desc": "A emenda reduz a jornada de 44 para 42 horas em 16/12 e para 40 horas 12 meses depois; a CNC quer adiar para outubro de 2027 e 2028.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/cnc-aciona-stf-para-adiar-fim-da-escala-6x1/"
-    }
-   ]
-  },
-  {
    "id": "d20261104-tec-3",
    "cat": "Tecnologia",
    "q": "Depois de a Justiça de SP proibir a Meta de usar conteúdo jornalístico sem autorização, sob multa de R$ 1 milhão por dia, a liminar continuará valendo em 30/11?",
@@ -815,29 +792,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/politica/apos-reuniao-com-durigan-deputados-descartam-adiamento-da-reforma-tributaria/"
-    }
-   ]
-  },
-  {
-   "id": "d20261112-neg-3",
-   "cat": "Negócios",
-   "q": "Com a oferta revisada em 5% pelos 10% do Santander Brasil, os acionistas do Santander (Espanha) aprovarão os aumentos de capital em 15/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.85,
-    0.15
-   ],
-   "close": "2026-12-14T12:00:00-03:00",
-   "crit": "Sim, se o Santander (Espanha) informar em comunicado oficial, até 18/12/2026, que a assembleia geral extraordinária de 15/12/2026 aprovou os aumentos de capital ligados à oferta pelas ações do Santander Brasil. Não, se a assembleia rejeitar a proposta ou se ela não aprovar os aumentos até essa data.",
-   "src": "Comunicados do Banco Santander e da CNMV; fato relevante do Santander Brasil na CVM",
-   "desc": "A oferta foi revista em 12/11 e prevê pagamento em ações, cerca de 1,9 bilhão de euros. A assembleia que decide os aumentos de capital está prevista para 15/12.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/santander-aumenta-oferta-e-comprara-10-do-santander-brasil-por-19-bilhao-de-euros/"
     }
    ]
   },
@@ -1436,29 +1390,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/brasil/alcolumbre-insiste-em-pacheco-para-vaga-no-stf-e-espera-reuniao-com-lula"
-    }
-   ]
-  },
-  {
-   "id": "d20261124-neg-3",
-   "cat": "Negócios",
-   "q": "Com Tesla e SpaceX negociando uma fusão de US$ 3,5 trilhões, a maior da história, as duas vão anunciar oficialmente um acordo de fusão até 31/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.25,
-    0.75
-   ],
-   "close": "2026-12-10T12:00:00-03:00",
-   "crit": "Sim, se, até 31/12/2026, a Tesla ou a SpaceX divulgarem em comunicado oficial ou em documento protocolado na SEC a assinatura de um acordo definitivo de fusão entre as duas empresas. Não, se não houver esse anúncio até 31/12/2026 ou se as conversas forem encerradas.",
-   "src": "SEC (documentos protocolados pela Tesla e pela SpaceX) e comunicados oficiais das empresas",
-   "desc": "Segundo o Financial Times, cada empresa criou um comitê especial e a operação, por troca de ações, poderia sair até o fim do ano, mas as conversas ainda estão em estágio inicial e sem consenso.",
-   "news": [
-    {
-     "name": "g1",
-     "url": "https://g1.globo.com/economia/noticia/2026/11/24/tesla-e-spacex-negociam-fusao-ate-o-fim-do-ano.ghtml"
     }
    ]
   },
@@ -2477,29 +2408,6 @@
    ]
   },
   {
-   "id": "d20261128-neg-6",
-   "cat": "Negócios",
-   "q": "O fundo do Mubadala vai elevar os R$ 7,50 por ação que ofereceu para chegar a até 45% da Kepler Weber (KEPL3)?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.25,
-    0.75
-   ],
-   "close": "2026-12-11T18:00:00-03:00",
-   "crit": "Sim, se até o leilão marcado para 17/12/2026, inclusive durante ele, o ofertante oficializar preço acima de R$ 7,50 por ação (ajustes por proventos não contam). Não, se o preço não subir ou se a oferta for retirada.",
-   "src": "Fatos relevantes da Kepler Weber (CVM) e B3",
-   "desc": "A oferta parcial só se concretiza se o fundo alcançar ao menos 20% do capital. O preço representa prêmio de cerca de 5,8% sobre o fechamento de 26/11.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/fundo-do-mubadala-faz-oferta-para-elevar-participacao-na-kepler-weber-a-ate-45/"
-    }
-   ]
-  },
-  {
    "id": "d20261128-pol-1",
    "cat": "Política",
    "q": "Edinho Silva será anunciado até 31/12 como ministro da Secretaria de Comunicação do próximo governo?",
@@ -2519,29 +2427,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/colunas/igor-gadelha/lula-indica-a-aliados-que-quer-um-perfil-politico-na-secom"
-    }
-   ]
-  },
-  {
-   "id": "d20261128-pol-2",
-   "cat": "Política",
-   "q": "O plenário do Senado vai aprovar até 22/12 a PEC do Fundo Constitucional do DF, já sem a garantia de reajuste anual?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.15,
-    0.85
-   ],
-   "close": "2026-12-10T18:00:00-03:00",
-   "crit": "Sim, se o plenário do Senado Federal aprovar a PEC 1/2025 em dois turnos até 22/12/2026. Não, se a votação em dois turnos não for concluída com aprovação até essa data.",
-   "src": "Senado Federal (tramitação da PEC 1/2025)",
-   "desc": "A CCJ aprovou em 25/11 uma emenda que retira do texto a correção anual dos repasses da União ao fundo.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/colunas/grande-angular/senador-do-pt-retira-garantia-de-reajuste-de-pec-do-fundo-constitucional"
     }
    ]
   },
@@ -3617,33 +3502,6 @@
    "desc": "A Claro anunciou o preço de R$ 20,66 por ação na oferta unificada pela Desktop."
   },
   {
-   "id": "d20261202-eco-2",
-   "cat": "Economia",
-   "q": "Depois de sete quedas seguidas, o Boletim Focus de 14/12 vai mostrar a projeção de crescimento do PIB de 2027 abaixo de 0,90%?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.55,
-    0.45
-   ],
-   "close": "2026-12-11T18:00:00-03:00",
-   "crit": "Sim, se o Boletim Focus do Banco Central de 14/12/2026 trouxer mediana do PIB de 2027 abaixo de 0,90%. Não, se for igual ou maior que 0,90%.",
-   "src": "Banco Central do Brasil (Boletim Focus)",
-   "desc": "No Focus de 30/11 a projeção para o PIB de 2027 caiu de 1% para 0,90%, sétima queda semanal seguida, enquanto o PMI da indústria foi a 43,4, o pior nível desde maio de 2020.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-30112026/"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/pmi-retracao-da-industria-do-brasil-se-aprofunda-em-novembro-com-queda-da-demanda/"
-    }
-   ]
-  },
-  {
    "id": "d20261202-eco-3",
    "cat": "Economia",
    "q": "Depois de o PIB cair 0,4% no 3º trimestre, o IBGE vai mostrar nova queda no 4º trimestre, o que caracterizaria recessão técnica?",
@@ -3786,29 +3644,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/petrobras-considera-queda-de-acoes-como-temporaria-e-espera-retorno-dos-investidores/"
-    }
-   ]
-  },
-  {
-   "id": "d20261202-pol-1",
-   "cat": "Política",
-   "q": "A Câmara vai aprovar em plenário, até 22/12, a medida provisória do novo Desenrola, que autoriza a União a gastar até R$ 15 bilhões na compra de dívidas?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-12-12T18:00:00-03:00",
-   "crit": "Sim, se o plenário da Câmara dos Deputados aprovar a MP do Desenrola 3.0 até 22/12/2026, conforme o site da Câmara. Não, se não for votada ou for rejeitada até essa data.",
-   "src": "Câmara dos Deputados (tramitação da MP)",
-   "desc": "A comissão mista tenta votar o parecer em 2/12; o recesso começa em 23/12 e a MP perde a validade se não passar nas duas Casas até 4/3/2027.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/aliados-de-lula-temem-deixar-votacao-do-desenrola-e-das-bets-para-2027"
     }
    ]
   },
@@ -4009,31 +3844,6 @@
    ]
   },
   {
-   "id": "d20261203-esp-1",
-   "cat": "Esporte",
-   "q": "Depois de salvar o Grêmio, Renato Gaúcho terá o futuro definido: fica no clube ou será anunciado pelo Vasco até 31/1/2027?",
-   "outs": [
-    "Fica no Grêmio",
-    "Vai para o Vasco",
-    "Outro ou sem anúncio"
-   ],
-   "p": [
-    0.45,
-    0.35,
-    0.2
-   ],
-   "close": "2026-12-12T18:00:00-03:00",
-   "crit": "Vale o primeiro anúncio oficial até 31/1/2027 sobre o técnico para a temporada 2027: Grêmio confirmando a permanência de Renato; Vasco anunciando sua contratação; ou a terceira opção, se nenhum dos dois ocorrer (inclui outro destino ou falta de anúncio).",
-   "src": "Comunicados oficiais de Grêmio e Vasco",
-   "desc": "O treinador não confirmou a permanência após o jogo que garantiu o Grêmio na Série A.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/renato-gaucho-celebra-permanencia-na-serie-a-e-fala-sobre-o-internacional"
-    }
-   ]
-  },
-  {
    "id": "d20261203-esp-2",
    "cat": "Esporte",
    "q": "Rebaixado com o Botafogo, Tite será confirmado pelo clube como técnico para a Série B de 2027?",
@@ -4168,29 +3978,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/ibovespa-desempenho-02122026-pregao-pib-e-durigan-e-trabuco-no-radar/"
-    }
-   ]
-  },
-  {
-   "id": "d20261203-neg-1",
-   "cat": "Negócios",
-   "q": "Com o contrato da Enel Rio perto do fim, o governo vai aprovar até 31/12 a renovação da concessão da distribuidora?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.65,
-    0.35
-   ],
-   "close": "2026-12-07T18:00:00-03:00",
-   "crit": "Sim, se até 31/12/2026 o Ministério de Minas e Energia publicar no Diário Oficial da União ato que prorrogue a concessão da Enel Distribuição Rio (mesmo com condições). Não, se negar, adiar por solução apenas provisória ou não publicar.",
-   "src": "Ministério de Minas e Energia e Diário Oficial da União",
-   "desc": "O contrato vence em dezembro e o governo marcou reunião para tratar do caso.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/governo-assina-concessoes-de-14-empresas-de-energia-enel-fica-de-fora"
     }
    ]
   },
@@ -4383,29 +4170,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/onde-investir/computacao-quantica-ameaca-o-bitcoin-entenda-o-alerta-que-derrubou-a-criptomoeda/"
-    }
-   ]
-  },
-  {
-   "id": "d20261204-eco-1",
-   "cat": "Economia",
-   "q": "Depois do Copom e com o pacote fiscal na mesa, o mercado vai elevar no Focus de 14/12 a projeção da Selic para o fim de 2027?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.7,
-    0.3
-   ],
-   "close": "2026-12-11T18:00:00-03:00",
-   "crit": "Sim, se o Boletim Focus de 14/12/2026 trouxer mediana da Selic para o fim de 2027 maior que a do boletim de 07/12/2026. Não, se for igual ou menor.",
-   "src": "Banco Central (Boletim Focus)",
-   "desc": "O Focus reúne semanalmente as projeções de economistas para juros, inflação, câmbio e PIB.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/lula-alcolumbre-e-motta-fazem-acordo-para-anunciar-ajuste-fiscal-na-sexta-feira/"
     }
    ]
   },
@@ -4786,29 +4550,6 @@
    ]
   },
   {
-   "id": "d20261204-tec-3",
-   "cat": "Tecnologia",
-   "q": "Com o alerta sobre a receita da OpenAI derrubando ações de IA, o índice Nasdaq Composite fechará 11/12 acima do fechamento de 4/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-12-07T11:00:00-03:00",
-   "crit": "Sim, se o Nasdaq Composite fechar o pregão de 11/12/2026 acima do fechamento de 4/12/2026, segundo a Nasdaq. Não, se fechar igual ou abaixo.",
-   "src": "Nasdaq (fechamento oficial do índice)",
-   "desc": "Em 4/12, a notícia de que a OpenAI ficou abaixo da própria meta de receita pesou sobre as ações ligadas à inteligência artificial.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/o-alerta-sobre-a-desaceleracao-da-openai-que-alimentou-a-venda-global-de-acoes-de-ia/"
-    }
-   ]
-  },
-  {
    "id": "d20261205-eco-2",
    "cat": "Economia",
    "q": "Depois de bandeira verde em dezembro, a conta de luz vai começar 2027 também sem cobrança extra em janeiro?",
@@ -4855,29 +4596,6 @@
    ]
   },
   {
-   "id": "d20261205-esp-3",
-   "cat": "Esporte",
-   "q": "Rebaixado e com eleição no clube em 12/12, o Internacional vai anunciar o novo técnico até 31/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.8,
-    0.2
-   ],
-   "close": "2026-12-11T20:00:00-03:00",
-   "crit": "Sim, se até 31/12/2026 o Internacional anunciar oficialmente um novo técnico do time principal masculino para 2027. Não, caso contrário.",
-   "src": "Sport Club Internacional (comunicado oficial)",
-   "desc": "Eduardo Baptista não segue no comando em 2027.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/eduardo-baptista-e-fabinho-soldado-nao-seguem-no-inter-apos-rebaixamento"
-    }
-   ]
-  },
-  {
    "id": "d20261205-esp-5",
    "cat": "Esporte",
    "q": "Com Renato Gaúcho dizendo que quer o volante de volta, Arthur, hoje no Santos, será anunciado pelo Grêmio para 2027 até 31/1/2027?",
@@ -4920,29 +4638,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/"
-    }
-   ]
-  },
-  {
-   "id": "d20261205-fin-3",
-   "cat": "Finanças",
-   "q": "Depois de cair para perto de US$ 50 mil com o temor sobre criptografia, o Bitcoin fechará 11/12 acima de US$ 50 mil?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-12-10T18:00:00-03:00",
-   "crit": "Sim, se o fechamento diário (23h59 UTC) do Bitcoin em 11/12/2026 for superior a US$ 50.000, conforme o histórico do CoinMarketCap ou, na falta dele, do CoinGecko. Não, se for igual ou inferior.",
-   "src": "CoinMarketCap ou CoinGecko (dados históricos)",
-   "desc": "A moeda perdeu força após alerta nos EUA sobre os riscos da IA e da computação quântica.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/bitcoin-estende-queda-com-temores-sobre-ia-e-computacao-quantica-abalando-mercados/"
     }
    ]
   },
@@ -5173,33 +4868,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/o-alerta-sobre-a-desaceleracao-da-openai-que-alimentou-a-venda-global-de-acoes-de-ia/"
-    }
-   ]
-  },
-  {
-   "id": "d20261206-eco-2",
-   "cat": "Economia",
-   "q": "Depois de o PIB encolher 0,4% no 3º trimestre, a projeção do Focus para o PIB de 2026 cairá no boletim de 14/12 em relação ao de 7/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.45,
-    0.55
-   ],
-   "close": "2026-12-07T06:00:00-03:00",
-   "crit": "Sim, se a mediana do Focus para o PIB de 2026 no boletim divulgado em 14/12/2026 for menor que a do boletim de 7/12/2026. Não, se for igual ou maior.",
-   "src": "Banco Central do Brasil (Boletim Focus)",
-   "desc": "O PIB do 3º trimestre recuou 0,4%, e o Focus de 23/11 trazia alta de 1,70% para 2026.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/pib-terceiro-trimestre-2026-ibge-021226/"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-23112026/"
     }
    ]
   },
@@ -5611,33 +5279,6 @@
    ]
   },
   {
-   "id": "d20261207-pol-1",
-   "cat": "Política",
-   "q": "A PEC do ajuste fiscal, que liga o gasto à evolução da dívida e tem impacto de até R$ 80 bilhões, terá votação em plenário (Senado ou Câmara) até 22/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.22,
-    0.78
-   ],
-   "close": "2026-12-14T18:00:00-03:00",
-   "crit": "Sim, se o plenário do Senado ou da Câmara votar (aprovando ou rejeitando), em primeiro turno, a PEC do ajuste fiscal do governo até 22/12/2026, conforme os sites do Senado ou da Câmara. Não, se não houver votação em plenário até essa data, inclusive se a PEC não for protocolada.",
-   "src": "Senado Federal e Câmara dos Deputados (tramitação da PEC)",
-   "desc": "O governo apresentou o pacote em 7/12, com previsão de envio ao Senado; o Congresso tem outras pendências antes do recesso.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/congresso-tem-ao-menos-17-pendencias-proximo-ao-recesso-veja-as-principais"
-    },
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/novo-pacote-fiscal-focus-pib-europa-071222026/"
-    }
-   ]
-  },
-  {
    "id": "d20261207-pol-2",
    "cat": "Política",
    "q": "A Lei de Resgate Econômico da Colômbia, que sobe de 35% para 40% o Imposto de Renda das maiores empresas, será aprovada nos plenários do Senado e da Câmara até 20/12?",
@@ -5987,33 +5628,6 @@
    ]
   },
   {
-   "id": "d20261208-pol-4",
-   "cat": "Política",
-   "q": "O Senado vai aprovar até 22/12 o projeto que impõe regras aos bancos para recusar conta ou crédito a políticos?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.35,
-    0.65
-   ],
-   "close": "2026-12-08T13:00:00-03:00",
-   "crit": "Sim, se o plenário do Senado aprovar o PL 2.720/2023, com ou sem mudanças, até 22/12/2026. Não, se o projeto for rejeitado, adiado ou não for aprovado pelo plenário até essa data.",
-   "src": "Senado Federal (senado.leg.br)",
-   "desc": "O projeto, já aprovado pela Câmara, está na pauta do plenário do Senado desta terça.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/senado-analisa-nesta-3a-punicao-a-bancos-por-discriminacao-contra-politicos"
-    },
-    {
-     "name": "g1",
-     "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/07/entidades-alertam-que-projeto-criminaliza-fechamento-de-contas-de-qualquer-pessoa-investigada-nao-so-de-politicos.ghtml"
-    }
-   ]
-  },
-  {
    "id": "d20261208-tec-1",
    "cat": "Tecnologia",
    "q": "O imposto de 5% sobre a receita das big techs, proposto pelo governo, ou outra alíquota, passará no Congresso até 31/3/2027?",
@@ -6210,29 +5824,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/mundo/ue-adia-votacao-sobre-retomada-de-importacoes-de-frango-e-mel-do-brasil"
-    }
-   ]
-  },
-  {
-   "id": "d20261209-pol-3",
-   "cat": "Política",
-   "q": "Com a redução da jornada para 42 horas marcada para 16/12 e seis ações ainda pendentes, o STF vai começar a julgar no plenário o fim da escala 6x1 até 18/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.45,
-    0.55
-   ],
-   "close": "2026-12-11T18:00:00-03:00",
-   "crit": "Sim, se o plenário do STF (físico ou virtual) iniciar o julgamento das ações sobre a reforma da jornada de trabalho até 18/12/2026, conforme pauta ou andamento no portal do STF. Não, se não houver início de julgamento em plenário até essa data.",
-   "src": "Supremo Tribunal Federal (portal.stf.jus.br, pauta e andamento processual)",
-   "desc": "A jornada máxima cai de 44 para 42 horas semanais em 16/12. O relator deve enviar as ações ao plenário nesta semana, e a data do julgamento ainda depende da presidência do tribunal.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/fim-da-escala-6x1-comeca-em-sete-dias-mas-stf-ainda-precisa-resolver-impasses/"
     }
    ]
   },
@@ -6971,29 +6562,6 @@
    ]
   },
   {
-   "id": "d20261211-esp-1",
-   "cat": "Esporte",
-   "q": "Rebaixado e sem Eduardo Baptista para 2027, o Internacional vai anunciar oficialmente o novo técnico até 31/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.65,
-    0.35
-   ],
-   "close": "2026-12-12T08:00:00-03:00",
-   "crit": "Sim, se o Sport Club Internacional anunciar oficialmente, até 31/12/2026, o técnico do time principal para 2027 (site ou redes oficiais do clube). Não, se não houver anúncio até essa data. Interino não conta.",
-   "src": "Sport Club Internacional (site e redes oficiais)",
-   "desc": "O clube escolhe o novo presidente neste sábado (12/12); os dois concorrentes já disseram que técnico e executivo não seguem.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/eduardo-baptista-e-fabinho-soldado-nao-seguem-no-inter-apos-rebaixamento"
-    }
-   ]
-  },
-  {
    "id": "d20261211-pol-2",
    "cat": "Política",
    "q": "Aprovada na comissão com meta de superávit de R$ 73,2 bilhões, a LDO de 2027 vai passar no plenário do Congresso até 22/12?",
@@ -7067,29 +6635,6 @@
    ]
   },
   {
-   "id": "d20261211-pol-3",
-   "cat": "Política",
-   "q": "Com placar de 4 a 0 antes de o caso ser interrompido, o STF vai formar maioria no plenário virtual de 14 e 15/12 para confirmar as regras de transição da jornada de 42 horas?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.6,
-    0.4
-   ],
-   "close": "2026-12-14T08:00:00-03:00",
-   "crit": "Sim, se, até as 23h55 de 15/12/2026, ao menos 6 ministros do STF votarem no plenário virtual para referendar a decisão provisória do relator sobre as regras de transição da escala 6x1 para a 5x2, conforme o andamento das ações no portal do STF. Não, se não houver essa maioria até esse horário (inclusive por pedido de vista ou de destaque).",
-   "src": "Supremo Tribunal Federal (portal.stf.jus.br, andamento processual e resultado do plenário virtual)",
-   "desc": "A sessão virtual vai de 14/12, às 9h, a 15/12, às 23h55, e todos os ministros terão de votar de novo; a primeira etapa da redução da jornada começa em 16/12.",
-   "news": [
-    {
-     "name": "g1",
-     "url": "https://g1.globo.com/politica/noticia/2026/12/11/fachin-marca-julgamento-da-escala-5x2.ghtml"
-    }
-   ]
-  },
-  {
    "id": "d20261211-neg-3",
    "cat": "Negócios",
    "q": "Depois do aval do FDIC em 10/12, o Itaú vai obter até 31/3/2027 a autorização do Federal Reserve que falta para o seu banco nos EUA começar a operar?",
@@ -7159,33 +6704,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/mundo/trump-conversa-com-putin-e-anuncia-cessar-fogo-festivo-na-ucrania"
-    }
-   ]
-  },
-  {
-   "id": "d20261211-pol-6",
-   "cat": "Política",
-   "q": "Depois de a Câmara tirar o teto de 30% para doações de empresas a campanhas na PEC do ajuste fiscal, esse trecho vai constar da emenda promulgada até 31/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-12-14T12:00:00-03:00",
-   "crit": "Sim, se, até 31/12/2026, o Congresso promulgar a emenda constitucional do ajuste fiscal e o texto publicado no Diário Oficial da União permitir doações empresariais a campanhas sem o limite de 30% do fundo eleitoral. Não, se o trecho for retirado do texto promulgado ou se a emenda não for promulgada até essa data.",
-   "src": "Diário Oficial da União e site do Congresso Nacional (texto da emenda promulgada)",
-   "desc": "Em 11/12, a Câmara aprovou por 212 a 174 mudança que remove o teto de 30% do fundo eleitoral para doações empresariais. A PEC tinha passado em 1º turno por 356 a 116 e o Senado havia aprovado versão com o teto.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/camara-retoma-financiamento-privado-ilimitado-nas-campanhas-em-pec-fiscal"
-    },
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/ajuste-fiscal-veja-as-medidas-previstas-na-pec-e-o-que-mudou-no-texto"
     }
    ]
   },
@@ -7570,52 +7088,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/brasil/lula-se-reune-com-nomes-do-centrao-em-meio-a-montagem-de-governo"
-    }
-   ]
-  },
-  {
-   "id": "d20261212-esp-5",
-   "cat": "Esporte",
-   "q": "Dez anos depois do último título brasileiro em um Major de CS, a FURIA vai vencer a NAVI na final deste domingo (13/12)?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-12-12T23:59:00-03:00",
-   "crit": "Sim, se a FURIA vencer a série final do PGL Major Singapore 2026 contra a Natus Vincere (NAVI), segundo o resultado oficial do organizador (PGL). Não, se a NAVI vencer. Se a final não for concluída até 15/12, a pergunta será retirada.",
-   "src": "PGL (organizadora do PGL Major Singapore 2026)",
-   "desc": "A final é em melhor de cinco mapas, às 7h de Brasília. A FURIA bateu a 1win por 2 a 0 na semifinal e já tinha vencido a NAVI na fase classificatória.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/colunas/metropoles-games/cs2-furia-esta-na-final-do-major-e-a-um-passo-de-fazer-historia"
-    }
-   ]
-  },
-  {
-   "id": "d20261212-esp-6",
-   "cat": "Esporte",
-   "q": "Depois de vencer o slalom gigante em Val d'Isère, Lucas Pinheiro vai subir ao pódio também no slalom deste domingo (13/12)?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.35,
-    0.65
-   ],
-   "close": "2026-12-12T23:00:00-03:00",
-   "crit": "Sim, se Lucas Pinheiro Braathen terminar em 1º, 2º ou 3º no slalom masculino da Copa do Mundo em Val d'Isère de 13/12/2026, no resultado oficial da FIS. Não, se terminar em 4º ou abaixo, não completar ou não largar. Se a prova for cancelada ou não ocorrer até 14/12, a pergunta será retirada.",
-   "src": "Federação Internacional de Esqui e Snowboard (FIS)",
-   "desc": "O brasileiro venceu o slalom gigante neste sábado, com 2min06s66, à frente do suíço Loic Meillard e do americano River Radamus.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/lucas-pinheiro-vence-etapa-de-val-disere-da-copa-do-mundo-de-esqui-alpino"
     }
    ]
   },
@@ -8336,29 +7808,6 @@
     {
      "name": "Metrópoles",
      "url": "https://www.metropoles.com/esportes/real-madrid-goleia-osasuna-com-gol-de-vini-jr-e-segue-em-2o-no-espanhol"
-    }
-   ]
-  },
-  {
-   "id": "d20261214-eco-1",
-   "cat": "Economia",
-   "q": "O IGP-10 de dezembro, que sai na terça (15/12), vai mostrar alta acima de 0,66%?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-12-15T07:00:00-03:00",
-   "crit": "Sim, se a FGV informar variação do IGP-10 de dezembro de 2026 acima de 0,66%. Não, se for igual ou menor.",
-   "src": "FGV IBRE",
-   "desc": "O índice de preços da FGV abre a agenda de inflação de uma semana com ata do Copom e relatório do BC.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-copom-e-relatorio-de-politica-monetaria-sao-destaques/"
     }
    ]
   },
@@ -10055,6 +9504,328 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/bitcoin-queda-suporte-40-mil-analise-tecnica/"
+    }
+   ]
+  },
+  {
+   "id": "d20261217-eco-1",
+   "cat": "Economia",
+   "q": "O imposto de 12% sobre a exportação de petróleo, prorrogado agora por mais dois meses, vai ganhar outra extensão em 2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2027-02-12T18:00:00-03:00",
+   "crit": "Sim, se até 10/3/2027 o governo aprovar e publicar nova prorrogação, posterior à anunciada em 16/12/2026, mantendo alíquota acima de zero. Não, caso contrário.",
+   "src": "Camex/Gecex (MDIC) e Diário Oficial da União",
+   "desc": "A cobrança começou em março, com a alta do petróleo, e já foi estendida várias vezes.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/16/camex-prorroga-por-mais-dois-meses-imposto-de-12percent-de-exportacao-para-petroleo.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261217-eco-2",
+   "cat": "Economia",
+   "q": "Aprovado no Senado, o projeto que adia a cobrança de IBS e CBS do produtor rural passa na Câmara até 30/6/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2027-03-31T18:00:00-03:00",
+   "crit": "Sim, se o plenário da Câmara dos Deputados aprovar até 30/6/2027 o projeto, aprovado pelo Senado em 16/12/2026, que permite ao produtor não recolher IBS e CBS na venda de produtos in natura. Não, caso contrário.",
+   "src": "Câmara dos Deputados",
+   "desc": "O texto adia a cobrança para a etapa seguinte da cadeia e ainda depende dos deputados.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/17/reforma-tributaria-senado-aprova-mudancas-para-o-agro-e-reciclagem.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261217-fin-1",
+   "cat": "Finanças",
+   "q": "Com US$ 25,3 bilhões positivos até 11/12, o fluxo cambial vai fechar 2026 com entrada líquida acima de US$ 15 bilhões?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2027-01-04T18:00:00-03:00",
+   "crit": "Sim, se o Banco Central divulgar fluxo cambial total de 2026 (ano fechado) superior a US$ 15,0 bilhões. Não, se for igual ou inferior.",
+   "src": "Banco Central do Brasil (fluxo cambial)",
+   "desc": "Dezembro costuma ter saídas maiores, com remessas de fim de ano.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/relatorio-politica-monetaria-orcamento-2027-bce-boj-agenda-17122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261217-fin-2",
+   "cat": "Finanças",
+   "q": "O Banco Central Europeu vai subir os juros de novo já na primeira reunião de 2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2027-01-22T18:00:00-03:00",
+   "crit": "Sim, se o BCE anunciar alta da taxa de depósito na primeira reunião de política monetária de 2027. Não, se mantiver ou reduzir.",
+   "src": "Banco Central Europeu (comunicado oficial)",
+   "desc": "O BCE decide os juros nesta quinta (17/12), e o mercado já discute o passo seguinte.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/relatorio-politica-monetaria-orcamento-2027-bce-boj-agenda-17122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261217-tec-1",
+   "cat": "Tecnologia",
+   "q": "Pagar conta conversando com a IA: a integração do Muse, da Meta, com o Nubank vai estar disponível até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2027-01-15T18:00:00-03:00",
+   "crit": "Sim, se a Meta ou o Nubank informarem oficialmente até 31/1/2027 que a conexão do Muse com a conta do Nubank está disponível a usuários no Brasil. Não, caso contrário.",
+   "src": "Meta e Nubank (comunicados oficiais)",
+   "desc": "A empresa prometeu a novidade para os próximos dias, junto com chamadas de voz em português.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/muse-agente-de-ia-da-meta-ganha-voz-em-portugues-no-brasil.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261217-tec-2",
+   "cat": "Tecnologia",
+   "q": "A OpenAI diz ter provado a Conjectura de Beal, que vale US$ 1 milhão: a prova sairá em revista com revisão por pares até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.1,
+    0.9
+   ],
+   "close": "2027-03-15T18:00:00-03:00",
+   "crit": "Sim, se até 31/3/2027 a demonstração for publicada, ou formalmente aceita, em revista científica com revisão por pares, conforme anúncio da própria revista ou da American Mathematical Society. Não, caso contrário.",
+   "src": "American Mathematical Society e revistas científicas",
+   "desc": "O anúncio ainda não passou pela revisão de pesquisadores independentes.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/inovacao/noticia/2026/12/15/openai-afirma-que-resolveu-novo-problema-matematico-de-us-1-milhao.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261217-neg-1",
+   "cat": "Negócios",
+   "q": "O plano da Raízen para renegociar R$ 61,4 bilhões em dívidas vai ser homologado pela Justiça até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se a Raízen informar por comunicado ou fato relevante, até 31/3/2027, que a Justiça homologou seu plano de recuperação extrajudicial. Não, caso contrário.",
+   "src": "Raízen (fato relevante, CVM)",
+   "desc": "As condições dos novos títulos foram divulgadas em 11/12.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/post/2026/12/14/raizen-divida-20.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261217-neg-2",
+   "cat": "Negócios",
+   "q": "Liberada pelo Cade com venda de dois remédios, a compra da Medley pela dona da EMS vai ser concluída até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se o Grupo NC, a EMS ou a Sanofi anunciarem oficialmente até 31/3/2027 a conclusão da aquisição da Medley. Não, caso contrário.",
+   "src": "Grupo NC/EMS e Sanofi (comunicados)",
+   "desc": "O negócio passa de US$ 500 milhões e inclui duas fábricas em Campinas.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/negocios/noticia/2026/12/16/cade-aprova-compra-da-medley-gigante-dos-genericos-pela-dona-da-ems-mas-exige-venda-de-dois-medicamentos.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261217-esp-1",
+   "cat": "Esporte",
+   "q": "Depois do 1 a 1 na ida, quem leva o Paulistão Feminino no domingo (20/12), em Araraquara?",
+   "outs": [
+    "Palmeiras",
+    "Ferroviária"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-20T08:00:00-03:00",
+   "crit": "Vence a opção do clube declarado campeão do Campeonato Paulista Feminino de 2026 pela Federação Paulista de Futebol, no tempo normal ou nos pênaltis.",
+   "src": "Federação Paulista de Futebol",
+   "desc": "Palmeiras e Ferroviária decidem o título no jogo de volta.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/paulistao-feminino-palmeiras-e-ferroviaria-empatam-no-jogo-de-ida-da-final"
+    }
+   ]
+  },
+  {
+   "id": "d20261217-esp-2",
+   "cat": "Esporte",
+   "q": "Na primeira Supercopa feminina em dois jogos, o São Paulo vai levar a taça contra o Internacional?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2027-01-29T18:00:00-03:00",
+   "crit": "Sim, se a CBF declarar o São Paulo campeão da Supercopa Feminina de 2027 (jogos previstos para 30/1 e 6/2). Não, se o campeão for o Internacional ou outro clube.",
+   "src": "CBF",
+   "desc": "São Paulo venceu o Brasileiro e o Internacional, a Copa do Brasil.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/cbf-divulga-calendario-do-futebol-feminino-para-2027-confira-as-datas"
+    }
+   ]
+  },
+  {
+   "id": "d20261217-pol-1",
+   "cat": "Política",
+   "q": "Barrado na urgência, o projeto que abre caminho para aumentar o Fundo Partidário vai passar na Câmara até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.15,
+    0.85
+   ],
+   "close": "2027-03-26T18:00:00-03:00",
+   "crit": "Sim, se o plenário da Câmara dos Deputados aprovar até 31/3/2027 o projeto que transfere as verbas do Fundo Partidário para o orçamento do Executivo. Não, caso contrário.",
+   "src": "Câmara dos Deputados",
+   "desc": "A urgência foi rejeitada em 16/12, mas o texto ainda pode ser votado.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/16/camara-rejeita-urgencia-para-projeto-que-abre-caminho-para-turbinar-fundo-partidario.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261217-pol-2",
+   "cat": "Política",
+   "q": "O STF fechou o ano sem Código de Ética para ministros: o texto vai ser aprovado até 30/6/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2027-03-31T18:00:00-03:00",
+   "crit": "Sim, se o STF aprovar até 30/6/2027, em sessão administrativa ou por resolução publicada, um código de ética ou de conduta para seus ministros. Não, caso contrário.",
+   "src": "Portal do STF e Diário da Justiça",
+   "desc": "O debate sobre regras de conduta ficou para depois do recesso.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/16/stf-termina-o-ano-sem-decidir-sobre-codigo-de-etica-para-ministros.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261217-pol-3",
+   "cat": "Política",
+   "q": "O Desenrola 3.0, que vai à sanção com o Gás do Povo por mais cinco anos, será sancionado com algum veto?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2026-12-28T18:00:00-03:00",
+   "crit": "Sim, se a lei de conversão da MP do Desenrola 3.0 for publicada no Diário Oficial da União com ao menos um veto. Não, se for sancionada sem vetos. Se não houver publicação até 31/1/2027, vale Não.",
+   "src": "Diário Oficial da União e Planalto",
+   "desc": "O Congresso concluiu a votação na madrugada desta quinta (17/12).",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-mp-do-desenrola-30-medida-tambem-prorroga-gas-do-povo-por-cinco-anos.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261217-tec-3",
+   "cat": "Tecnologia",
+   "q": "Com a nova lei das big techs no caminho, o Cade vai abrir até 30/6/2027 o primeiro processo para enquadrar uma delas?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.15,
+    0.85
+   ],
+   "close": "2027-03-31T18:00:00-03:00",
+   "crit": "Sim, se o Cade anunciar oficialmente até 30/6/2027 a abertura de processo, com base no PL 4.675/2025 já convertido em lei, para designar uma empresa como de relevância sistêmica em mercados digitais. Não, caso contrário.",
+   "src": "Cade",
+   "desc": "O Senado aprovou o projeto em 16/12, e ele ainda depende de sanção.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/congresso-aprova-projeto-de-lula-para-conter-poder-de-mercado-das-big-techs"
     }
    ]
   }
@@ -11955,6 +11726,62 @@
   "d20261202-pol-1": {
    "outcome": 0,
    "evidence": "https://www.camara.leg.br/noticias/1330061-camara-aprova-medida-provisoria-do-desenrola-brasil-3-0-com-inclusao-de-meis"
+  },
+  "d20261212-esp-2": {
+   "outcome": 0,
+   "evidence": "https://www.psg.fr/en/content/paris-saint-germain-win-the-fifa-intercontinental-cup-for-the-second-successive-year-2026-2027"
+  },
+  "d20261214-esp-1": {
+   "outcome": 0,
+   "evidence": "https://www.liverpoolfc.com/news/match-report-reds-move-into-carabao-cup-semis-with-win-over-bournemouth"
+  },
+  "d20261215-fin-3": {
+   "outcome": 0,
+   "evidence": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-070-com-apoio-do-exterior-e-petrobras-dolar-fica-em-r-577-novamente/"
+  },
+  "d20261201-fin-2": {
+   "outcome": 1,
+   "evidence": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/precotaxatesourodireto.csv"
+  },
+  "d20261208-tec-2": {
+   "outcome": 0,
+   "evidence": "https://api.nasdaq.com/api/quote/ORCL/historical?assetclass=stocks&fromdate=2026-12-11&todate=2026-12-16&limit=10"
+  },
+  "d20261203-tec-3": {
+   "outcome": 0,
+   "evidence": "https://www12.senado.leg.br/noticias/materias/2026/12/16/regulamentacao-dos-mercados-digitais-vai-a-sancao"
+  },
+  "d20261209-tec-1": {
+   "outcome": 0,
+   "evidence": "https://www12.senado.leg.br/noticias/materias/2026/12/16/regulamentacao-dos-mercados-digitais-vai-a-sancao"
+  },
+  "d20261215-eco-5": {
+   "outcome": 0,
+   "evidence": "https://www12.senado.leg.br/noticias/materias/2026/12/16/desenrola-3-0-e-aprovado-com-inclusao-de-meis-na-renegociacao-de-dividas"
+  },
+  "d20261215-neg-3": {
+   "outcome": 0,
+   "evidence": "https://www.agenciasp.sp.gov.br/transporte-e-transito/governo-de-sp-formaliza-intervencao-nas-linhas-8-diamante-e-9-esmeralda-de-trens-metropolitanos/"
+  },
+  "d20261210-eco-6": {
+   "outcome": 0,
+   "evidence": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos"
+  },
+  "d20261211-tec-1": {
+   "outcome": 0,
+   "evidence": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos"
+  },
+  "d20261211-tec-3": {
+   "outcome": 1,
+   "evidence": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos"
+  },
+  "d20261207-fin-5": {
+   "outcome": 0,
+   "evidence": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos"
+  },
+  "d20261028-tec-1": {
+   "outcome": 0,
+   "evidence": "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/"
   }
  },
  "withdrawn": [
