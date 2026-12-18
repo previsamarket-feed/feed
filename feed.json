@@ -163,29 +163,6 @@
    ]
   },
   {
-   "id": "d20261028-tec-1",
-   "cat": "Tecnologia",
-   "q": "A Apple vai liberar o Apple Intelligence na China continental até 31/12/2026?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.5,
-    0.5
-   ],
-   "close": "2026-11-30T18:00:00-03:00",
-   "crit": "Sim, se a Apple disponibilizar oficialmente os recursos do Apple Intelligence a usuários na China continental até 31/12/2026, conforme comunicado ou site oficial da Apple. Não, caso contrário.",
-   "src": "Apple (Newsroom e site oficial)",
-   "desc": "Depois de aprovações do governo chinês, a liberação está prevista para dezembro. O lançamento já foi adiado várias vezes.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/business/apos-aval-de-pequim-apple-se-prepara-para-lancar-ia-em-seu-mercado-chave/"
-    }
-   ]
-  },
-  {
    "id": "d20261029-pol-1",
    "cat": "Política",
    "q": "A Câmara vai criar comissão especial para analisar a PEC do voto distrital misto, que a presidência da Casa quer discutir ainda este ano?",
@@ -10089,6 +10066,282 @@
      "url": "https://www.infomoney.com.br/economia/consorcio-vence-sozinho-leilao-de-corredor-ferroviario-minas-rio/"
     }
    ]
+  },
+  {
+   "id": "d20261218-eco-1",
+   "cat": "Economia",
+   "q": "O Orçamento de 2027, aprovado com R$ 68,7 bilhões em emendas, será sancionado por Lula ainda em 2026?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2026-12-21T18:00:00-03:00",
+   "crit": "Sim, se a lei orçamentária anual de 2027 for sancionada e publicada no Diário Oficial da União até 31/12/2026. Não, se a sanção ocorrer depois dessa data.",
+   "src": "Diário Oficial da União / Planalto",
+   "desc": "O Congresso aprovou a LOA em 17/12, com despesas de R$ 7,5 trilhões e superávit primário de R$ 43,8 bilhões; a sanção não tem data marcada.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/congresso-aprova-orcamento-2027-com-emendas-recordes-e-promessas-de-lula"
+    }
+   ]
+  },
+  {
+   "id": "d20261218-eco-2",
+   "cat": "Economia",
+   "q": "Com a inflação em 12 meses em 4,82% em novembro, o IPCA-15 de dezembro vai subir mais de 0,50% no mês?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2026-12-21T18:00:00-03:00",
+   "crit": "Sim, se o IBGE divulgar, até 30/12/2026, variação mensal do IPCA-15 de dezembro de 2026 acima de 0,50%. Não, se for 0,50% ou menos.",
+   "src": "IBGE (SIDRA)",
+   "desc": "O BC projeta IPCA em 12 meses de 6,05% em fevereiro de 2027 e mantém a Selic em 13,75%.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261218-fin-1",
+   "cat": "Finanças",
+   "q": "Depois de saltar 4,14% na quinta (17/12), para 24.420 pontos, a Nasdaq vai fechar 2026 acima desse nível?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-28T18:00:00-03:00",
+   "crit": "Sim, se o fechamento oficial da Nasdaq Composite em 31/12/2026 for acima de 24.420,17 pontos. Não, se for igual ou menor.",
+   "src": "Nasdaq (fechamento oficial)",
+   "desc": "A alta de quinta foi puxada por chips, com a Micron disparando após o balanço.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/sp-500-e-nasdaq-sobem-2-com-ganhos-de-chips-e-depoimento-de-lutnick-no-foco/"
+    }
+   ]
+  },
+  {
+   "id": "d20261218-fin-2",
+   "cat": "Finanças",
+   "q": "Depois de cair 7,47% em dezembro até 17/12, o Ibovespa vai terminar o mês com queda menor que 5%?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2026-12-28T18:00:00-03:00",
+   "crit": "Sim, se a variação do Ibovespa em dezembro de 2026, no fechamento de 30/12/2026 segundo a B3, for de queda menor que 5% ou de alta. Não, se a queda for de 5% ou mais.",
+   "src": "B3 (fechamento oficial do Ibovespa)",
+   "desc": "O índice fechou a quinta em 165.026 pontos, com alta de 0,87%, e o dólar a R$ 5,677.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261218-tec-1",
+   "cat": "Tecnologia",
+   "q": "Com urgência aprovada por 298 a 154, a Câmara vai votar o texto do marco legal da IA no plenário até segunda (21/12)?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-20T18:00:00-03:00",
+   "crit": "Sim, se o Plenário da Câmara dos Deputados concluir a votação do PL 2338/2023 até 21/12/2026, conforme o portal da Câmara. Não, se a votação não for concluída até essa data.",
+   "src": "Câmara dos Deputados",
+   "desc": "O Congresso estendeu o esforço concentrado até 21/12 para votar o tema; a Câmara e o Senado devem se reunir na segunda.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/congresso-prorroga-trabalhos-para-votar-marco-legal-da-ia-na-segunda"
+    }
+   ]
+  },
+  {
+   "id": "d20261218-tec-2",
+   "cat": "Tecnologia",
+   "q": "O Google vai abrir o Gemini 3.8 Flash Cyber, de segurança digital e hoje restrito a cerca de 650 parceiros, ao público geral até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2027-03-15T18:00:00-03:00",
+   "crit": "Sim, se o Google anunciar oficialmente, entre 19/12/2026 e 31/3/2027, a disponibilidade do Gemini 3.8 Flash Cyber fora do programa restrito de parceiros. Não, caso contrário.",
+   "src": "Google (blog oficial)",
+   "desc": "O modelo foi lançado em setembro com acesso restrito pelo Fairwind Program e sem data para ampliar o acesso.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/consumo/google-lanca-gemini-3-8-flash-cyber/"
+    }
+   ]
+  },
+  {
+   "id": "d20261218-neg-1",
+   "cat": "Negócios",
+   "q": "Com Lorival Luz como presidente e diretor financeiro interino, a Raízen vai anunciar um diretor financeiro definitivo até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se a Raízen divulgar por fato relevante ou comunicado à CVM, até 31/3/2027, a nomeação de diretor financeiro (não interino). Não, caso contrário.",
+   "src": "Raízen e CVM (fato relevante)",
+   "desc": "Lorival Luz assumiu a presidência em 16/12, após a renúncia de Nelson Gomes e dos demais diretores, com a empresa em recuperação extrajudicial.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/business/lorival-luz-assume-comando-da-raizen-em-nova-etapa-da-recuperacao-extrajudicial/"
+    }
+   ]
+  },
+  {
+   "id": "d20261218-neg-2",
+   "cat": "Negócios",
+   "q": "Depois de iPads e Xbox ficarem mais caros pela crise dos chips de memória, a Sony vai anunciar aumento de preço do PlayStation 5 até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se a Sony anunciar oficialmente, até 31/3/2027, aumento do preço de venda sugerido do console PlayStation 5 em ao menos um mercado. Não, caso contrário.",
+   "src": "Sony (comunicado oficial)",
+   "desc": "A Micron fechou acordo de US$ 8,5 bilhões com a Apple para chips de memória, em meio à escassez do componente.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/business/aumento-dos-precos-de-ipads-e-do-xbox-evidencia-impacto-da-crise-nos-chips-de-memoria/"
+    }
+   ]
+  },
+  {
+   "id": "d20261218-esp-1",
+   "cat": "Esporte",
+   "q": "Com o Carioca de 2027 começando em 14/1, Joaquín Papa vai comandar o Flamengo em jogo oficial até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.8,
+    0.2
+   ],
+   "close": "2027-01-10T18:00:00-03:00",
+   "crit": "Sim, se Joaquín Papa dirigir o Flamengo em ao menos uma partida oficial entre 19/12/2026 e 31/1/2027, conforme súmula da FERJ ou da CBF. Não, caso contrário.",
+   "src": "FERJ e CBF (súmulas)",
+   "desc": "O técnico foi anunciado em 11/12 e chega ao Rio em 19/12; o Flamengo começa o estadual fora do Rio.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/novo-treinador-do-flamengo-joaquin-papa-desembarca-no-rio-neste-quinta"
+    }
+   ]
+  },
+  {
+   "id": "d20261218-esp-2",
+   "cat": "Esporte",
+   "q": "O Flamengo vai vencer o primeiro jogo oficial da era Joaquín Papa?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2027-01-10T18:00:00-03:00",
+   "crit": "Sim, se o Flamengo vencer em 90 minutos a primeira partida oficial dirigida por Joaquín Papa, até 31/1/2027, conforme súmula da FERJ ou da CBF. Não, se empatar ou perder.",
+   "src": "FERJ e CBF (súmulas)",
+   "desc": "O Flamengo enfrenta Boavista, Portuguesa e Americano nas primeiras rodadas do Carioca, jogando fora do Rio.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/flamengo-anuncia-joaquin-papa-como-novo-treinador"
+    }
+   ]
+  },
+  {
+   "id": "d20261218-pol-1",
+   "cat": "Política",
+   "q": "Confirmado por Lula, Márcio Elias Rosa vai tomar posse como ministro da Defesa até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.88,
+    0.12
+   ],
+   "close": "2027-01-10T18:00:00-03:00",
+   "crit": "Sim, se Márcio Elias Rosa tomar posse como ministro de Estado da Defesa até 31/1/2027, conforme o Diário Oficial da União ou o Planalto. Não, caso contrário.",
+   "src": "Diário Oficial da União / Planalto",
+   "desc": "O presidente confirmou o nome em 17/12, na montagem do ministério do novo mandato.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/lula-confirma-marcio-elias-rosa-como-novo-ministro-da-defesa/"
+    }
+   ]
+  },
+  {
+   "id": "d20261218-pol-2",
+   "cat": "Política",
+   "q": "O governo vai publicar até 31/1/2027 o decreto que bloqueia parte dos recursos do Orçamento de 2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2027-01-10T18:00:00-03:00",
+   "crit": "Sim, se for publicado no Diário Oficial da União, até 31/1/2027, decreto de programação orçamentária com bloqueio ou contingenciamento de despesas do Orçamento de 2027. Não, caso contrário.",
+   "src": "Diário Oficial da União / Ministério do Planejamento",
+   "desc": "O texto aprovado prevê bloqueio de parte dos recursos e corte de 10% nas emendas em 2027.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/congresso-aprova-orcamento-2027-com-emendas-recordes-e-promessas-de-lula"
+    }
+   ]
   }
  ],
  "resolutions": {
@@ -12043,6 +12296,46 @@
   "d20261028-tec-1": {
    "outcome": 0,
    "evidence": "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/"
+  },
+  "d20261020-pol-1": {
+   "outcome": 0,
+   "evidence": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-nacional-aprova-orcamento-2027"
+  },
+  "d20261108-pol-2": {
+   "outcome": 0,
+   "evidence": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-nacional-aprova-orcamento-2027"
+  },
+  "d20261128-fin-1": {
+   "outcome": 0,
+   "evidence": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+  },
+  "d20261211-eco-1": {
+   "outcome": 0,
+   "evidence": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+  },
+  "d20261128-neg-1": {
+   "outcome": 0,
+   "evidence": "https://www.infomoney.com.br/economia/consorcio-vence-sozinho-leilao-de-corredor-ferroviario-minas-rio/"
+  },
+  "d20261211-pol-2": {
+   "outcome": 0,
+   "evidence": "https://www12.senado.leg.br/noticias/materias/2026/12/17/ldo-e-aprovada-com-meta-de-superavit-de-r-73-2-bilhoes"
+  },
+  "d20261214-fin-2": {
+   "outcome": 0,
+   "evidence": "https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/%7B14AC4FB4-390E-3B0C-BA3D-C035E78959FF%7D.pdf"
+  },
+  "d20261128-eco-1": {
+   "outcome": 0,
+   "evidence": "https://www.camara.leg.br/noticias/1331308-congresso-aprova-os-projetos-da-ldo-e-do-orcamento-de-2027"
+  },
+  "d20261216-pol-4": {
+   "outcome": 0,
+   "evidence": "https://www.camara.leg.br/noticias/1330641-camara-aprova-projeto-que-proibe-banco-de-negar-abertura-de-conta-a-pessoa-politicamente-exposta"
+  },
+  "d20261213-fin-2": {
+   "outcome": 1,
+   "evidence": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
   }
  },
  "withdrawn": [
