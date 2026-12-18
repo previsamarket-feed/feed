@@ -10020,6 +10020,75 @@
      "url": "https://www.metropoles.com/colunas/demetrio-vecchioli/camara-de-sp-aprova-em-1o-turno-volta-de-cerveja-a-estadios-e-adia-caninde"
     }
    ]
+  },
+  {
+   "id": "d20261217-fin-3",
+   "cat": "Finanças",
+   "q": "A governadora garante que o BRB continuará 100% público: o ministro Luiz Fux, do STF, vai homologar o acordo do banco com o governo federal até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-24T18:00:00-03:00",
+   "crit": "Sim, se o STF divulgar decisão do ministro Luiz Fux homologando o acordo entre o governo do DF e o governo federal sobre o BRB, total ou parcialmente, até 31/1/2027. Não, caso contrário.",
+   "src": "Supremo Tribunal Federal (andamento processual e notícias do STF)",
+   "desc": "O acordo tira do balanço do BRB ativos e passivos ligados à crise e será levado ao STF; AGU e Procuradoria do DF vão formalizar o pedido de homologação.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-governadora-do-df/"
+    }
+   ]
+  },
+  {
+   "id": "d20261217-pol-4",
+   "cat": "Política",
+   "q": "A Mesa da Câmara elevou em R$ 32 mil a verba de gabinete de cada deputado, para R$ 197,9 mil por mês: o aumento será revogado ou suspenso até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.2,
+    0.8
+   ],
+   "close": "2027-01-15T18:00:00-03:00",
+   "crit": "Sim, se a Mesa da Câmara revogar o ato, ou o STF ou o plenário da Câmara o suspender, anulando ou adiando o aumento da verba de gabinete, até 31/1/2027. Não, caso contrário.",
+   "src": "Câmara dos Deputados (atos da Mesa) e STF",
+   "desc": "A verba mensal por gabinete passa de R$ 165,8 mil para R$ 197,9 mil a partir de fevereiro de 2027, e a cota parlamentar ganha novos usos, como hospedagem por aplicativo.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/camara-aumenta-verba-de-gabinete-e-amplia-cota-para-pagar-airbnb-e-lugar-vip-em-aviao/"
+    }
+   ]
+  },
+  {
+   "id": "d20261217-neg-4",
+   "cat": "Negócios",
+   "q": "Único a dar lance no primeiro leilão ferroviário em cinco anos, o consórcio do corredor Minas-Rio terá a autorização assinada com a ANTT até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se a ANTT publicar ou divulgar a assinatura do termo de autorização do lote 1 do corredor Minas-Rio com o Consórcio Logístico Integrado Minas Angra até 31/3/2027. Não, caso contrário.",
+   "src": "ANTT e Ministério dos Transportes",
+   "desc": "O consórcio ofereceu R$ 300 mil de outorga por 99 anos de operação em 626 km entre Iguatama (MG) e Barra Mansa (RJ), no novo modelo de chamamento público.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/consorcio-vence-sozinho-leilao-de-corredor-ferroviario-minas-rio/"
+    }
+   ]
   }
  ],
  "resolutions": {
