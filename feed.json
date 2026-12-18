@@ -10342,6 +10342,29 @@
      "url": "https://www.metropoles.com/brasil/congresso-aprova-orcamento-2027-com-emendas-recordes-e-promessas-de-lula"
     }
    ]
+  },
+  {
+   "id": "d20261218-neg-3",
+   "cat": "Negócios",
+   "q": "Aprovado por unanimidade no Senado dos EUA, o projeto que proíbe por 15 anos carros chineses no país será sancionado por Trump até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-21T18:00:00-03:00",
+   "crit": "Sim, se até 31/1/2027 o projeto que proíbe a importação, a venda e a fabricação de carros chineses nos EUA for aprovado nos mesmos termos pela Câmara e sancionado pelo presidente, segundo o Congress.gov ou a Casa Branca. Não, se a Câmara não votar o texto do Senado, ou se o presidente vetar ou não sancionar nesse prazo.",
+   "src": "Congresso dos EUA (Congress.gov) e Casa Branca",
+   "desc": "O Senado aprovou o texto em 16/12 com mudança no limite de capital chinês; a Câmara, que aprovou outra versão em 9/12, precisa votar de novo.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mundo/senado-dos-eua-aprova-proibicao-de-carros-chineses-por-15-anos/"
+    }
+   ]
   }
  ],
  "resolutions": {
