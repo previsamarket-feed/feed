@@ -10365,6 +10365,29 @@
      "url": "https://www.infomoney.com.br/mundo/senado-dos-eua-aprova-proibicao-de-carros-chineses-por-15-anos/"
     }
    ]
+  },
+  {
+   "id": "d20261218-esp-3",
+   "cat": "Esporte",
+   "q": "Campeão da Libertadores contra campeão da Sul-Americana: o Palmeiras vai levar a Recopa em cima do Boca Juniors, com decisão em 25/2/2027 em São Paulo?",
+   "outs": [
+    "Palmeiras",
+    "Boca Juniors"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2027-02-18T18:00:00-03:00",
+   "crit": "Palmeiras, se for declarado campeão da Recopa Sul-Americana 2027 após os dois jogos (18/2 na Bombonera e 25/2 no Nubank Parque), segundo a Conmebol. Boca Juniors, se for o campeão.",
+   "src": "Conmebol (conmebol.com)",
+   "desc": "A Conmebol divulgou as datas: ida em Buenos Aires em 18/2 e volta em São Paulo em 25/2, ambas às 21h30.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/conmebol-divulga-datas-dos-duelos-da-recopa-entre-palmeiras-e-boca-juniors"
+    }
+   ]
   }
  ],
  "resolutions": {
