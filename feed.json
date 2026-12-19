@@ -10707,6 +10707,75 @@
      "url": "https://www.metropoles.com/minas-gerais/trt-da-48-horas-para-rodoviarios-de-bh-decidirem-se-encerram-greve"
     }
    ]
+  },
+  {
+   "id": "d20261219-eco-4",
+   "cat": "Economia",
+   "q": "Pix recebido à noite e no fim de semana limitado a R$ 7 mil: o Banco Central vai manter a obrigatoriedade da regra em 1º de março de 2027, sem adiar?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.8,
+    0.2
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se até 1/3/2027 o Banco Central não publicar norma adiando ou revogando a data em que o limite de R$ 7 mil (pessoa física) passa a ser obrigatório. Não, se publicar adiamento ou revogação antes dessa data.",
+   "src": "Banco Central do Brasil (Resolução BCB nº 639 e normas posteriores)",
+   "desc": "O BC anunciou limite para dinheiro recebido entre 20h e 6h, nos fins de semana e feriados. De 1/1 a 28/2/2027 a adesão é antecipada; de 1/3 passa a valer para todos.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/banco-central-limita-a-r-7-mil-transferencias-feitas-a-noite-e-em-feriados"
+    }
+   ]
+  },
+  {
+   "id": "d20261219-tec-5",
+   "cat": "Tecnologia",
+   "q": "A SpaceSail, rival chinesa da Starlink, vai começar a oferecer internet por satélite a clientes no Brasil até 30/6/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2027-04-15T18:00:00-03:00",
+   "crit": "Sim, se até 30/6/2027 a SpaceSail ou a Anatel confirmar o início do serviço comercial a clientes no Brasil. Não, se não houver essa confirmação até a data.",
+   "src": "Anatel e comunicado oficial da SpaceSail",
+   "desc": "A Anatel autorizou até 324 satélites e o prazo regulatório vai até abril de 2028. O governo fala em rede comercial até o fim de junho de 2027; a empresa não definiu cronograma.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/anatel-libera-operacao-da-spacesail-concorrente-da-starlink-no-brasil/"
+    }
+   ]
+  },
+  {
+   "id": "d20261219-pol-4",
+   "cat": "Política",
+   "q": "O governador eleito de Minas, Cleitinho, vai publicar decreto de calamidade financeira no estado até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.75,
+    0.25
+   ],
+   "close": "2026-12-31T18:00:00-03:00",
+   "crit": "Sim, se até 31/1/2027 for publicado no Diário Oficial de Minas Gerais decreto que declare calamidade financeira no estado. Não, se nenhum decreto com esse teor for publicado até a data.",
+   "src": "Diário Oficial de Minas Gerais (Jornal Minas Gerais)",
+   "desc": "Na diplomação, Cleitinho disse que pretende decretar calamidade financeira assim que assumir, em janeiro de 2027, citando dívida perto de R$ 200 bilhões.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/minas-gerais/cleitinho-anuncia-que-vai-decretar-de-calamidade-financeira-em-mg"
+    }
+   ]
   }
  ],
  "resolutions": {
