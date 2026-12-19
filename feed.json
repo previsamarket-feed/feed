@@ -10776,6 +10776,33 @@
      "url": "https://www.metropoles.com/minas-gerais/cleitinho-anuncia-que-vai-decretar-de-calamidade-financeira-em-mg"
     }
    ]
+  },
+  {
+   "id": "d20261219-eco-5",
+   "cat": "Economia",
+   "q": "Governo e Comitê Gestor pediram ao STF para adiar de 1º/1 para 1º/3/2027 a cobrança de CBS, IBS e Imposto Seletivo: o Supremo vai homologar o acordo até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2026-12-20T20:00:00-03:00",
+   "crit": "Sim, se, até 31/12/2026, o STF (ministro relator ou plenário) homologar ou aprovar o acordo que adia o início da cobrança da reforma tributária para 1º/3/2027, conforme o site do STF ou o Diário Oficial. Não, se o acordo for negado ou não houver decisão de homologação até essa data.",
+   "src": "STF (portal e andamento das ADIs) / Diário Oficial da União",
+   "desc": "Na sexta (18/12) o plenário do STF manteve o calendário de 1º/1/2027 por 7 votos a 3. Até o acordo ser aprovado pelo Supremo, vale a data de janeiro.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/governo-anuncia-acordo-para-adiar-reforma-tributaria-para-marco"
+    }
+   ]
   }
  ],
  "resolutions": {
