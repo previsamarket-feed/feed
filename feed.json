@@ -213,29 +213,6 @@
    ]
   },
   {
-   "id": "d20261029-tec-2",
-   "cat": "Tecnologia",
-   "q": "Vivo, TIM ou Claro anunciarão acordo com a Starlink para internet via satélite direto no celular até 31/12/2026?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.3,
-    0.7
-   ],
-   "close": "2026-12-15T18:00:00-03:00",
-   "crit": "Sim, se até 31/12/2026 Vivo, TIM ou Claro (ou a Starlink) divulgar comunicado oficial de parceria para serviço direto ao celular (D2D) no Brasil. Não, caso contrário. Fontes: comunicados das empresas.",
-   "src": "Comunicados e fatos relevantes de Vivo, TIM, Claro e Starlink",
-   "desc": "Após a SpaceX comprar faixa de 800 MHz nos EUA, o UBS BB viu a parceria com as teles locais como o caminho mais provável no Brasil, com conversas citadas envolvendo a Vivo.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/starlink-pode-virar-4a-operadora-do-brasil-tim-tims3-e-vivo-vivt3-caem-bolsa-apos-movimento-da-gigante-eua/"
-    }
-   ]
-  },
-  {
    "id": "d20261030-fin-1",
    "cat": "Finanças",
    "q": "Com o Ibovespa em queda forte desde a reeleição e fiscal no radar, S&P, Fitch ou Moody's vão piorar a nota ou a perspectiva do Brasil até 31/12?",
@@ -10465,6 +10442,225 @@
      "url": "https://www.infomoney.com.br/politica/quem-e-luiz-trabuco-banqueiro-que-ganhou-forca-para-assumir-a-fazenda-de-lula/"
     }
    ]
+  },
+  {
+   "id": "d20261219-eco-1",
+   "cat": "Economia",
+   "q": "Depois de o Caged de outubro registrar só 3.271 vagas formais, o pior resultado desde 2020, o saldo de novembro será maior que isso?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2026-12-28T18:00:00-03:00",
+   "crit": "Sim, se o saldo de empregos formais de novembro de 2026 divulgado pelo Caged (Ministério do Trabalho e Emprego) for maior que 3.271 vagas. Não, se for igual ou menor.",
+   "src": "Ministério do Trabalho e Emprego (Novo Caged)",
+   "desc": "Outubro ficou muito abaixo dos 77,5 mil esperados, com juros altos pesando sobre a atividade. A pergunta é se novembro repete o fraco resultado.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/caged-outubro-cria-3271-vagas-pior-resultado-desde-2020/"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/brasil-cria-33-mil-empregos-formais-e-tem-pior-outubro-desde-2020"
+    }
+   ]
+  },
+  {
+   "id": "d20261219-eco-2",
+   "cat": "Economia",
+   "q": "Com a inflação em 12 meses em 4,82% em novembro, o IPCA de 2026 vai fechar acima do teto da meta, de 4,5%?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2026-12-30T18:00:00-03:00",
+   "crit": "Sim, se o IPCA acumulado de 2026, divulgado pelo IBGE em janeiro de 2027, for maior que 4,5%. Não, se for 4,5% ou menos.",
+   "src": "IBGE (IPCA de dezembro de 2026)",
+   "desc": "Em novembro o IPCA acumulado em 12 meses estava em 4,82%, acima do teto de tolerância da meta. O número do ano sai em janeiro.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261219-fin-1",
+   "cat": "Finanças",
+   "q": "O Copom vai manter a Selic em 13,75% na primeira reunião de 2027, em 26 e 27 de janeiro?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2027-01-26T12:00:00-03:00",
+   "crit": "Sim, se o comunicado do Copom de 27/1/2027 mantiver a Selic em 13,75% ao ano. Não, se a taxa for alterada para cima ou para baixo.",
+   "src": "Banco Central do Brasil (comunicado do Copom)",
+   "desc": "O Copom manteve a Selic em 13,75% na última reunião de 2026. A primeira de 2027 está marcada para 26 e 27 de janeiro, com comunicado após as 18h30 do segundo dia.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/banco-central-divulga-calendario-das-reunioes-do-copom-para-2027/"
+    }
+   ]
+  },
+  {
+   "id": "d20261219-fin-2",
+   "cat": "Finanças",
+   "q": "Com o dólar perto de R$ 5,68, a cotação PTAX de venda de 30/12 vai ficar acima de R$ 5,70?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-30T10:00:00-03:00",
+   "crit": "Sim, se a PTAX de venda do Banco Central de 30/12/2026 for maior que R$ 5,70. Não, se for R$ 5,70 ou menos.",
+   "src": "Banco Central do Brasil (cotações PTAX)",
+   "desc": "O dólar comercial operava perto de R$ 5,68 na manhã de 18/12, depois de semanas entre R$ 5,67 e R$ 5,86.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261219-esp-1",
+   "cat": "Esporte",
+   "q": "Na Copinha 2027, o Cruzeiro vai vencer o Treze no tempo normal em 5/1, em Santo André?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2027-01-05T10:00:00-03:00",
+   "crit": "Sim, se o Cruzeiro vencer o Treze no tempo normal (90 minutos) em 5/1/2027, conforme a súmula da FPF. Não, em caso de empate no tempo normal ou derrota, e se o jogo não ocorrer em 5/1.",
+   "src": "Federação Paulista de Futebol (súmula e tabela da Copinha)",
+   "desc": "A Copa São Paulo de Futebol Júnior começa em 2/1/2027 com 128 clubes. Cruzeiro x Treze está marcado para 5/1, às 15h.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/federacao-paulista-de-futebol-divulga-tabela-detalhada-da-copinha-2027"
+    }
+   ]
+  },
+  {
+   "id": "d20261219-esp-2",
+   "cat": "Esporte",
+   "q": "Na estreia da Copinha 2027, o São Paulo vai vencer o Quixadá (CE) no tempo normal em 4/1, em São Carlos?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.8,
+    0.2
+   ],
+   "close": "2027-01-04T12:00:00-03:00",
+   "crit": "Sim, se o São Paulo vencer o Quixadá no tempo normal (90 minutos) em 4/1/2027, conforme a súmula da FPF. Não, em caso de empate no tempo normal ou derrota, e se o jogo não ocorrer em 4/1.",
+   "src": "Federação Paulista de Futebol (súmula e tabela da Copinha)",
+   "desc": "O jogo está marcado para segunda-feira, 4/1, às 19h, em São Carlos (SP), pela primeira fase da Copa São Paulo.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/federacao-paulista-de-futebol-divulga-tabela-detalhada-da-copinha-2027"
+    }
+   ]
+  },
+  {
+   "id": "d20261219-pol-1",
+   "cat": "Política",
+   "q": "A Câmara vai aprovar em plenário, até 31/12, a PEC que muda a regra da maioridade penal?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.1,
+    0.9
+   ],
+   "close": "2026-12-28T18:00:00-03:00",
+   "crit": "Sim, se o Plenário da Câmara aprovar a PEC 32/2015 em votação até 31/12/2026, conforme o site da Câmara. Não, se não houver votação ou aprovação até essa data.",
+   "src": "Câmara dos Deputados (Agência Câmara e site oficial)",
+   "desc": "A comissão especial aprovou o texto em 8/12, por 22 a 7, mas a pauta ficou para 2027 segundo o planejamento do fim da sessão.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/congresso-estica-votacoes-ate-segunda-e-deixa-pautas-de-seguranca-para-2027"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/maioridade-e-misoginia-camara-define-ultimas-votacoes-de-2026"
+    }
+   ]
+  },
+  {
+   "id": "d20261219-pol-2",
+   "cat": "Política",
+   "q": "O Plenário do Senado vai votar, até 31/12, a PEC que acaba com a reeleição para cargos do Executivo?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.1,
+    0.9
+   ],
+   "close": "2026-12-28T18:00:00-03:00",
+   "crit": "Sim, se a PEC 12/2022 for votada em plenário no Senado (em qualquer turno) até 31/12/2026, conforme o site do Senado. Não, se não houver votação até essa data.",
+   "src": "Senado Federal (Agência Senado e site oficial)",
+   "desc": "O presidente do Senado disse que não vai pautar a proposta, que fica para 2027, segundo a cobertura do fim da sessão legislativa.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/congresso-estica-votacoes-ate-segunda-e-deixa-pautas-de-seguranca-para-2027"
+    }
+   ]
+  },
+  {
+   "id": "d20261219-neg-1",
+   "cat": "Negócios",
+   "q": "Pelo acordo entre União, DF e Caixa para socorrer o BRB, a Caixa vai assinar o empréstimo de R$ 3 bilhões ao banco até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-28T18:00:00-03:00",
+   "crit": "Sim, se Caixa ou BRB divulgarem em comunicado oficial ou fato relevante a assinatura do contrato do empréstimo de R$ 3 bilhões até 31/12/2026. Não, se a assinatura não for anunciada até essa data.",
+   "src": "Comunicados e fatos relevantes de Caixa e BRB",
+   "desc": "O acordo prevê empréstimo de R$ 3 bilhões da Caixa e a criação de uma estatal para receber obrigações do banco.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/acordo-para-salvar-brb-preve-criacao-de-estatal-e-emprestimo-de-r-3-bi-da-caixa/"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/dinheiro-e-negocios/emprestimo-de-r-3-bilhoes-da-caixa-ao-brb-sera-pago-com-ativos-do-df"
+    }
+   ]
   }
  ],
  "resolutions": {
@@ -12459,6 +12655,26 @@
   "d20261213-fin-2": {
    "outcome": 1,
    "evidence": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+  },
+  "d20261213-tec-1": {
+   "outcome": 0,
+   "evidence": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf"
+  },
+  "d20261215-esp-3": {
+   "outcome": 1,
+   "evidence": "https://www.realmadrid.com/pt-PT/noticias/futebol/primeira-equipa/cronicas/cronica-avila-real-madrid-dieciseisavos-de-final-copa-del-rey-17-12-2026"
+  },
+  "d20261213-eco-1": {
+   "outcome": 0,
+   "evidence": "https://www.bcb.gov.br/content/ri/relatorioinflacao/202612/rpm202612b2p.pdf"
+  },
+  "d20261212-neg-1": {
+   "outcome": 0,
+   "evidence": "https://inside.fifa.com/en/news/netflix-2030-and-2034-editions-of-the-fifa-world-cup"
+  },
+  "d20261213-neg-1": {
+   "outcome": 0,
+   "evidence": "https://about.nike.com/newsroom/releases/nike-inc-reports-fiscal-2027-second-quarter-results"
   }
  },
  "withdrawn": [
@@ -12516,6 +12732,7 @@
   "d20261124-pol-3",
   "d20261126-eco-2",
   "d20261201-eco-4",
-  "d20261212-pol-1"
+  "d20261212-pol-1",
+  "d20261029-tec-2"
  ]
 }
