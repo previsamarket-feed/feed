@@ -10661,6 +10661,52 @@
      "url": "https://www.metropoles.com/colunas/dinheiro-e-negocios/emprestimo-de-r-3-bilhoes-da-caixa-ao-brb-sera-pago-com-ativos-do-df"
     }
    ]
+  },
+  {
+   "id": "d20261219-pol-3",
+   "cat": "Política",
+   "q": "Lula escolheu o diplomata Audo Faleiro para substituir Mauro Vieira no Itamaraty: ele vai tomar posse como ministro das Relações Exteriores até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2027-01-02T18:00:00-03:00",
+   "crit": "Sim, se Audo Araújo Faleiro tomar posse como ministro de Estado das Relações Exteriores até 31/1/2027, conforme o Diário Oficial da União ou o Planalto. Não, caso contrário.",
+   "src": "Diário Oficial da União / Planalto",
+   "desc": "Faleiro, hoje assessor especial da Presidência, foi apontado em 18/12 para chefiar a diplomacia no novo mandato, no lugar de Mauro Vieira.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/lula-deve-anunciar-audo-faleiro-assessor-de-celso-amorim-como-chanceler"
+    }
+   ]
+  },
+  {
+   "id": "d20261219-eco-3",
+   "cat": "Economia",
+   "q": "Com 5,6% de reajuste na mesa e o TRT dando 48 horas para decidir, os rodoviários de BH vão aprovar a proposta em nova assembleia até 21/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-19T18:00:00-03:00",
+   "crit": "Sim, se, até 21/12/2026, a assembleia dos rodoviários de Belo Horizonte aprovar a proposta de reajuste de 5,6%, conforme o TRT-MG ou o sindicato da categoria. Não, se a proposta for rejeitada ou não houver assembleia até essa data.",
+   "src": "TRT-MG / Sindicato dos Rodoviários de BH",
+   "desc": "A proposta foi rejeitada por unanimidade em 17/12. Se houver nova rejeição, o TRT-MG poderá instaurar dissídio coletivo e fixar as condições.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/minas-gerais/trt-da-48-horas-para-rodoviarios-de-bh-decidirem-se-encerram-greve"
+    }
+   ]
   }
  ],
  "resolutions": {
