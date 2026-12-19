@@ -10388,6 +10388,83 @@
      "url": "https://www.metropoles.com/esportes/conmebol-divulga-datas-dos-duelos-da-recopa-entre-palmeiras-e-boca-juniors"
     }
    ]
+  },
+  {
+   "id": "d20261218-eco-3",
+   "cat": "Economia",
+   "q": "Com o salário mínimo de 2027 confirmado em R$ 1.743, o decreto que oficializa o valor será publicado no Diário Oficial até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.8,
+    0.2
+   ],
+   "close": "2026-12-21T18:00:00-03:00",
+   "crit": "Sim, se um decreto fixando o salário mínimo de 2027 for publicado no Diário Oficial da União entre a data de abertura e 31/12/2026. Não, se a publicação ocorrer só depois de 31/12/2026 ou não ocorrer nesse prazo.",
+   "src": "Diário Oficial da União (decreto do salário mínimo)",
+   "desc": "O Planejamento confirmou o piso de R$ 1.743 a partir de 1º de janeiro, alta de cerca de 7,5% sobre os R$ 1.621 atuais. A formalização por decreto ainda é aguardada.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/brasil/governo-confirma-salario-minimo-de-r-1-743-em-2027-veja-o-que-muda-com-o-novo-piso/"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/salario-minimo-2027-r-1-743"
+    }
+   ]
+  },
+  {
+   "id": "d20261218-fin-3",
+   "cat": "Finanças",
+   "q": "Com a dívida pública federal em R$ 9,5 trilhões em outubro, ela vai fechar 2026 em R$ 9,7 trilhões ou mais, o piso da meta do Tesouro?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2027-01-15T18:00:00-03:00",
+   "crit": "Sim, se o estoque da Dívida Pública Federal em 31/12/2026, no Relatório Mensal da Dívida do Tesouro Nacional, for de R$ 9,7 trilhões ou mais. Não, se for menor que R$ 9,7 trilhões.",
+   "src": "Tesouro Nacional (Relatório Mensal da Dívida)",
+   "desc": "A dívida passou de R$ 9,5 trilhões em outubro (alta de 1,25% no mês). O plano anual do Tesouro prevê fechar 2026 entre R$ 9,7 trilhões e R$ 10,3 trilhões, e o órgão já fala em até R$ 11,5 trilhões em 2027.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/divida-publica-pode-chegar-a-r-115-trilhoes-em-2027-diz-tesouro"
+    }
+   ]
+  },
+  {
+   "id": "d20261218-pol-3",
+   "cat": "Política",
+   "q": "Depois de deixar a presidência do conselho do Bradesco, Luiz Trabuco vai tomar posse como ministro da Fazenda até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2026-12-28T18:00:00-03:00",
+   "crit": "Sim, se Luiz Carlos Trabuco tomar posse como ministro da Fazenda, conforme o Diário Oficial da União ou o Planalto, até 31/1/2027. Não, se a posse ocorrer depois dessa data ou não ocorrer.",
+   "src": "Diário Oficial da União e Planalto (posse de ministros)",
+   "desc": "Trabuco aceitou o convite para comandar a Fazenda no novo governo e o Bradesco já definiu quem presidirá o conselho após a saída dele.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/business/bradesco-escolhe-alexandre-gluher-para-presidir-conselho-apos-saida-de-trabuco/"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/quem-e-luiz-trabuco-banqueiro-que-ganhou-forca-para-assumir-a-fazenda-de-lula/"
+    }
+   ]
   }
  ],
  "resolutions": {
