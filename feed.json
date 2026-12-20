@@ -2,29 +2,6 @@
  "version": 1,
  "markets": [
   {
-   "id": "d20261020-pol-1",
-   "cat": "Política",
-   "q": "O Congresso Nacional aprovará o Orçamento de 2027 (PLOA) até 22/12/2026?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.75,
-    0.25
-   ],
-   "close": "2026-12-04T18:00:00-03:00",
-   "crit": "Sim, se o Congresso Nacional aprovar o projeto de lei orçamentária anual de 2027 em sessão conjunta até 22/12/2026, conforme site do Congresso Nacional ou Diário Oficial. Não, caso contrário.",
-   "src": "Congresso Nacional (portal e Comissão Mista de Orçamento)",
-   "desc": "O governo enviou o projeto em 31/08; o prazo constitucional para a votação é 22/12. A tramitação passa pela Comissão Mista de Orçamento e pela sessão conjunta.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/orcamento-6x1-e-mais-nao-eleitos-ajudam-a-tracar-o-rumo-de-temas-centrais"
-    }
-   ]
-  },
-  {
    "id": "d20261020-pol-3",
    "cat": "Política",
    "q": "O presidente da República enviará ao Senado uma nova indicação para a vaga aberta no STF até 31/12/2026?",
@@ -2120,29 +2097,6 @@
     {
      "name": "InfoMoney",
      "url": "https://www.infomoney.com.br/consumo/operadoras-internet-satelite-brasil/"
-    }
-   ]
-  },
-  {
-   "id": "d20261128-eco-1",
-   "cat": "Economia",
-   "q": "Com o recesso chegando, o Congresso vai aprovar a LDO de 2027, base do Orçamento, até 17/12?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.65,
-    0.35
-   ],
-   "close": "2026-12-04T18:00:00-03:00",
-   "crit": "Sim, se o Congresso Nacional aprovar em sessão conjunta o projeto da Lei de Diretrizes Orçamentárias de 2027 até 17/12/2026. Não, se não houver essa aprovação até a data.",
-   "src": "Congresso Nacional (tramitação da LDO 2027)",
-   "desc": "A LDO está na fila de votações antes do recesso, junto com o Orçamento de 2027 e outras pautas fiscais.",
-   "news": [
-    {
-     "name": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/centrao-confirma-janela-de-oportunidade-para-pec-do-ajuste-fiscal"
     }
    ]
   },
@@ -10803,6 +10757,285 @@
      "url": "https://www.metropoles.com/brasil/governo-anuncia-acordo-para-adiar-reforma-tributaria-para-marco"
     }
    ]
+  },
+  {
+   "id": "d20261220-eco-1",
+   "cat": "Economia",
+   "q": "Depois de a prévia da inflação de novembro (IPCA-15) subir 0,22%, abaixo do esperado, o IPCA-15 de dezembro vai ser maior que isso?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-21T18:00:00-03:00",
+   "crit": "Sim, se o IPCA-15 de dezembro de 2026 divulgado pelo IBGE for maior que 0,22%. Não, se for igual ou menor.",
+   "src": "IBGE (IPCA-15)",
+   "desc": "Novembro surpreendeu para baixo. A pergunta é se a inflação esquenta de novo na prévia de dezembro.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/ipca-15-previa-inflacao-ibge-novembro-2026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261220-eco-2",
+   "cat": "Economia",
+   "q": "Com o dólar a R$ 5,659 no fim da semana, depois de cair 1,58%, a moeda americana vai fechar 2026 (pregão de 30/12) abaixo desse valor?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-29T18:00:00-03:00",
+   "crit": "Sim, se o dólar comercial fechar o pregão de 30/12/2026 abaixo de R$ 5,659, segundo o fechamento divulgado pelo Banco Central. Não, se fechar igual ou acima.",
+   "src": "Banco Central do Brasil (cotações de fechamento)",
+   "desc": "O câmbio recuou na semana, com o mercado atento ao fiscal. A pergunta é se a queda continua até a virada do ano.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261220-fin-1",
+   "cat": "Finanças",
+   "q": "Depois de três semanas negativas seguidas e de cair 7,45% em dezembro, fechando a 165.061 pontos, o Ibovespa vai terminar o último pregão de 2026 (30/12) acima disso?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-29T18:00:00-03:00",
+   "crit": "Sim, se o fechamento oficial do Ibovespa em 30/12/2026 for superior a 165.061 pontos. Não, se for igual ou inferior.",
+   "src": "B3 (fechamento oficial do Ibovespa)",
+   "desc": "O índice acumula queda no trimestre. A pergunta é se há reação antes do fim do ano.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261220-fin-2",
+   "cat": "Finanças",
+   "q": "Com o petróleo Brent em alta de 6% na semana, a US$ 90,02, e ataques a navios no Golfo Pérsico, ele vai fechar 30/12 acima de US$ 90?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-29T18:00:00-03:00",
+   "crit": "Sim, se o contrato Brent de maior volume fechar em 30/12/2026 acima de US$ 90,00 o barril. Não, se fechar em US$ 90,00 ou menos.",
+   "src": "ICE Futures Europe (fechamento do Brent) divulgado por agências de notícias de mercado",
+   "desc": "A semana foi de tensão no transporte de petróleo. A pergunta é se o preço se mantém acima dos US$ 90.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-18122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261220-tec-1",
+   "cat": "Tecnologia",
+   "q": "O Congresso marcou sessão para segunda (21/12) para votar o marco legal da inteligência artificial. A Câmara vai aprovar o projeto (PL 2.338/2023) até 22/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-21T08:00:00-03:00",
+   "crit": "Sim, se o Plenário da Câmara dos Deputados aprovar o PL 2.338/2023 (marco legal da IA) até 22/12/2026. Não, se não votar ou não aprovar até essa data.",
+   "src": "Câmara dos Deputados (Agência Câmara e site oficial)",
+   "desc": "A urgência foi aprovada em 16/12 e as sessões foram prorrogadas para a votação. A pergunta é se o texto passa antes do recesso.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/congresso-prorroga-trabalhos-para-votar-marco-legal-da-ia-na-segunda"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/congresso-estica-votacoes-ate-segunda-e-deixa-pautas-de-seguranca-para-2027"
+    }
+   ]
+  },
+  {
+   "id": "d20261220-tec-2",
+   "cat": "Tecnologia",
+   "q": "A Anatel exigiu biometria facial para manter linhas de celular ativas, com prazos até 2028. A agência vai publicar mudança nesses prazos até 31/01/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.1,
+    0.9
+   ],
+   "close": "2027-01-15T18:00:00-03:00",
+   "crit": "Sim, se a Anatel publicar, até 31/01/2027, ato oficial que altere os prazos da norma de biometria facial para linhas móveis. Não, se os prazos ficarem inalterados até essa data.",
+   "src": "Anatel (site oficial e Diário Oficial da União)",
+   "desc": "A regra define prazos entre setembro de 2027 e dezembro de 2028. A pergunta é se haverá mudança no início do ano.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/anatel-exige-biometria-facial-para-manter-linhas-de-celular-ativas-no-pais"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/minhas-financas/biometria-facial-sera-obrigatoria-para-cadastrar-ou-manter-linha-de-telefone-entenda/"
+    }
+   ]
+  },
+  {
+   "id": "d20261220-neg-1",
+   "cat": "Negócios",
+   "q": "Depois de estrear em queda de 34% e fechar a R$ 16,30, a unit RAIZ44 da Raízen, recém-saída da recuperação extrajudicial, vai fechar 30/12 acima desse preço?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2026-12-29T18:00:00-03:00",
+   "crit": "Sim, se o fechamento oficial da RAIZ44 na B3 em 30/12/2026 for superior a R$ 16,30. Não, se for igual ou inferior.",
+   "src": "B3 (cotação de fechamento)",
+   "desc": "As novas ações da Raízen estrearam em 18/12 após a reestruturação de dívida de cerca de R$ 61 bilhões. A pergunta é se há recuperação antes do fim do ano.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/raizen-novas-acoes-caem-ate-27-na-estreia-enquanto-raiz55-sobe-apos-recuperacao/"
+    }
+   ]
+  },
+  {
+   "id": "d20261220-neg-2",
+   "cat": "Negócios",
+   "q": "Com o Brent em alta na semana, a Petrobras (PETR4) vai fechar 30/12 acima do preço do fechamento de 18/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-29T18:00:00-03:00",
+   "crit": "Sim, se o fechamento oficial de PETR4 na B3 em 30/12/2026 for superior ao fechamento oficial de 18/12/2026. Não, se for igual ou inferior.",
+   "src": "B3 (cotação de fechamento)",
+   "desc": "A ação avançou na sexta (18/12) com o petróleo. A pergunta é se o ganho se mantém até a virada do ano.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/cautela-com-fiscal-no-brasil-e-tambem-no-exterior-o-que-faz-ibovespa-registrar-queda/"
+    }
+   ]
+  },
+  {
+   "id": "d20261220-esp-1",
+   "cat": "Esporte",
+   "q": "Depois de bater o Tottenham por 2 a 1 em Anfield, com dois gols de Gakpo, o Liverpool vai vencer o Hull City fora de casa em 26/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2026-12-26T10:00:00-03:00",
+   "crit": "Sim, se o Liverpool vencer o Hull City no tempo normal, jogo da 17ª rodada em 26/12/2026, segundo a súmula oficial da Premier League. Não, se empatar ou perder, ou se o jogo não ocorrer.",
+   "src": "Premier League (site oficial)",
+   "desc": "O Liverpool tem 29 pontos após 16 rodadas. A pergunta é se a vitória vem no jogo de Natal.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/premier-league-com-dois-gols-de-cody-gakpo-liverpool-bate-o-tottenham"
+    }
+   ]
+  },
+  {
+   "id": "d20261220-esp-2",
+   "cat": "Esporte",
+   "q": "A CBF marcou o início do Brasileirão 2027 para 27 de janeiro. A primeira rodada da Série A vai começar nessa data ou antes?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2027-01-20T18:00:00-03:00",
+   "crit": "Sim, se o primeiro jogo da Série A 2027 for disputado até 27/01/2027. Não, se o início for depois dessa data.",
+   "src": "CBF (tabela oficial)",
+   "desc": "O calendário divulgado em outubro prevê início em janeiro, com pausa para a Copa Feminina. A pergunta é se a data se mantém.",
+   "news": []
+  },
+  {
+   "id": "d20261220-pol-1",
+   "cat": "Política",
+   "q": "Aprovada pelo Congresso em 17/12 com R$ 68,7 bilhões em emendas, a lei do Orçamento de 2027 será sancionada e publicada no Diário Oficial até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2026-12-22T18:00:00-03:00",
+   "crit": "Sim, se a Lei Orçamentária Anual de 2027 for sancionada e publicada no Diário Oficial da União até 31/12/2026. Não, se a publicação ocorrer depois.",
+   "src": "Diário Oficial da União e Presidência da República",
+   "desc": "O orçamento prevê superávit de R$ 43,8 bilhões. A pergunta é se a sanção sai antes da virada do ano.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/congresso-aprova-orcamento-2027-com-emendas-recordes-e-promessas-de-lula"
+    }
+   ]
+  },
+  {
+   "id": "d20261220-pol-2",
+   "cat": "Política",
+   "q": "Alcolumbre disse que não vai pautar neste ano a PEC do fim da reeleição. O Plenário do Senado vai votá-la até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.1,
+    0.9
+   ],
+   "close": "2026-12-22T18:00:00-03:00",
+   "crit": "Sim, se o Plenário do Senado votar a PEC 12/2022 (fim da reeleição) até 31/12/2026. Não, se não houver votação até essa data.",
+   "src": "Senado Federal (Agência Senado e site oficial)",
+   "desc": "O presidente do Senado indicou que o tema fica para 2027. A pergunta é se a pauta muda de última hora.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/congresso-estica-votacoes-ate-segunda-e-deixa-pautas-de-seguranca-para-2027"
+    }
+   ]
   }
  ],
  "resolutions": {
@@ -12817,6 +13050,22 @@
   "d20261213-neg-1": {
    "outcome": 0,
    "evidence": "https://about.nike.com/newsroom/releases/nike-inc-reports-fiscal-2027-second-quarter-results"
+  },
+  "d20261203-fin-1": {
+   "outcome": 0,
+   "evidence": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+  },
+  "d20261212-fin-3": {
+   "outcome": 0,
+   "evidence": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+  },
+  "d20261207-fin-2": {
+   "outcome": 1,
+   "evidence": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/"
+  },
+  "d20261206-fin-2": {
+   "outcome": 0,
+   "evidence": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-18122026/"
   }
  },
  "withdrawn": [
