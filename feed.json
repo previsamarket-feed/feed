@@ -11059,6 +11059,29 @@
      "url": "https://www.metropoles.com/esportes/em-meio-a-crise-com-endrick-real-madrid-encerra-o-ano-contra-o-la-coruna"
     }
    ]
+  },
+  {
+   "id": "d20261220-eco-3",
+   "cat": "Economia",
+   "q": "Com R$ 253,9 bilhões em novembro, o maior valor já registrado para o mês, a arrecadação federal de dezembro de 2026 também vai ser recorde para um mês de dezembro?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2027-01-15T18:00:00-03:00",
+   "crit": "Sim, se a Receita Federal informar, no relatório de arrecadação de dezembro de 2026, que o valor (corrigido pela inflação) é o maior já registrado para meses de dezembro na série histórica, iniciada em 1995. Não, se o valor ficar abaixo do recorde ou se o relatório não indicar recorde.",
+   "src": "Receita Federal (relatório mensal de arrecadação)",
+   "desc": "Em novembro a arrecadação cresceu 6,8% acima da inflação; de janeiro a novembro, 6,99%.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/18/arrecadacao-federal-sobe-para-r-2539-bilhoes-em-novembro-recorde-para-este-mes.ghtml"
+    }
+   ]
   }
  ],
  "resolutions": {
