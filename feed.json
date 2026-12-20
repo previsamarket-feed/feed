@@ -11036,6 +11036,29 @@
      "url": "https://www.metropoles.com/brasil/congresso-estica-votacoes-ate-segunda-e-deixa-pautas-de-seguranca-para-2027"
     }
    ]
+  },
+  {
+   "id": "d20261220-esp-3",
+   "cat": "Esporte",
+   "q": "Vice-líder com 40 pontos, oito atrás do Barcelona, o Real Madrid vai vencer o La Coruña fora de casa neste domingo (20/12), no último jogo do ano?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2026-12-20T14:00:00-03:00",
+   "crit": "Sim, se o Real Madrid vencer o Deportivo La Coruña no tempo regulamentar, pela 17ª rodada do Campeonato Espanhol, em 20/12/2026, segundo o placar oficial da LaLiga. Não, se empatar, perder ou se o jogo não for concluído nessa data.",
+   "src": "LaLiga (laliga.com) – placar oficial",
+   "desc": "O Real Madrid encerra 2026 em Riazor, às 17h, contra o 11º colocado, com 19 pontos.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/em-meio-a-crise-com-endrick-real-madrid-encerra-o-ano-contra-o-la-coruna"
+    }
+   ]
   }
  ],
  "resolutions": {
