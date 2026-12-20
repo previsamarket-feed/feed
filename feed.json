@@ -11082,6 +11082,29 @@
      "url": "https://g1.globo.com/economia/noticia/2026/12/18/arrecadacao-federal-sobe-para-r-2539-bilhoes-em-novembro-recorde-para-este-mes.ghtml"
     }
    ]
+  },
+  {
+   "id": "d20261220-esp-4",
+   "cat": "Esporte",
+   "q": "Líder do ranking, Lucas Pinheiro vai vencer o slalom de Madonna di Campiglio na quarta (23/12)?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2026-12-23T08:00:00-03:00",
+   "crit": "Sim, se Lucas Pinheiro Braathen terminar em 1º lugar no slalom masculino de Madonna di Campiglio (Itália), marcado para 23/12/2026, segundo o resultado oficial da FIS. Não, se terminar em outra posição, se não largar ou for desclassificado. Se a prova for cancelada ou adiada para depois de 31/12/2026, a pergunta será anulada.",
+   "src": "FIS (resultado oficial da Copa do Mundo de esqui alpino)",
+   "desc": "Pinheiro lidera o ranking com 680 pontos, contra 524 de Marco Odermatt. Ele já venceu um slalom e quatro gigantes na temporada.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/lucas-pinheiro-brilha-e-leva-a-medalha-de-ouro-na-copa-do-mundo-de-esqui"
+    }
+   ]
   }
  ],
  "resolutions": {
