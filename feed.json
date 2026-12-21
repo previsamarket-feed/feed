@@ -11441,6 +11441,29 @@
      "url": "https://www.metropoles.com/brasil/o-que-o-congresso-deixou-para-votar-ainda-em-2026-antes-do-recesso"
     }
    ]
+  },
+  {
+   "id": "d20261221-pol-3",
+   "cat": "Política",
+   "q": "Com o plenário virtual extraordinário aberto até 8/1/2027, o STF vai aprovar a regra que impede um ministro de derrubar sozinho a decisão de um colega?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-22T12:00:00-03:00",
+   "crit": "Sim, se, até 8/1/2027, o Supremo Tribunal Federal proclamar o resultado do julgamento extraordinário aprovando, por maioria, a proposta que veda a um ministro suspender ou modificar sozinho decisão individual de outro, conforme o site do STF. Não, se o julgamento não for concluído nesse prazo, se houver pedido de vista ou destaque que o leve ao plenário presencial sem conclusão, ou se a proposta for rejeitada.",
+   "src": "Supremo Tribunal Federal (site oficial e Diário da Justiça)",
+   "desc": "O presidente Edson Fachin abriu sessão virtual extraordinária, de 21/12 ao meio-dia até 8/1/2027, para decidir quem julga esses casos e quando decisões individuais vão ao colegiado.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/manoela-alcantara/fachin-convoca-stf-para-decidir-se-ministro-pode-anular-decisao-de-colega"
+    }
+   ]
   }
  ],
  "resolutions": {
