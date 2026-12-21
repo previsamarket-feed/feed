@@ -11487,6 +11487,29 @@
      "url": "https://www.metropoles.com/brasil/apos-impasse-camara-decide-adiar-votacao-do-marco-legal-da-ia"
     }
    ]
+  },
+  {
+   "id": "d20261221-eco-3",
+   "cat": "Economia",
+   "q": "Depois de o Pix bater o recorde de 331,3 milhões de transações num só dia (18/12, dia do 13º), o Banco Central vai registrar um novo recorde diário até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2026-12-22T12:00:00-03:00",
+   "crit": "Sim, se o Banco Central divulgar, até 31/1/2027, um dia com mais de 331,3 milhões de transações Pix. Não, se nenhum dia até 31/1/2027 superar esse número, segundo as estatísticas e comunicados oficiais do Banco Central.",
+   "src": "Banco Central do Brasil (estatísticas do Pix e comunicados)",
+   "desc": "O recorde anterior era de 330,5 milhões de operações. O ritmo do Pix cresce a cada ano, mas as marcas costumam vir em dias de pagamento forte, como o 13º salário.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/pix-bate-novo-recorde-ao-registrar-331-milhoes-de-transacoes-em-dia-de-13o"
+    }
+   ]
   }
  ],
  "resolutions": {
