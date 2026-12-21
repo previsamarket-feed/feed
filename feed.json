@@ -11464,6 +11464,29 @@
      "url": "https://www.metropoles.com/colunas/manoela-alcantara/fachin-convoca-stf-para-decidir-se-ministro-pode-anular-decisao-de-colega"
     }
    ]
+  },
+  {
+   "id": "d20261221-tec-3",
+   "cat": "Tecnologia",
+   "q": "Depois de a Câmara adiar o marco legal da IA por falta de acordo, deixando o tema para fevereiro, o plenário vai aprovar o projeto (PL 2.338/2023) até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2027-01-31T18:00:00-03:00",
+   "crit": "Sim, se o Plenário da Câmara dos Deputados aprovar o PL 2.338/2023 (marco legal da inteligência artificial) até 31/3/2027. Não, se não votar ou não aprovar até essa data.",
+   "src": "Câmara dos Deputados (Agência Câmara e site oficial)",
+   "desc": "A votação, prevista para 21/12, foi adiada após impasse sobre pontos como direitos autorais no treinamento de IA. O tema deve voltar à pauta com a retomada dos trabalhos, em fevereiro de 2027.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/apos-impasse-camara-decide-adiar-votacao-do-marco-legal-da-ia"
+    }
+   ]
   }
  ],
  "resolutions": {
