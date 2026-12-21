@@ -11174,6 +11174,273 @@
      "url": "https://g1.globo.com/pr/parana/noticia/2026/12/20/diplomado-mas-com-maioria-no-tse-para-ser-cassado-como-fica-o-mandato-de-deltan-dallagnol-no-parana.ghtml"
     }
    ]
+  },
+  {
+   "id": "d20261221-eco-1",
+   "cat": "Economia",
+   "q": "Com o BC vendo a Selic parada em 13,75% até agosto de 2027, o Boletim Focus de 28/12 vai manter a Selic de fim de 2027 em 13,00%?",
+   "outs": [
+    "Sim, em 13,00%",
+    "Não, outro valor"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2026-12-28T06:00:00-03:00",
+   "crit": "Sim, se o Boletim Focus divulgado em 28/12/2026 mostrar a mediana da Selic para o fim de 2027 exatamente em 13,00% ao ano. Não, se mostrar qualquer outro valor.",
+   "src": "Banco Central do Brasil (Boletim Focus)",
+   "desc": "No Focus de 7/12 a projeção estava em 13,00%; o Banco Central indicou que os cortes só começam em agosto.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-macroeconomicas-07122026/"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-17122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261221-eco-2",
+   "cat": "Economia",
+   "q": "Depois de o Banco Central cortar de 1,4% para 0,7% sua previsão de PIB para 2027, o Focus de 28/12 vai trazer o PIB de 2027 abaixo de 0,70%?",
+   "outs": [
+    "Sim, abaixo de 0,70%",
+    "Não, 0,70% ou mais"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-28T06:00:00-03:00",
+   "crit": "Sim, se a mediana da projeção de crescimento do PIB de 2027 no Boletim Focus de 28/12/2026 for menor que 0,70%. Não, se for 0,70% ou maior.",
+   "src": "Banco Central do Brasil (Boletim Focus)",
+   "desc": "O Focus de 7/12 apontava 0,71% para 2027, após 0,90% na semana anterior.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/bc-reduz-projecoes-para-pib-de-2026-e-2027"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-macroeconomicas-07122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261221-fin-1",
+   "cat": "Finanças",
+   "q": "Com os juros longos pressionados pelas projeções de inflação do BC, a taxa do Tesouro IPCA+ 2032 vai fechar 30/12 acima de IPCA + 7,50%?",
+   "outs": [
+    "Sim, acima de 7,50%",
+    "Não, 7,50% ou menos"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-29T18:00:00-03:00",
+   "crit": "Sim, se a taxa de compra do Tesouro IPCA+ 2032 no fechamento de 30/12/2026 for maior que 7,50% ao ano. Não, se for igual ou menor.",
+   "src": "Tesouro Transparente (taxas do Tesouro Direto)",
+   "desc": "A taxa de abertura de 17/12 estava em IPCA + 7,50%.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-17122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261221-fin-2",
+   "cat": "Finanças",
+   "q": "Depois de uma queda de 7,45% em dezembro, o Ibovespa vai fechar o primeiro pregão completo da semana de 8/1/2027 acima de 165.061 pontos?",
+   "outs": [
+    "Sim, acima de 165.061",
+    "Não, 165.061 ou menos"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2027-01-08T09:00:00-03:00",
+   "crit": "Sim, se o fechamento oficial do Ibovespa em 8/1/2027 for maior que 165.061 pontos. Não, se for igual ou menor.",
+   "src": "B3 (fechamento do Ibovespa)",
+   "desc": "O Ibovespa fechou a 163.610 pontos em 16/12 e a 165.061 em 18/12; a B3 divulga a 3ª prévia da carteira em 4/1.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261221-tec-1",
+   "cat": "Tecnologia",
+   "q": "Pautado na Câmara para a última rodada antes do recesso, o projeto do direito ao reparo de produtos eletrônicos vai ser aprovado em plenário até 22/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-21T12:00:00-03:00",
+   "crit": "Sim, se o Plenário da Câmara dos Deputados aprovar o projeto sobre direito ao reparo de produtos até 22/12/2026, conforme a Agência Câmara. Não, se não for aprovado até essa data.",
+   "src": "Câmara dos Deputados (Agência Câmara e site oficial)",
+   "desc": "O projeto está entre os itens pautados na segunda (21/12), junto com o marco legal da IA.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/o-que-o-congresso-deixou-para-votar-ainda-em-2026-antes-do-recesso"
+    }
+   ]
+  },
+  {
+   "id": "d20261221-tec-2",
+   "cat": "Tecnologia",
+   "q": "Com a regra provisória dos EUA para chips de IA mirando data centers no Brasil, a regra será publicada oficialmente no Federal Register até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.35,
+    0.65
+   ],
+   "close": "2027-01-15T18:00:00-03:00",
+   "crit": "Sim, se a regra sobre exportação de chips avançados de IA, cujo rascunho inclui operadores de data centers no Brasil, for publicada no Federal Register até 31/1/2027. Não, se não for publicada até essa data.",
+   "src": "Federal Register (federalregister.gov) e Departamento de Comércio dos EUA",
+   "desc": "O rascunho foi noticiado em novembro e vale a partir da publicação oficial, sem data definida.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/business/brasil-entra-na-mira-de-nova-restricao-dos-eua-para-chips-avancados-de-ia/"
+    }
+   ]
+  },
+  {
+   "id": "d20261221-neg-1",
+   "cat": "Negócios",
+   "q": "Com o acordo de socorro homologado no STF em 18/12, o BRB vai divulgar o balanço do 3º trimestre de 2026 até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2027-01-15T18:00:00-03:00",
+   "crit": "Sim, se o BRB publicar o balanço do 3º trimestre de 2026 até 31/1/2027, conforme o site de relações com investidores ou a B3. Não, se não publicar até essa data.",
+   "src": "BRB (relações com investidores) e B3",
+   "desc": "A reportagem de 20/12 diz que o balanço do banco segue sem data oficial.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/distrito-federal/celina-se-reunira-com-servidores-do-brb-para-detalhar-plano-de-recuperacao"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/grande-angular/fux-homologa-acordo-entre-uniao-e-gdf-para-salvar-brb-veja-a-integra"
+    }
+   ]
+  },
+  {
+   "id": "d20261221-esp-1",
+   "cat": "Esporte",
+   "q": "Na 19ª posição, com 11 pontos em 15 jogos, o Manchester United vai vencer o Nottingham Forest em casa no domingo (27/12)?",
+   "outs": [
+    "Vitória do Manchester United",
+    "Empate",
+    "Vitória do Nottingham Forest"
+   ],
+   "p": [
+    0.4,
+    0.28,
+    0.32
+   ],
+   "close": "2026-12-27T07:00:00-03:00",
+   "crit": "Vence a opção correspondente ao resultado de Manchester United x Nottingham Forest, pela Premier League, em 27/12/2026, no tempo regulamentar, segundo a súmula e o site da Premier League.",
+   "src": "Premier League (site oficial)",
+   "desc": "Um levantamento de 14/12 colocava o United com 58,4% de risco de rebaixamento.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/manchester-united-tem-584-de-risco-de-rebaixamento-preve-supercomputador"
+    }
+   ]
+  },
+  {
+   "id": "d20261221-esp-2",
+   "cat": "Esporte",
+   "q": "Vice-líder com 43 pontos, o Real Madrid vai vencer o Getafe em casa em 3/1/2027, pela 18ª rodada de La Liga?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.72,
+    0.28
+   ],
+   "close": "2027-01-03T08:00:00-03:00",
+   "crit": "Sim, se o Real Madrid vencer o Getafe no tempo regulamentar em 3/1/2027, no Santiago Bernabéu, segundo o site oficial de La Liga. Não, em caso de empate ou derrota.",
+   "src": "La Liga (laliga.com)",
+   "desc": "O Real Madrid bateu o La Coruña por 3 a 0 em 20/12 e está 8 pontos atrás do Barcelona.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/com-gols-de-mbappe-e-bellingham-real-madrid-bate-o-la-coruna-pelo-espanhol"
+    }
+   ]
+  },
+  {
+   "id": "d20261221-pol-1",
+   "cat": "Política",
+   "q": "Com o Meio Ambiente ainda indefinido na montagem do ministério, o governo vai anunciar quem comandará a pasta a partir de 2027 até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2026-12-26T18:00:00-03:00",
+   "crit": "Sim, se o presidente da República anunciar oficialmente, até 31/12/2026, o nome do ministro do Meio Ambiente para 2027, segundo o Planalto ou o Diário Oficial da União. Não, se a pasta seguir sem anúncio nessa data.",
+   "src": "Planalto (gov.br/planalto) e Diário Oficial da União",
+   "desc": "Lula prometeu anunciar o restante do primeiro escalão ainda nesta semana, como presente de Natal.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/lula-confirma-faleiro-no-itamaraty-marinho-esther-e-margareth-permanecem"
+    }
+   ]
+  },
+  {
+   "id": "d20261221-pol-2",
+   "cat": "Política",
+   "q": "Entre os itens pautados na Câmara antes do recesso, as novas regras para emendas parlamentares ao Orçamento vão ser aprovadas em plenário até 22/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-21T12:00:00-03:00",
+   "crit": "Sim, se o Plenário da Câmara dos Deputados aprovar o projeto com regras para emendas parlamentares ao Orçamento até 22/12/2026, conforme a Agência Câmara. Não, se não for aprovado até essa data.",
+   "src": "Câmara dos Deputados (Agência Câmara e site oficial)",
+   "desc": "A última rodada de votações antes do recesso foi marcada para segunda (21/12).",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/o-que-o-congresso-deixou-para-votar-ainda-em-2026-antes-do-recesso"
+    }
+   ]
   }
  ],
  "resolutions": {
@@ -13204,6 +13471,18 @@
   "d20261206-fin-2": {
    "outcome": 0,
    "evidence": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-18122026/"
+  },
+  "d20261122-pol-1": {
+   "outcome": 0,
+   "evidence": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-nacional-aprova-orcamento-2027"
+  },
+  "d20261124-pol-1": {
+   "outcome": 0,
+   "evidence": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-nacional-aprova-orcamento-2027"
+  },
+  "d20261215-pol-3": {
+   "outcome": 0,
+   "evidence": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-nacional-aprova-orcamento-2027"
   }
  },
  "withdrawn": [
