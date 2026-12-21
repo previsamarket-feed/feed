@@ -11105,6 +11105,75 @@
      "url": "https://www.metropoles.com/esportes/lucas-pinheiro-brilha-e-leva-a-medalha-de-ouro-na-copa-do-mundo-de-esqui"
     }
    ]
+  },
+  {
+   "id": "d20261220-tec-3",
+   "cat": "Tecnologia",
+   "q": "Contra a posição de Trump, o Senado dos EUA aprovou o CHIP Security Act para rastrear chips de IA: a Câmara americana vai aprová-lo até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2026-12-21T08:00:00-03:00",
+   "crit": "Sim, se o plenário da Câmara dos Representantes dos EUA aprovar o texto do CHIP Security Act entre 21/12 e 31/12/2026, conforme o registro do Congresso americano. Não, se não houver aprovação nesse período.",
+   "src": "Congress.gov (Câmara dos Representantes dos EUA)",
+   "desc": "Três projetos que endurecem a exportação de chips de IA passaram no Senado e dependem da Câmara, que vota antes do recesso de fim de ano.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/20/eua-restricoes-exportacao-chips.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261220-neg-3",
+   "cat": "Negócios",
+   "q": "Depois de faturar US$ 975 milhões no mundo na estreia, 'Vingadores: Doutor Destino' vai chegar a US$ 2 bilhões de bilheteria global até 10/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2027-01-08T12:00:00-03:00",
+   "crit": "Sim, se o acumulado mundial de 'Vingadores: Doutor Destino' no Box Office Mojo, até domingo 10/1/2027, for de US$ 2 bilhões ou mais. Não, se ficar abaixo disso.",
+   "src": "Box Office Mojo",
+   "desc": "O filme abriu com US$ 365 milhões nos EUA e Canadá, no fim de semana recorde do 'Dunesday'. 'Vingadores: Ultimato' passou de US$ 2 bilhões em 11 dias.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/20/vingadores-doutor-destino-ignora-criticas-ruins-e-bate-recorde-historico-de-bilheteria-global.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261220-pol-3",
+   "cat": "Política",
+   "q": "Com maioria formada no TSE e pedido de vista de Mendonça, o julgamento que pode declarar Deltan Dallagnol inelegível será concluído até 5/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.12,
+    0.88
+   ],
+   "close": "2026-12-28T18:00:00-03:00",
+   "crit": "Sim, se o TSE concluir, até 5/1/2027, o julgamento do registro de candidatura de Deltan Dallagnol, segundo o site do TSE. Não, se o julgamento seguir suspenso nessa data.",
+   "src": "TSE (tse.jus.br)",
+   "desc": "Quatro votos acompanharam o relator na quinta (17/12); a vista dura 30 dias, sem contar o recesso de 20/12 a 6/1.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/pr/parana/noticia/2026/12/20/diplomado-mas-com-maioria-no-tse-para-ser-cassado-como-fica-o-mandato-de-deltan-dallagnol-no-parana.ghtml"
+    }
+   ]
   }
  ],
  "resolutions": {
