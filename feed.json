@@ -11859,6 +11859,52 @@
      "url": "https://www.infomoney.com.br/mercados/casas-bahia-bhia3-tem-prejuizo-bilionario-no-3t-abre-caminho-para-rivais-desempenho-acoes/"
     }
    ]
+  },
+  {
+   "id": "d20261222-eco-3",
+   "cat": "Economia",
+   "q": "Com o novo limite de R$ 7.000 para usar dinheiro recebido à noite e nos fins de semana, previsto para valer em 1º/3/2027, o Banco Central vai adiar essa data antes de ela começar?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.15,
+    0.85
+   ],
+   "close": "2027-02-20T18:00:00-03:00",
+   "crit": "Sim, se o Banco Central publicar, até 28/2/2027, norma que adie o início obrigatório das regras (hoje 1º/3/2027). Não, se a data for mantida até 28/2/2027.",
+   "src": "Banco Central do Brasil (normas e comunicados, bcb.gov.br)",
+   "desc": "A regra, anunciada em 18/12, vale para Pix e transferências: o limite de R$ 7.000 vale para valores recebidos entre 20h e 6h nos dias úteis e o dia todo em fins de semana e feriados.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/minhas-financas/bc-vai-limitar-uso-de-dinheiro-recebido-a-noite-e-fins-de-semana-para-conter-golpes/"
+    }
+   ]
+  },
+  {
+   "id": "d20261222-neg-4",
+   "cat": "Negócios",
+   "q": "Com o plano de recuperação judicial apresentado em 21/12, que ainda será negociado com os credores, o Grupo Casas Bahia vai ter o plano aprovado em assembleia de credores até 30/4/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.2,
+    0.8
+   ],
+   "close": "2027-03-15T18:00:00-03:00",
+   "crit": "Sim, se, até 30/4/2027, a assembleia geral de credores aprovar o plano, conforme ata ou fato relevante da empresa na CVM. Não, caso contrário (inclusive se a assembleia não ocorrer ou rejeitar o plano).",
+   "src": "Grupo Casas Bahia (fatos relevantes na CVM) e Tribunal de Justiça de São Paulo",
+   "desc": "A data da assembleia ainda não foi definida; o plano pode mudar até a votação e depende de aprovação dos credores e de homologação judicial.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/casas-bahia-apresenta-plano-de-recuperacao-judicial-para-reestruturar-dividas/"
+    }
+   ]
   }
  ],
  "resolutions": {
