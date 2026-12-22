@@ -11813,6 +11813,52 @@
      "url": "https://www.metropoles.com/brasil/congresso-aprova-orcamento-2027-com-emendas-recordes-e-promessas-de-lula"
     }
    ]
+  },
+  {
+   "id": "d20261222-pol-3",
+   "cat": "Política",
+   "q": "Depois de André Mendonça pedir vista e interromper o julgamento sobre limites às decisões individuais de ministros, o plenário do STF vai concluir essa votação até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2027-03-15T18:00:00-03:00",
+   "crit": "Sim, se, até 31/3/2027, o Supremo Tribunal Federal proclamar o resultado do julgamento da questão de ordem sobre limites às decisões monocráticas, aprovando ou rejeitando a proposta, conforme o site do STF. Não, se o julgamento seguir suspenso ou sem resultado proclamado nessa data.",
+   "src": "Supremo Tribunal Federal (site oficial e pauta do plenário)",
+   "desc": "O pedido de vista veio em 21/12, depois do voto divergente de Luiz Fux, e a sessão virtual extraordinária estava prevista até 8/1/2027.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/manoela-alcantara/mendonca-suspende-julgamento-sobre-ministros-derrubarem-decisoes-de-colegas"
+    }
+   ]
+  },
+  {
+   "id": "d20261222-neg-3",
+   "cat": "Negócios",
+   "q": "Depois de um prejuízo de R$ 4,5 bilhões no 3º trimestre e de uma queda de 6,35% em 21/12, a ação BHIA3 da Casas Bahia vai fechar 30/12 acima de R$ 0,57, a cotação registrada às 10h13 daquele dia?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-29T18:00:00-03:00",
+   "crit": "Sim, se o fechamento oficial da BHIA3 na B3 em 30/12/2026 for superior a R$ 0,57. Não, se for igual ou inferior.",
+   "src": "B3 (cotação de fechamento)",
+   "desc": "A varejista registrou prejuízo líquido de quase R$ 4,48 bilhões e fechou 299 lojas no trimestre, em meio à recuperação judicial.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/casas-bahia-bhia3-tem-prejuizo-bilionario-no-3t-abre-caminho-para-rivais-desempenho-acoes/"
+    }
+   ]
   }
  ],
  "resolutions": {
