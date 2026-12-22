@@ -4803,29 +4803,6 @@
    ]
   },
   {
-   "id": "d20261206-fin-2",
-   "cat": "Finanças",
-   "q": "O petróleo Brent, que fechou a US$ 91,63 em 4/12, terminará 18/12 acima de US$ 90?",
-   "outs": [
-    "Sim",
-    "Não"
-   ],
-   "p": [
-    0.55,
-    0.45
-   ],
-   "close": "2026-12-07T10:00:00-03:00",
-   "crit": "Sim, se o contrato Brent de maior volume fechar em 18/12/2026 acima de US$ 90,00 o barril. Não, se fechar em US$ 90,00 ou menos.",
-   "src": "ICE Futures / EIA (preço spot do Brent)",
-   "desc": "O Brent recuou cerca de 1,4% na sexta, mas segue perto de US$ 92.",
-   "news": [
-    {
-     "name": "InfoMoney",
-     "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-04122026/"
-    }
-   ]
-  },
-  {
    "id": "d20261206-neg-1",
    "cat": "Negócios",
    "q": "Com a Meta lançando a IA Muse no Brasil, o Mercado Livre confirmará o bloqueio do acesso dela à plataforma até 18/12?",
@@ -11560,6 +11537,282 @@
      "url": "https://www.metropoles.com/brasil/concurso-para-anpd-tem-edital-publicado-com-salario-inicial-de-r-177-mil"
     }
    ]
+  },
+  {
+   "id": "d20261222-eco-1",
+   "cat": "Economia",
+   "q": "Com a inflação em 12 meses em 4,82% em novembro, o IPCA de dezembro vai superar os 0,33% de dezembro de 2025, segundo o IBGE?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2027-01-08T18:00:00-03:00",
+   "crit": "Sim, se o IPCA de dezembro de 2026, divulgado pelo IBGE em janeiro de 2027, for superior a 0,33%. Não, se for igual ou inferior a 0,33%.",
+   "src": "IBGE (Sistema de Contas, IPCA, Agência de Notícias do IBGE)",
+   "desc": "O IPCA de dezembro de 2025 foi de 0,33%; a prévia de novembro de 2026 veio em 0,22%.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/focus-mercado-eleva-projecao-de-inflacao-e-reduz-a-da-selic-para-2027"
+    }
+   ]
+  },
+  {
+   "id": "d20261222-eco-2",
+   "cat": "Economia",
+   "q": "Depois de subir para 5,38% no Focus de 21/12, a projeção do mercado para a inflação de 2027 vai passar de 5,38% no Focus de 28/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-28T06:00:00-03:00",
+   "crit": "Sim, se a mediana do IPCA de 2027 no Boletim Focus de 28/12/2026 for superior a 5,38%. Não, se for igual ou inferior.",
+   "src": "Banco Central do Brasil (Boletim Focus)",
+   "desc": "No Focus de 21/12, a projeção para 2027 subiu de 5,32% para 5,38%.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/focus-mercado-eleva-projecao-de-inflacao-e-reduz-a-da-selic-para-2027"
+    }
+   ]
+  },
+  {
+   "id": "d20261222-fin-1",
+   "cat": "Finanças",
+   "q": "Com os juros americanos em alta, o Fed vai elevar a taxa na reunião que termina em 27/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2027-01-26T12:00:00-03:00",
+   "crit": "Sim, se o comunicado do Fed após a reunião de janeiro de 2027 (decisão em 27/1) anunciar aumento da meta dos juros. Não, se mantiver ou reduzir.",
+   "src": "Federal Reserve (comunicado do FOMC)",
+   "desc": "O Fed vem elevando os juros e a próxima decisão está marcada para 27/1.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261222-fin-2",
+   "cat": "Finanças",
+   "q": "Depois de fechar a R$ 5,65 em 21/12, o dólar comercial vai fechar 23/12 acima desse valor?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-23T09:00:00-03:00",
+   "crit": "Sim, se a cotação de fechamento do dólar comercial (venda) em 23/12/2026 for superior a R$ 5,65. Não, se for igual ou inferior.",
+   "src": "Banco Central do Brasil (cotações de fechamento/PTAX) e B3",
+   "desc": "O dólar andou de lado nos últimos pregões, com baixa liquidez no fim do ano.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/cotacao-do-dolar-na-segunda"
+    }
+   ]
+  },
+  {
+   "id": "d20261222-tec-1",
+   "cat": "Tecnologia",
+   "q": "O GITEX Global, grande feira de tecnologia e IA anunciada para São Paulo, vai ser realizado nos dias 16 e 17/3/2027 no Anhembi, sem mudança de data?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2027-03-10T18:00:00-03:00",
+   "crit": "Sim, se o GITEX Global São Paulo for realizado em 16 e 17/3/2027 no Anhembi, conforme o site oficial do evento. Não, se a data ou o local mudarem ou o evento for cancelado.",
+   "src": "Site oficial do GITEX Global",
+   "desc": "A feira foi anunciada em Dubai para a capital paulista, com foco em inteligência artificial.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/business/sao-paulo-vai-sediar-edicao-de-grande-evento-de-tecnologia-e-ia-em-2027/"
+    }
+   ]
+  },
+  {
+   "id": "d20261222-tec-2",
+   "cat": "Tecnologia",
+   "q": "Depois de ter caído 7,8% em 4/12, a Nvidia (NVDA) vai fechar 30/12 acima de US$ 138,81, o valor daquele dia?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-29T18:00:00-03:00",
+   "crit": "Sim, se o fechamento da NVDA na Nasdaq em 30/12/2026 for superior a US$ 138,81. Não, se for igual ou inferior.",
+   "src": "Nasdaq (cotação oficial de fechamento)",
+   "desc": "A empresa está no centro do debate sobre chips de IA e novas regras de exportação.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/nvidia-projeta-us-1-tri-em-chips-de-ia-ate-2027-e-amplia-ofensiva-contra-rivais/"
+    }
+   ]
+  },
+  {
+   "id": "d20261222-neg-1",
+   "cat": "Negócios",
+   "q": "A Ambev vai pagar os proventos anunciados na data prevista de 30/12/2026?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.88,
+    0.12
+   ],
+   "close": "2026-12-29T18:00:00-03:00",
+   "crit": "Sim, se a Ambev informar ou o RI da empresa mostrar o pagamento de proventos em 30/12/2026. Não, se o pagamento for adiado ou ocorrer em outra data.",
+   "src": "Ambev (Relações com Investidores e CVM)",
+   "desc": "A cervejeira anunciou bilhões em proventos aos acionistas neste fim de ano.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ambev-abev3-anuncia-r-64-bilhoes-em-proventos-veja-quem-tem-diretio/"
+    }
+   ]
+  },
+  {
+   "id": "d20261222-neg-2",
+   "cat": "Negócios",
+   "q": "A Americanas, que já vendeu 8 das 10 lojas do Hortifruti, vai concluir a venda das duas restantes até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se a Americanas informar por fato relevante, comunicado ou balanço, até 31/3/2027, a conclusão da venda de todas as 10 lojas. Não, caso contrário.",
+   "src": "Americanas (comunicados e fatos relevantes na CVM)",
+   "desc": "A varejista segue vendendo unidades do Hortifruti.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/raizen-ambev-petrobras-embraer-americanas-b3-e-mais-acoes-para-acompanhar-hoje/"
+    }
+   ]
+  },
+  {
+   "id": "d20261222-esp-1",
+   "cat": "Esporte",
+   "q": "Na rodada inaugural do Paulistão 2027, em 10/1, o Santos vai vencer o Guarani na Vila Belmiro?",
+   "outs": [
+    "Santos",
+    "Empate ou Guarani"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2027-01-09T12:00:00-03:00",
+   "crit": "Santos, se o Santos vencer o jogo no tempo normal conforme a súmula da Federação Paulista de Futebol. Empate ou Guarani, nos demais casos.",
+   "src": "Federação Paulista de Futebol (súmula)",
+   "desc": "O Santos estreia em casa; o campeonato começa em 10 de janeiro, um domingo.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/federacao-detalha-tabela-do-paulistao-2027-confira-1a-rodada-e-classicos"
+    }
+   ]
+  },
+  {
+   "id": "d20261222-esp-2",
+   "cat": "Esporte",
+   "q": "Na rodada inaugural do Paulistão 2027, em 10/1, o Corinthians vai vencer o Novorizontino na Neo Química Arena?",
+   "outs": [
+    "Corinthians",
+    "Empate ou Novorizontino"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2027-01-09T12:00:00-03:00",
+   "crit": "Corinthians, se o Corinthians vencer o jogo no tempo normal conforme a súmula da Federação Paulista de Futebol. Empate ou Novorizontino, nos demais casos.",
+   "src": "Federação Paulista de Futebol (súmula)",
+   "desc": "O Corinthians estreia como mandante na primeira rodada.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/federacao-detalha-tabela-do-paulistao-2027-confira-1a-rodada-e-classicos"
+    }
+   ]
+  },
+  {
+   "id": "d20261222-pol-1",
+   "cat": "Política",
+   "q": "Deixado para 2027, o projeto que cria o crime de misoginia vai ser aprovado em plenário na Câmara até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.25,
+    0.75
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se o Plenário da Câmara dos Deputados aprovar o projeto, conforme a Agência Câmara, até 31/3/2027. Não, caso contrário.",
+   "src": "Câmara dos Deputados (Agência Câmara)",
+   "desc": "O texto ficou sem votação antes do recesso de fim de ano.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/o-que-o-congresso-deixou-para-votar-ainda-em-2026-antes-do-recesso"
+    }
+   ]
+  },
+  {
+   "id": "d20261222-pol-2",
+   "cat": "Política",
+   "q": "Aprovado com R$ 68,7 bilhões em emendas, o Orçamento de 2027 vai ter publicada no Diário Oficial a lei com algum veto até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2027-01-10T18:00:00-03:00",
+   "crit": "Sim, se a lei orçamentária de 2027 for sancionada e publicada no Diário Oficial da União com ao menos um veto até 31/1/2027. Não, se for sem vetos ou não for publicada nesse prazo.",
+   "src": "Diário Oficial da União",
+   "desc": "O Orçamento tem corte de 10% nas emendas e meta fiscal de superávit.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/congresso-aprova-orcamento-2027-com-emendas-recordes-e-promessas-de-lula"
+    }
+   ]
   }
  ],
  "resolutions": {
@@ -13602,6 +13855,34 @@
   "d20261215-pol-3": {
    "outcome": 0,
    "evidence": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-nacional-aprova-orcamento-2027"
+  },
+  "d20261220-esp-3": {
+   "outcome": 0,
+   "evidence": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-deportivo-rm-j17-liga-20-12-2026"
+  },
+  "d20261217-esp-1": {
+   "outcome": 0,
+   "evidence": "https://ncnews.com.br/2026/12/20/palmeiras-faz-3-1-ferroviaria-penta-paulista/"
+  },
+  "d20261213-esp-3": {
+   "outcome": 0,
+   "evidence": "https://www.acessa.com/esporte/2026/12/346623-lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia.html"
+  },
+  "d20261207-neg-3": {
+   "outcome": 1,
+   "evidence": "https://investidor10.com.br/noticias/mubadala-nao-consegue-adesao-minima-em-opa-na-kepler-weber-kepl3-124562/"
+  },
+  "d20261130-eco-5": {
+   "outcome": 0,
+   "evidence": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/"
+  },
+  "d20261214-eco-3": {
+   "outcome": 0,
+   "evidence": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/"
+  },
+  "d20261210-fin-2": {
+   "outcome": 1,
+   "evidence": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/"
   }
  },
  "withdrawn": [
