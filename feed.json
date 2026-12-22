@@ -11905,6 +11905,47 @@
      "url": "https://www.infomoney.com.br/mercados/casas-bahia-apresenta-plano-de-recuperacao-judicial-para-reestruturar-dividas/"
     }
    ]
+  },
+  {
+   "id": "d20261222-tec-3",
+   "cat": "Tecnologia",
+   "q": "Com a Câmara tendo aprovado em 21/12 o projeto que obriga fabricantes a manter peças de conserto por cinco anos, a lei será publicada no Diário Oficial até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2026-12-23T12:00:00-03:00",
+   "crit": "Sim, se, até 31/3/2027, a lei do direito ao reparo e da vida útil de produtos eletrônicos for publicada no Diário Oficial da União, com sanção expressa ou tácita, com ou sem vetos. Não, caso contrário (inclusive se o projeto for vetado por inteiro).",
+   "src": "Diário Oficial da União e Portal da Câmara dos Deputados",
+   "desc": "O texto segue para sanção presidencial, que tem prazo de 15 dias úteis a partir do recebimento. A nova lei entraria em vigor seis meses depois de publicada.",
+   "news": []
+  },
+  {
+   "id": "d20261222-esp-3",
+   "cat": "Esporte",
+   "q": "Com acordo entre Tottenham e Trabzonspor, Richarlison, sem jogar desde agosto, será anunciado oficialmente pelo clube turco até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.8,
+    0.2
+   ],
+   "close": "2026-12-23T08:00:00-03:00",
+   "crit": "Sim, se, até 31/1/2027, o Trabzonspor anunciar oficialmente a contratação de Richarlison em seus canais oficiais. Não, caso contrário (inclusive se ele for para outro clube).",
+   "src": "Comunicados oficiais do Trabzonspor e do Tottenham",
+   "desc": "Imprensa fala em acordo entre os clubes e transferência prevista para janeiro, quando abre a janela de inverno. Ainda não há anúncio oficial.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/trabzonspor-time-de-salah-chega-a-acordo-para-contratar-richarlison"
+    }
+   ]
   }
  ],
  "resolutions": {
