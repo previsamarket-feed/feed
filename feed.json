@@ -11510,6 +11510,56 @@
      "url": "https://www.metropoles.com/brasil/pix-bate-novo-recorde-ao-registrar-331-milhoes-de-transacoes-em-dia-de-13o"
     }
    ]
+  },
+  {
+   "id": "d20261221-eco-4",
+   "cat": "Economia",
+   "q": "Com Toffoli adiando a cobrança de CBS e IBS para 1º/3/2027 e placar de 2 a 0 no STF, o plenário virtual vai confirmar o acordo até terça (22/12)?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2026-12-22T12:00:00-03:00",
+   "crit": "Sim, se, até as 18h de 22/12/2026, o Plenário Virtual do STF formar maioria para referendar a homologação do acordo que adia o início da cobrança de CBS, IBS e Imposto Seletivo para 1º/3/2027, conforme o site do STF. Não, se o plenário rejeitar o acordo ou o julgamento não for concluído nessa data.",
+   "src": "Supremo Tribunal Federal (site oficial, sessão virtual extraordinária)",
+   "desc": "O julgamento virtual extraordinário começou às 18h de 21/12 e deve terminar às 18h de 22/12; Toffoli e Fux já votaram.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/manoela-alcantara/stf-reforma-tributaria-julgamento-virtual"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/reforma-tributaria-entenda-o-adiamento-autorizado-por-toffoli-e-o-que-falta-decidir/"
+    }
+   ]
+  },
+  {
+   "id": "d20261221-tec-4",
+   "cat": "Tecnologia",
+   "q": "Com 50 vagas e salário de R$ 17,7 mil, o primeiro concurso da ANPD vai ter a prova aplicada em 18/4/2027, sem adiamento?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2027-04-10T12:00:00-03:00",
+   "crit": "Sim, se a prova objetiva do concurso da ANPD for aplicada em 18/4/2027, conforme o Cebraspe e o edital no Diário Oficial da União. Não, se a data for alterada ou a prova for adiada ou suspensa.",
+   "src": "Cebraspe e Diário Oficial da União (edital da ANPD)",
+   "desc": "Edital publicado no DOU em 21/12; inscrições de 28/12/2026 a 28/1/2027, taxa de R$ 160.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/concurso-para-anpd-tem-edital-publicado-com-salario-inicial-de-r-177-mil"
+    }
+   ]
   }
  ],
  "resolutions": {
