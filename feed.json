@@ -12265,6 +12265,29 @@
      "url": "https://www.infomoney.com.br/mercados/santander-anuncia-opa-de-permuta-por-acoes-santander-brasil-em-operacao-de-ate-r-11-bi/"
     }
    ]
+  },
+  {
+   "id": "d20261223-pol-3",
+   "cat": "Política",
+   "q": "Lula confirmou Rui Costa no Ministério de Minas e Energia, no lugar de Alexandre Silveira: ele toma posse até 10/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2026-12-30T18:00:00-03:00",
+   "crit": "Sim, se, até 10/1/2027, for publicado no Diário Oficial da União o ato de nomeação ou posse de Rui Costa como ministro de Minas e Energia. Não, se não houver nomeação ou posse até essa data.",
+   "src": "Diário Oficial da União e Presidência da República",
+   "desc": "O Planalto informou em 23/12 que Rui Costa assume a pasta a partir de janeiro; a posse presidencial está marcada para 5/1.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/governo-anuncia-rui-costa-como-ministro-de-minas-e-energia-no-lula-4"
+    }
+   ]
   }
  ],
  "resolutions": {
