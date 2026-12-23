@@ -12288,6 +12288,75 @@
      "url": "https://www.metropoles.com/brasil/governo-anuncia-rui-costa-como-ministro-de-minas-e-energia-no-lula-4"
     }
    ]
+  },
+  {
+   "id": "d20261223-eco-3",
+   "cat": "Economia",
+   "q": "Com a meta de inflação em 3% e o futuro secretário do Tesouro defendendo subir para 4%, o CMN vai mudar a meta até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.12,
+    0.88
+   ],
+   "close": "2027-03-15T18:00:00-03:00",
+   "crit": "Sim, se o Conselho Monetário Nacional publicar, entre 23/12/2026 e 31/03/2027, resolução que altere o valor da meta contínua de inflação (hoje 3%), conforme o site do Banco Central. Não, se nenhuma alteração for publicada nesse período.",
+   "src": "Banco Central do Brasil (resoluções do CMN)",
+   "desc": "A meta contínua é de 3%, com tolerância de 1,5 ponto. Em artigo, o futuro secretário do Tesouro propôs 4%; a mudança depende de decisão do CMN.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/23/trabuco-anuncia-felipe-salto-no-tesouro-nacional-veja-suas-propostas-para-meta-de-inflacao-e-ajuste-das-contas-publicas.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261223-fin-3",
+   "cat": "Finanças",
+   "q": "Anunciado por Trabuco para o Tesouro Nacional, Felipe Salto será nomeado secretário no Diário Oficial até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2026-12-31T12:00:00-03:00",
+   "crit": "Sim, se a nomeação de Felipe Salto como Secretário do Tesouro Nacional for publicada no Diário Oficial da União entre 23/12/2026 e 31/01/2027. Não, se não houver publicação nesse período.",
+   "src": "Diário Oficial da União (in.gov.br)",
+   "desc": "O futuro ministro da Fazenda disse que a equipe assume no início de 2027; a efetivação depende do ato formal de nomeação.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/23/trabuco-anuncia-felipe-salto-no-tesouro-nacional-veja-suas-propostas-para-meta-de-inflacao-e-ajuste-das-contas-publicas.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "d20261223-eco-4",
+   "cat": "Economia",
+   "q": "Com a proposta de baixar de 2,5% para 1,5% o teto de alta real dos gastos, o governo vai enviar ao Congresso até 31/3/2027 mudança no arcabouço fiscal?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.2,
+    0.8
+   ],
+   "close": "2027-03-15T18:00:00-03:00",
+   "crit": "Sim, se o governo federal protocolar no Congresso, entre 23/12/2026 e 31/03/2027, projeto de lei ou PLP que altere o limite de crescimento real das despesas do arcabouço fiscal, conforme os sites da Câmara ou do Senado. Não, se nenhum projeto com essa mudança for enviado.",
+   "src": "Câmara dos Deputados e Senado Federal (tramitação de proposições)",
+   "desc": "O futuro secretário de Política Econômica defendeu reduzir o limite de 2,5% para 1,5% acima da inflação; a medida exigiria alterar a lei do arcabouço.",
+   "news": [
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-samuel-pessoa-economista-do-btg-e-pesquisador-da-fgv-anunciado-para-a-equipe-de-trabuco.ghtml"
+    }
+   ]
   }
  ],
  "resolutions": {
