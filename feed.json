@@ -11946,6 +11946,302 @@
      "url": "https://www.metropoles.com/esportes/trabzonspor-time-de-salah-chega-a-acordo-para-contratar-richarlison"
     }
    ]
+  },
+  {
+   "id": "d20261223-eco-1",
+   "cat": "Economia",
+   "q": "Com a projeção do mercado para a inflação de 2026 em 5,20% no Boletim Focus, o IPCA fechado do ano vai ficar acima desse número?",
+   "outs": [
+    "Sim, acima de 5,20%",
+    "Não, 5,20% ou menos"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-30T18:00:00-03:00",
+   "crit": "Sim, se o IPCA acumulado em 2026 divulgado pelo IBGE (referente a dezembro, divulgação em janeiro de 2027) for maior que 5,20%. Não, se for 5,20% ou menor. Vale o número oficial do IBGE divulgado até 31/01/2027.",
+   "src": "IBGE (IPCA de dezembro de 2026)",
+   "desc": "A prévia de dezembro (IPCA-15) deve mostrar aceleração e inflação em 12 meses acima de 5%. A pergunta é se o ano fecha acima da mediana do Focus.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-14122026/"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/ipca-15-de-dezembro-deve-mostrar-aceleracao-e-inflacao-anualizada-acima-de-5/"
+    }
+   ]
+  },
+  {
+   "id": "d20261223-eco-2",
+   "cat": "Economia",
+   "q": "Em 9/12 o Copom manteve a Selic em 13,75%. Na primeira reunião de 2027 (26 e 27/1), o juro será mantido ou cortado?",
+   "outs": [
+    "Mantém em 13,75%",
+    "Reduz a Selic",
+    "Eleva a Selic"
+   ],
+   "p": [
+    0.6,
+    0.35,
+    0.05
+   ],
+   "close": "2027-01-20T18:00:00-03:00",
+   "crit": "Vence a opção correspondente à decisão do Copom divulgada em 27/01/2027 sobre a taxa Selic meta, conforme o comunicado do Banco Central. Se a reunião for adiada para depois de 31/01/2027, a pergunta será retirada.",
+   "src": "Banco Central do Brasil (comunicado do Copom)",
+   "desc": "Economistas divergem sobre cortes já em 2027; a primeira decisão do ano sai no segundo dia da reunião, a partir das 18h30.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/banco-central-copom-decisao-selic-09122026/"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/banco-central-divulga-calendario-das-reunioes-do-copom-para-2027/"
+    }
+   ]
+  },
+  {
+   "id": "d20261223-fin-1",
+   "cat": "Finanças",
+   "q": "Depois de cair 6,95% em dezembro e fechar a 165.944,87 pontos em 22/12, o Ibovespa vai encerrar 2026 acima desse nível?",
+   "outs": [
+    "Sim, acima de 165.944,87",
+    "Não, igual ou abaixo"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-29T12:00:00-03:00",
+   "crit": "Sim, se o fechamento oficial do Ibovespa no último pregão de 2026 (30/12/2026) for maior que 165.944,87 pontos. Não, se for igual ou menor, conforme a B3.",
+   "src": "B3 (fechamento do Ibovespa no último pregão de 2026)",
+   "desc": "O índice teve quatro altas seguidas, interrompidas em 22/12, em dia de baixa liquidez antes do Natal.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261223-fin-2",
+   "cat": "Finanças",
+   "q": "Com o dólar comercial fechando a R$ 5,655 em 22/12, a taxa PTAX de venda do último dia útil de 2026 ficará acima de R$ 5,65?",
+   "outs": [
+    "Sim, acima de R$ 5,65",
+    "Não, R$ 5,65 ou menos"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-29T12:00:00-03:00",
+   "crit": "Sim, se a PTAX de venda de 30/12/2026 divulgada pelo Banco Central for maior que R$ 5,6500. Não, se for igual ou menor.",
+   "src": "Banco Central do Brasil (PTAX)",
+   "desc": "O dólar encerrou praticamente estável em 22/12 e o fim de ano costuma ter pouca liquidez.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261223-tec-1",
+   "cat": "Tecnologia",
+   "q": "A regra dos EUA que exige licença para data centers no Brasil comprarem chips avançados de IA será publicada no Federal Register até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2026-12-30T18:00:00-03:00",
+   "crit": "Sim, se a regra do Departamento de Comércio dos EUA que cria licença para chips avançados de IA em países como o Brasil for publicada no Federal Register até 31/01/2027. Não, se não houver publicação até essa data.",
+   "src": "Federal Register (federalregister.gov)",
+   "desc": "Em novembro, uma minuta incluiu o Brasil na lista de países com licença obrigatória; a regra só vale após a publicação oficial.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/business/brasil-entra-na-mira-de-nova-restricao-dos-eua-para-chips-avancados-de-ia/"
+    }
+   ]
+  },
+  {
+   "id": "d20261223-tec-2",
+   "cat": "Tecnologia",
+   "q": "Com a votação adiada para o início de fevereiro, a Câmara vai aprovar o marco legal da inteligência artificial (PL 2.338/2023) até 28/2/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.4,
+    0.6
+   ],
+   "close": "2027-01-20T18:00:00-03:00",
+   "crit": "Sim, se o Plenário da Câmara dos Deputados concluir a aprovação do PL 2.338/2023 até 28/02/2027, conforme a Agência Câmara. Não, se não votar ou não aprovar até essa data.",
+   "src": "Câmara dos Deputados (Agência Câmara e site oficial)",
+   "desc": "A Câmara adiou a votação marcada para 21/12 e o recesso começa em 23/12; a pauta volta em fevereiro.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/congresso-prorroga-trabalhos-para-votar-marco-legal-da-ia-na-segunda"
+    }
+   ]
+  },
+  {
+   "id": "d20261223-neg-1",
+   "cat": "Negócios",
+   "q": "A Casas Bahia, que apresentou plano de recuperação judicial para renegociar R$ 17,3 bilhões, terá o plano aprovado pelos credores em assembleia até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.2,
+    0.8
+   ],
+   "close": "2027-01-20T18:00:00-03:00",
+   "crit": "Sim, se, até 31/03/2027, a assembleia geral de credores aprovar o plano de recuperação judicial do Grupo Casas Bahia, conforme fato relevante da companhia ou a Justiça de São Paulo. Não, se não houver aprovação até essa data.",
+   "src": "Fato relevante da Casas Bahia (RI) e TJSP",
+   "desc": "O plano foi apresentado em 21/12 e ainda será negociado com credores; a data da assembleia não foi definida.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/casas-bahia-apresenta-plano-de-recuperacao-judicial-para-reestruturar-dividas/"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/casas-bahia-envia-a-justica-plano-para-renegociar-divida-de-r-173-bilhoes"
+    }
+   ]
+  },
+  {
+   "id": "d20261223-neg-2",
+   "cat": "Negócios",
+   "q": "A assembleia convocada por acionistas da Oncoclínicas para 15/1/2027 vai eleger o novo conselho de administração até 31/1?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2027-01-13T18:00:00-03:00",
+   "crit": "Sim, se, até 31/01/2027, a Oncoclínicas comunicar (ata ou comunicado na CVM) que a assembleia elegeu membros do conselho de administração. Não, se a assembleia for adiada, cancelada ou não eleger o conselho até essa data.",
+   "src": "CVM (comunicados e ata da AGE da Oncoclínicas)",
+   "desc": "Um grupo de acionistas convocou a assembleia; propostas de candidatos podiam ser enviadas até 21/12.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/americanas-weg-allos-pague-menos-brisanet-e-mais-acoes-para-acompanhar-hoje/"
+    }
+   ]
+  },
+  {
+   "id": "d20261223-esp-1",
+   "cat": "Esporte",
+   "q": "Na Supercopa Rei de 24/1, em Brasília, quem leva o troféu: Flamengo ou Palmeiras?",
+   "outs": [
+    "Flamengo",
+    "Palmeiras"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2027-01-23T12:00:00-03:00",
+   "crit": "Vence a opção do time campeão da Supercopa Rei entre Flamengo e Palmeiras, em jogo único (pênaltis em caso de empate no tempo normal), conforme a CBF. Se o jogo não for disputado até 31/01/2027, a pergunta será retirada.",
+   "src": "CBF (súmula e site oficial)",
+   "desc": "Jogo único no domingo, 24/1, às 16h, na Arena BRB Mané Garrincha.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/metropoles-traz-supercopa-rei-entre-flamengo-x-palmeiras-para-brasilia"
+    }
+   ]
+  },
+  {
+   "id": "d20261223-esp-2",
+   "cat": "Esporte",
+   "q": "Na rodada de abertura do Brasileirão 2027 (27 ou 28/1), Vasco x Corinthians termina com vitória de quem?",
+   "outs": [
+    "Vasco",
+    "Empate",
+    "Corinthians"
+   ],
+   "p": [
+    0.38,
+    0.28,
+    0.34
+   ],
+   "close": "2027-01-26T12:00:00-03:00",
+   "crit": "Vence a opção correspondente ao resultado da partida Vasco x Corinthians da 1ª rodada do Brasileirão 2027 no tempo regulamentar, conforme a CBF. Se a partida não for disputada até 31/01/2027, a pergunta será retirada.",
+   "src": "CBF (súmula e tabela do Brasileirão)",
+   "desc": "A CBF divulgou a tabela básica de 2027: abertura em 27 e 28 de janeiro; datas e horários ainda podem mudar.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/cbf-divulga-tabela-basica-do-campeonato-brasileiro-de-2027-confira"
+    }
+   ]
+  },
+  {
+   "id": "d20261223-pol-1",
+   "cat": "Política",
+   "q": "Depois do acordo entre os dois governos sobre embaixadores, os EUA vão restaurar o visto diplomático da embaixadora do Brasil em Washington até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2026-12-30T18:00:00-03:00",
+   "crit": "Sim, se, até 31/01/2027, o Itamaraty ou o Departamento de Estado dos EUA comunicarem oficialmente que o visto diplomático da embaixadora brasileira foi restabelecido. Não, se não houver comunicação oficial até essa data.",
+   "src": "Itamaraty (notas à imprensa) e Departamento de Estado dos EUA",
+   "desc": "O Brasil deu o aval a Daniel Perez como embaixador dos EUA em 22/12; a restauração do visto foi citada como próximo passo, sem data.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/mundo/rubio-e-vieira-fecham-acordo-e-brasil-concede-agrement-a-embaixador-dos-eua"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/mundo/novo-embaixador-dos-eua-comemora-aval-do-brasil-para-assumir-posto"
+    }
+   ]
+  },
+  {
+   "id": "d20261223-pol-2",
+   "cat": "Política",
+   "q": "Luiz Carlos Trabuco tomará posse como ministro da Fazenda até 10/1/2027, logo depois da posse presidencial marcada para 5/1?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.85,
+    0.15
+   ],
+   "close": "2026-12-30T18:00:00-03:00",
+   "crit": "Sim, se, até 10/01/2027, for publicado no Diário Oficial da União o ato de nomeação ou posse de Luiz Carlos Trabuco como ministro da Fazenda. Não, se não houver nomeação ou posse até essa data.",
+   "src": "Diário Oficial da União e Presidência da República",
+   "desc": "Trabuco foi anunciado como futuro ministro em 26/11 e substitui Dario Durigan, que divide decisões com o sucessor até o fim de dezembro.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/quem-sao-os-ministros-de-lula-para-2027-veja-os-confirmados-e-os-novos-nomes/"
+    }
+   ]
   }
  ],
  "resolutions": {
@@ -14016,6 +14312,18 @@
   "d20261210-fin-2": {
    "outcome": 1,
    "evidence": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/"
+  },
+  "d20261218-tec-1": {
+   "outcome": 1,
+   "evidence": "https://www.camara.leg.br/noticias/1331837-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-fica-para-fevereiro"
+  },
+  "d20261220-tec-1": {
+   "outcome": 1,
+   "evidence": "https://www.camara.leg.br/noticias/1331837-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-fica-para-fevereiro"
+  },
+  "d20261221-tec-1": {
+   "outcome": 0,
+   "evidence": "https://www.camara.leg.br/noticias/1332002-camara-aprova-projeto-que-considera-abusiva-a-conduta-do-fabricante-de-limitar-a-vida-util-de-produtos"
   }
  },
  "withdrawn": [
