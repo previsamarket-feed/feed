@@ -12242,6 +12242,29 @@
      "url": "https://www.infomoney.com.br/politica/quem-sao-os-ministros-de-lula-para-2027-veja-os-confirmados-e-os-novos-nomes/"
     }
    ]
+  },
+  {
+   "id": "d20261223-neg-3",
+   "cat": "Negócios",
+   "q": "O Santander da Espanha prevê concluir no primeiro semestre de 2027 a troca de ações com os minoritários do Santander Brasil (cerca de R$ 11 bilhões): a oferta será encerrada e liquidada até 30/6/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.6,
+    0.4
+   ],
+   "close": "2027-02-26T18:00:00-03:00",
+   "crit": "Sim, se, até 30/06/2027, o Santander Brasil ou o Banco Santander divulgar em fato relevante ou comunicado (CVM/B3, RI) a conclusão e a liquidação da oferta pública de permuta de ações do Santander Brasil por BDRs/ADSs do banco espanhol. Não, se a oferta não for concluída e liquidada até essa data, ou se for cancelada.",
+   "src": "Fatos relevantes do Santander Brasil (RI), CVM e B3",
+   "desc": "Os minoritários, com cerca de 10% do capital, trocariam ações por papéis do Santander Espanha, sem dinheiro. O banco indicou o primeiro semestre de 2027 para concluir, dependendo de registros e aprovações.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/santander-anuncia-opa-de-permuta-por-acoes-santander-brasil-em-operacao-de-ate-r-11-bi/"
+    }
+   ]
   }
  ],
  "resolutions": {
