@@ -12672,6 +12672,29 @@
      "url": "https://www.metropoles.com/esportes/botafogo-anuncia-contratacao-de-paulo-pezzolano-como-novo-treinador"
     }
    ]
+  },
+  {
+   "id": "d20261224-fin-3",
+   "cat": "Finanças",
+   "q": "Com as notas de R$ 50, R$ 100 e R$ 200 somando 93% do papel-moeda, o projeto para retirá-las de circulação passará em alguma comissão da Câmara até 31/3/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.1,
+    0.9
+   ],
+   "close": "2027-03-15T18:00:00-03:00",
+   "crit": "Sim, se o PL 6.814/2026 for aprovado (parecer favorável votado) em ao menos uma comissão da Câmara dos Deputados entre 24/12/2026 e 31/3/2027, conforme a página de tramitação do projeto. Não, caso contrário (inclusive se ele só for despachado, receber relator ou ficar parado).",
+   "src": "Câmara dos Deputados (tramitação do PL 6.814/2026)",
+   "desc": "O projeto prevê fim da emissão em 180 dias, 2 anos de circulação e depois fim da aceitação no comércio. Foi apresentado na semana do Natal e ainda não tem votação marcada.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/deputado-do-pt-propoe-acabar-com-as-notas-de-r-50-r-100-e-r-200-entenda/"
+    }
+   ]
   }
  ],
  "resolutions": {
