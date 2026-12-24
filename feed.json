@@ -12380,6 +12380,275 @@
      "url": "https://www.metropoles.com/colunas/grande-angular/cldf-vota-projeto-empresa-publica-brb"
     }
    ]
+  },
+  {
+   "id": "d20261224-eco-1",
+   "cat": "Economia",
+   "q": "O reajuste médio de 7,74% nas contas de água da Copasa, mais que o dobro dos 4,3% esperados por analistas, estará em vigor em 22/1/2027?",
+   "outs": [
+    "Sim, em vigor",
+    "Não, suspenso ou alterado"
+   ],
+   "p": [
+    0.8,
+    0.2
+   ],
+   "close": "2027-01-20T18:00:00-03:00",
+   "crit": "Sim, se em 22/01/2027 o reajuste tarifário médio de 7,74% fixado pela Arsae-MG estiver em vigor na Copasa, conforme Arsae-MG ou comunicado da Copasa. Não, se o reajuste for suspenso (administrativa ou judicialmente) ou tiver o percentual alterado até essa data.",
+   "src": "Arsae-MG e comunicados da Copasa (RI)",
+   "desc": "A agência reguladora mineira fixou a alta média para 2027 na véspera do Natal; a Copasa a divulgou em 22/12.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/arsae-mg-fixa-reajuste-tarifario-medio-da-copasa-em-774-para-2027/"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/minas-gerais/copasa-anuncia-reajuste-medio-de-774-nas-contas-de-aguas-em-minas-gerais"
+    }
+   ]
+  },
+  {
+   "id": "d20261224-eco-2",
+   "cat": "Economia",
+   "q": "Com a prévia de dezembro em 0,67%, puxada por alimentos, o IPCA-15 de janeiro de 2027 vai passar de 0,40%?",
+   "outs": [
+    "Sim, acima de 0,40%",
+    "Não, 0,40% ou menos"
+   ],
+   "p": [
+    0.55,
+    0.45
+   ],
+   "close": "2027-01-20T12:00:00-03:00",
+   "crit": "Sim, se o IPCA-15 de janeiro de 2027 divulgado pelo IBGE for superior a 0,40%. Não, se for igual ou inferior a 0,40%.",
+   "src": "IBGE (IPCA-15)",
+   "desc": "O IPCA-15 de dezembro subiu 0,67% e fechou 2026 em 5,08% em 12 meses, acima do teto da meta (4,5%). Economistas debatem o efeito do fim da escala 6x1 e da reforma tributária sobre 2027.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/ipca-15-previa-inflacao-ibge-dezembro-ano-2026/"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/inflacao-2027-escala-6x1-reforma-tributaria-projecoes/"
+    }
+   ]
+  },
+  {
+   "id": "d20261224-esp-1",
+   "cat": "Esporte",
+   "q": "Na rodada de abertura do Paulistão 2027, em 10/1, o Palmeiras vai vencer o Capivariano fora de casa?",
+   "outs": [
+    "Sim, vitória do Palmeiras",
+    "Não, empate ou vitória do Capivariano"
+   ],
+   "p": [
+    0.65,
+    0.35
+   ],
+   "close": "2027-01-09T12:00:00-03:00",
+   "crit": "Sim, se o Palmeiras vencer o Capivariano no tempo regulamentar, em jogo da 1ª rodada do Paulistão 2027, conforme a súmula da Federação Paulista de Futebol. Não, se empatar ou perder.",
+   "src": "Federação Paulista de Futebol (súmula)",
+   "desc": "O Palmeiras é o único grande clube que abre o estadual como visitante.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/federacao-detalha-tabela-do-paulistao-2027-confira-1a-rodada-e-classicos"
+    }
+   ]
+  },
+  {
+   "id": "d20261224-esp-2",
+   "cat": "Esporte",
+   "q": "Na rodada de abertura do Paulistão 2027, em 10/1, o São Paulo vai vencer o Mirassol no MorumBis?",
+   "outs": [
+    "Sim, vitória do São Paulo",
+    "Não, empate ou vitória do Mirassol"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2027-01-09T12:00:00-03:00",
+   "crit": "Sim, se o São Paulo vencer o Mirassol no tempo regulamentar, em jogo da 1ª rodada do Paulistão 2027, conforme a súmula da Federação Paulista de Futebol. Não, se empatar ou perder.",
+   "src": "Federação Paulista de Futebol (súmula)",
+   "desc": "O Mirassol chega como time de Série A e fará a estreia no estadual no estádio do São Paulo.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/federacao-detalha-tabela-do-paulistao-2027-confira-1a-rodada-e-classicos"
+    }
+   ]
+  },
+  {
+   "id": "d20261224-fin-1",
+   "cat": "Finanças",
+   "q": "Depois de cair 6,95% em dezembro e chegar ao Natal perto dos 167 mil pontos, o Ibovespa vai fechar em alta no primeiro pregão de 2027, em 4/1?",
+   "outs": [
+    "Sim, em alta",
+    "Não, estável ou em queda"
+   ],
+   "p": [
+    0.52,
+    0.48
+   ],
+   "close": "2027-01-04T09:00:00-03:00",
+   "crit": "Sim, se o fechamento do Ibovespa em 04/01/2027 for superior ao fechamento do pregão anterior (30/12/2026), conforme a B3. Não, se for igual ou inferior.",
+   "src": "B3 (índice Ibovespa)",
+   "desc": "O índice acumula alta de cerca de 3% em 2026, mas caiu quase 11% no 4º trimestre.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261224-fin-2",
+   "cat": "Finanças",
+   "q": "Com o dólar comercial em R$ 5,65 após o anúncio da equipe de Trabuco, a moeda vai fechar o primeiro pregão de 2027, em 4/1, acima de R$ 5,65?",
+   "outs": [
+    "Sim, acima de R$ 5,65",
+    "Não, R$ 5,65 ou menos"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2027-01-04T09:00:00-03:00",
+   "crit": "Sim, se a cotação de fechamento do dólar comercial em 04/01/2027 for superior a R$ 5,65, conforme o Banco Central (PTAX/cotações de fechamento). Não, se for igual ou inferior.",
+   "src": "Banco Central do Brasil (cotações de fechamento)",
+   "desc": "O dólar recuou 0,10% em 23/12, a R$ 5,6476, com a divulgação do time econômico do próximo governo.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/trabuco-escolhe-equipe-com-visoes-distintas-para-a-economia-do-lula-4"
+    }
+   ]
+  },
+  {
+   "id": "d20261224-neg-1",
+   "cat": "Negócios",
+   "q": "Com o fim da recuperação judicial do Vasco, a Anresf vai aprovar até 31/1/2027 a venda da SAF do clube à Almirante Participações?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.45,
+    0.55
+   ],
+   "close": "2026-12-30T18:00:00-03:00",
+   "crit": "Sim, se até 31/01/2027 a Anresf (reguladora do fair play financeiro) aprovar, em comunicado oficial, a venda da SAF do Vasco à Almirante Participações. Não, se não houver aprovação até essa data ou se a Anresf a rejeitar.",
+   "src": "Anresf (comunicados oficiais) e Vasco da Gama",
+   "desc": "A Justiça do Rio encerrou a supervisão da recuperação judicial; a venda já foi aprovada pelo conselho deliberativo e pelos sócios, e falta a Anresf.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/vasco-celebra-fim-da-recuperacao-judicial-e-aponta-futuro-promissor"
+    }
+   ]
+  },
+  {
+   "id": "d20261224-neg-2",
+   "cat": "Negócios",
+   "q": "A Axia Energia (AXIA3) vai concluir até 31/1/2027 o resgate de R$ 2,2 bilhões em ações preferenciais aprovado em dezembro?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.7,
+    0.3
+   ],
+   "close": "2026-12-28T10:00:00-03:00",
+   "crit": "Sim, se até 31/01/2027 a Axia Energia informar, por comunicado ou fato relevante, que o resgate das ações preferenciais foi pago ou concluído. Não, se não houver essa comunicação até a data.",
+   "src": "Axia Energia (RI) e CVM/B3",
+   "desc": "A companhia aprovou o resgate de preferenciais; a data de corte na B3 é 28/12/2026.",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/"
+    }
+   ]
+  },
+  {
+   "id": "d20261224-pol-1",
+   "cat": "Política",
+   "q": "Com 18 ministros confirmados em 23/12 e o governo \"99% pronto\", Lula terá anunciado ao menos 30 ministros do quarto mandato até 31/12?",
+   "outs": [
+    "Sim, 30 ou mais",
+    "Não, menos de 30"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-27T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 o Planalto tiver anunciado oficialmente ao menos 30 nomes de ministros do governo que toma posse em 2027, conforme a lista do site do Planalto ou notas oficiais da Presidência. Não, se forem menos de 30.",
+   "src": "Presidência da República (Planalto) e Agência Brasil",
+   "desc": "Em 23/12 foram confirmados dez nomes de uma vez, entre eles Casa Civil e Desenvolvimento Social, elevando a conta a 18; a posse está prevista para 5/1/2027.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/lula-4-ja-tem-18-ministros-anunciados-veja-todos-os-nomes"
+    },
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/com-99-do-ministerio-pronto-lula-ainda-precisa-resolver-indefinicoes"
+    }
+   ]
+  },
+  {
+   "id": "d20261224-pol-2",
+   "cat": "Política",
+   "q": "Com a recusa de Marcos Pereira, Marcos Jorge (Republicanos-RR) será anunciado ministro de Portos e Aeroportos até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.5,
+    0.5
+   ],
+   "close": "2026-12-27T18:00:00-03:00",
+   "crit": "Sim, se até 31/12/2026 o Planalto ou o Diário Oficial da União anunciarem oficialmente Marcos Jorge como ministro de Portos e Aeroportos. Não, se outro nome for anunciado ou não houver anúncio até essa data.",
+   "src": "Presidência da República (Planalto) e Diário Oficial da União",
+   "desc": "Segundo a imprensa, a pasta deve ficar com o Republicanos e o nome de Jorge era esperado para os próximos dias.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/com-99-do-ministerio-pronto-lula-ainda-precisa-resolver-indefinicoes"
+    }
+   ]
+  },
+  {
+   "id": "d20261224-tec-1",
+   "cat": "Tecnologia",
+   "q": "Depois do 16º voo da Starship, em 21/12, a SpaceX vai decolar o 17º voo do foguete até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2026-12-30T18:00:00-03:00",
+   "crit": "Sim, se a Starship decolar (liftoff) no Voo 17 até 31/01/2027, conforme SpaceX ou FAA. Não, se não houver decolagem do Voo 17 até essa data (tentativa abortada antes da decolagem não conta).",
+   "src": "SpaceX (site oficial) e FAA",
+   "desc": "Os voos de teste vêm sendo espaçados em cerca de cinco semanas; a janela da pergunta é de pouco mais de cinco semanas após o Voo 16.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/mundo/spacex-captura-starship-pela-torre-em-feito-inedito-na-historia-espacial"
+    }
+   ]
   }
  ],
  "resolutions": {
@@ -14462,6 +14731,58 @@
   "d20261221-tec-1": {
    "outcome": 0,
    "evidence": "https://www.camara.leg.br/noticias/1332002-camara-aprova-projeto-que-considera-abusiva-a-conduta-do-fabricante-de-limitar-a-vida-util-de-produtos"
+  },
+  "d20261214-eco-2": {
+   "outcome": 0,
+   "evidence": "https://www.bcb.gov.br/content/ri/relatorioinflacao/202612/rpm202612p.pdf"
+  },
+  "d20261220-eco-1": {
+   "outcome": 0,
+   "evidence": "https://www.infomoney.com.br/economia/ipca-15-previa-inflacao-ibge-dezembro-ano-2026/"
+  },
+  "d20261207-fin-3": {
+   "outcome": 0,
+   "evidence": "https://www.opovo.com.br/noticias/economia/2026/12/21/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia.html"
+  },
+  "d20261208-esp-4": {
+   "outcome": 0,
+   "evidence": "https://forbes.com.br/forbes-life/forbes-sport/2026/12/gabriel-medina-conquista-o-tetracampeonato-mundial-de-surfe/"
+  },
+  "d20261120-tec-1": {
+   "outcome": 0,
+   "evidence": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/"
+  },
+  "d20261113-tec-3": {
+   "outcome": 0,
+   "evidence": "https://www.opovo.com.br/noticias/mundo/2026/12/21/amp/spacex-lanca-sua-starship-com-objetivo-de-recuperar-ambos-os-estagios-do-foguete.html"
+  },
+  "d20261119-pol-5": {
+   "outcome": 0,
+   "evidence": "https://www.jb.com.br/brasil/justica/2026/12/1061877-stf-valida-lei-da-dosimetria-e-permite-recalculo-de-penas-do-8-de-janeiro.html"
+  },
+  "d20261126-pol-5": {
+   "outcome": 1,
+   "evidence": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/stf-rejeita-acao-que-pedia-segundo-turno-no-rio/"
+  },
+  "d20261127-pol-5": {
+   "outcome": 0,
+   "evidence": "https://www.parlamentario.com/2026/12/16/diputados-se-sanciono-la-reforma-electoral-con-la-suspension-de-las-paso-en-2027/"
+  },
+  "d20261129-neg-2": {
+   "outcome": 0,
+   "evidence": "https://www.infomoney.com.br/mercados/bradesco-escolhe-alexandre-gluher-para-presidir-conselho-apos-saida-de-trabuco/"
+  },
+  "d20261207-tec-2": {
+   "outcome": 0,
+   "evidence": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-21-2026/"
+  },
+  "d20261212-eco-4": {
+   "outcome": 1,
+   "evidence": "https://www.opovo.com.br/noticias/economia/2026/12/21/amp/mercado-aumenta-expectativa-de-inflacao-em-2027-e-reduz-a-de-juros.html"
+  },
+  "d20261215-pol-1": {
+   "outcome": 0,
+   "evidence": "https://abcdoabc.com.br/lula-marcio-elias-rosa-ministro-defesa-2027/"
   }
  },
  "withdrawn": [
