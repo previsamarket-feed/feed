@@ -12649,6 +12649,29 @@
      "url": "https://www.metropoles.com/mundo/spacex-captura-starship-pela-torre-em-feito-inedito-na-historia-espacial"
     }
    ]
+  },
+  {
+   "id": "d20261224-esp-3",
+   "cat": "Esporte",
+   "q": "Anunciado em 23/12 para a Série B de 2027, o uruguaio Paulo Pezzolano vai comandar o Botafogo em jogo oficial até 31/1/2027?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.8,
+    0.2
+   ],
+   "close": "2027-01-10T18:00:00-03:00",
+   "crit": "Sim, se Paulo Pezzolano dirigir o Botafogo em ao menos uma partida oficial entre 24/12/2026 e 31/1/2027, conforme súmula da FERJ ou da CBF. Não, caso contrário (inclusive se o técnico deixar o cargo antes de estrear).",
+   "src": "FERJ e CBF (súmulas)",
+   "desc": "O Botafogo anunciou o técnico em 23/12, com contrato até dezembro de 2027 e renovação automática se o clube subir para a Série A; o Campeonato Carioca de 2027 começa em 14/1.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/esportes/botafogo-anuncia-contratacao-de-paulo-pezzolano-como-novo-treinador"
+    }
+   ]
   }
  ],
  "resolutions": {
