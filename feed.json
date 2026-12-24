@@ -12357,6 +12357,29 @@
      "url": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-samuel-pessoa-economista-do-btg-e-pesquisador-da-fgv-anunciado-para-a-equipe-de-trabuco.ghtml"
     }
    ]
+  },
+  {
+   "id": "d20261223-fin-4",
+   "cat": "Finanças",
+   "q": "Aprovada em urgência pela Câmara Legislativa do DF, a lei que cria uma estatal para assumir depósitos judiciais e precatórios guardados no BRB vai ser publicada no Diário Oficial do DF até 31/12?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.8,
+    0.2
+   ],
+   "close": "2026-12-24T08:00:00-03:00",
+   "crit": "Sim, se a lei que autoriza a empresa pública distrital para assumir os depósitos judiciais e precatórios do BRB for publicada no Diário Oficial do DF até 31/12/2026. Não, se não houver publicação até essa data, ou se o projeto não tiver sido aprovado.",
+   "src": "Diário Oficial do Distrito Federal (dodf.df.gov.br)",
+   "desc": "A Câmara Legislativa votou em 23/12 o projeto da estatal prevista no acordo de socorro ao BRB. Falta a sanção e a publicação da lei.",
+   "news": [
+    {
+     "name": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/grande-angular/cldf-vota-projeto-empresa-publica-brb"
+    }
+   ]
   }
  ],
  "resolutions": {
