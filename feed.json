@@ -12695,6 +12695,29 @@
      "url": "https://www.infomoney.com.br/mercados/deputado-do-pt-propoe-acabar-com-as-notas-de-r-50-r-100-e-r-200-entenda/"
     }
    ]
+  },
+  {
+   "id": "d20261224-neg-3",
+   "cat": "Negócios",
+   "q": "Com R$ 1,15 bi em dividendos anunciados e fechamento a R$ 56,53 em 23/12, PRIO3 vai fechar 4/1/2027, 1º dia sem direito ao provento, acima disso?",
+   "outs": [
+    "Sim",
+    "Não"
+   ],
+   "p": [
+    0.3,
+    0.7
+   ],
+   "close": "2027-01-04T09:00:00-03:00",
+   "crit": "Sim, se o fechamento de PRIO3 no pregão da B3 de 4/1/2027 for superior a R$ 56,53, pela cotação oficial da B3. Não, se for igual ou inferior. Se não houver pregão em 4/1/2027, vale o primeiro pregão seguinte.",
+   "src": "B3 (cotação de fechamento de PRIO3) e fato relevante da PRIO",
+   "desc": "Quem tem a ação até 30/12 recebe cerca de R$ 1,46 por ação, pagos em 21/1/2027. Desde 4/1 ela é negociada sem direito ao provento, o que costuma reduzir o preço em valor próximo ao dividendo (cerca de 2,6%).",
+   "news": [
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/prio-anuncia-r-115-bilhao-em-dividendos-e-bancos-veem-retorno-de-ate-20-em-2027/"
+    }
+   ]
   }
  ],
  "resolutions": {
